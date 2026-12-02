@@ -1,0 +1,944 @@
+ID_Módulo,ID_Capacitación,Tema,Título Módulo,Localidad,Fecha,Hora inicio,Hora fin
+153,1053,Marketing y ventas,Marketing y ventas – Módulo 153,Mar del Plata,2012-05-30,15:00,16:45
+253,1053,Marketing y ventas,Marketing y ventas – Módulo 253,Mar del Plata,2012-06-06,15:00,17:00
+353,1053,Costos,Costos – Módulo 353,Mar del Plata,2012-06-20,15:00,17:15
+453,1053,Gestión,Gestión – Módulo 453,Mar del Plata,2012-06-27,15:00,17:15
+653,1753,Gestión,Gestión – Módulo 653,Mar del Plata,2012-09-25,16:00,17:45
+753,1853,Gestión,Gestión – Módulo 753,Mar del Plata,2013-02-21,14:00,16:00
+853,2053,Programa 5S,Programa 5S – Módulo 853,Jujuy,2013-05-28,09:00,12:15
+953,2053,Organización de la Producción,Organización de la Producción – Módulo 953,Jujuy,2013-05-28,13:00,16:00
+1053,2153,Gestión,Gestión – Módulo 1053,Tandil,2013-08-27,18:00,20:45
+1153,2453,Gestión,Gestión – Módulo 1153,Tandil,2013-09-23,10:00,12:15
+1253,2453,Gestión,Gestión – Módulo 1253,Bahía Blanca,2013-09-23,14:00,16:00
+1353,2553,Gestión,Gestión – Módulo 1353,Mar del Plata,2013-09-26,14:00,16:00
+1453,2453,TOC,TOC – Módulo 1453,Bahía Blanca,2013-10-03,08:00,11:45
+1553,2453,TOC,TOC – Módulo 1553,Bahía Blanca,2013-10-03,13:00,17:00
+1653,2253,Programa 5S,Programa 5S – Módulo 1653,Ecuador,2013-10-04,13:30,16:45
+1753,2453,Calidad,Calidad – Módulo 1753,Tandil,2013-10-04,08:00,09:45
+1853,2453,Calidad,Calidad – Módulo 1853,Tandil,2013-10-04,13:00,15:00
+1953,2253,Organización de la Producción,Organización de la Producción – Módulo 1953,Ecuador,2013-10-07,09:00,12:45
+2053,2253,TOC,TOC – Módulo 2053,Ecuador,2013-10-07,13:30,16:45
+2153,2253,Layout,Layout – Módulo 2153,Ecuador,2013-10-08,13:30,17:15
+2253,2253,Calidad,Calidad – Módulo 2253,Ecuador,2013-10-09,13:30,17:00
+2353,2453,Gestión,Gestión – Módulo 2353,Bahía Blanca,2013-10-17,08:30,11:00
+2453,2453,Gestión,Gestión – Módulo 2453,Bahía Blanca,2013-10-17,12:30,14:30
+2553,2453,Programa 5S,Programa 5S – Módulo 2553,Bahía Blanca,2013-10-24,08:00,11:15
+2653,2453,Programa 5S,Programa 5S – Módulo 2653,Bahía Blanca,2013-10-24,13:00,16:45
+2753,2453,Gestión,Gestión – Módulo 2753,Bahía Blanca,2013-10-24,08:30,11:00
+2853,2453,Gestión,Gestión – Módulo 2853,Bahía Blanca,2013-10-24,11:30,13:30
+2953,2353,Gestión,Gestión – Módulo 2953,Bahía Blanca,2013-10-28,14:00,17:15
+3053,2353,Programa 5S,Programa 5S – Módulo 3053,Bahía Blanca,2013-10-29,08:00,11:45
+3153,2353,Programa 5S,Programa 5S – Módulo 3153,Bahía Blanca,2013-10-29,13:00,16:15
+3253,2353,TOC,TOC – Módulo 3253,Bahía Blanca,2013-10-30,08:00,11:45
+3353,2353,TOC,TOC – Módulo 3353,Bahía Blanca,2013-10-30,13:00,15:45
+3453,2353,Calidad,Calidad – Módulo 3453,Bahía Blanca,2013-10-31,08:00,10:00
+3553,2353,Calidad,Calidad – Módulo 3553,Bahía Blanca,2013-10-31,13:00,14:45
+3653,2353,Gestión,Gestión – Módulo 3653,Bahía Blanca,2013-10-31,10:30,12:00
+3753,2353,Gestión,Gestión – Módulo 3753,Bahía Blanca,2013-10-31,15:30,16:45
+3853,2453,Gestión,Gestión – Módulo 3853,Bahía Blanca,2013-11-04,10:30,11:45
+3953,2453,Gestión,Gestión – Módulo 3953,Bahía Blanca,2013-11-04,15:30,17:00
+4053,2953,Programa 5S,Programa 5S – Módulo 4053,Tandil,2014-05-15,13:30,15:30
+4153,2953,Programa 5S,Programa 5S – Módulo 4153,Tandil,2014-06-12,13:30,15:15
+4353,2953,Programa 5S,Programa 5S – Módulo 4353,Tandil,2014-06-19,13:30,15:15
+4653,2753,Gestión,Gestión – Módulo 4653,Tandil,2014-06-26,10:00,13:15
+4753,2753,Gestión,Gestión – Módulo 4753,Tandil,2014-06-26,13:30,16:15
+4953,2753,Programa 5S,Programa 5S – Módulo 4953,Tandil,2014-07-03,10:00,13:00
+5053,2753,Programa 5S,Programa 5S – Módulo 5053,Tandil,2014-07-03,13:30,16:30
+5153,2753,TOC,TOC – Módulo 5153,Tandil,2014-07-10,10:00,12:45
+5253,2753,TOC,TOC – Módulo 5253,Tandil,2014-07-10,13:30,16:15
+5453,2753,Calidad,Calidad – Módulo 5453,Tandil,2014-07-31,10:00,13:15
+5553,2753,Calidad,Calidad – Módulo 5553,Tandil,2014-07-31,13:30,16:45
+5653,3353,8 Pérdidas,8 Pérdidas – Módulo 5653,Tandil,2014-08-21,16:00,19:15
+5753,3353,Programa 5S,Programa 5S – Módulo 5753,Tandil,2014-08-28,16:00,19:15
+5853,3353,Layout,Layout – Módulo 5853,Tandil,2014-09-04,16:00,18:45
+5953,3353,Organización de la Producción,Organización de la Producción – Módulo 5953,Tandil,2014-09-11,16:00,19:00
+6053,3453,8 Pérdidas,8 Pérdidas – Módulo 6053,Uruguay,2014-09-15,09:00,12:00
+6153,3453,Programa 5S,Programa 5S – Módulo 6153,Uruguay,2014-09-15,13:00,16:15
+6253,3453,Calidad,Calidad – Módulo 6253,Uruguay,2014-09-16,09:00,12:00
+6353,3453,Programación y control de la Producción,Programación y control de la Producción – Módulo 6353,Uruguay,2014-09-16,13:00,16:00
+6453,3453,Costos,Costos – Módulo 6453,Uruguay,2014-09-17,09:00,12:00
+6553,3353,Organización de la Producción,Organización de la Producción – Módulo 6553,Tandil,2014-09-18,16:00,18:45
+6653,3353,Calidad,Calidad – Módulo 6653,Tandil,2014-09-25,16:00,19:15
+6753,3553,Programación y control de la Producción,Programación y control de la Producción – Módulo 6753,Buenos Aires,2014-09-30,14:00,19:45
+6853,3553,Programación y control de la Producción,Programación y control de la Producción – Módulo 6853,Buenos Aires,2014-10-01,14:00,20:00
+6953,3353,Costos,Costos – Módulo 6953,Tandil,2014-10-02,16:00,19:00
+7053,3353,Mantenimiento,Mantenimiento – Módulo 7053,Tandil,2014-10-09,16:00,19:00
+7153,3353,"Higiene, seguridad y medio ambiente","Higiene, seguridad y medio ambiente – Módulo 7153",Tandil,2014-10-16,16:00,18:45
+7253,3653,Layout,Layout – Módulo 7253,Buenos Aires,2014-10-23,09:00,12:00
+7353,3353,Gestión,Gestión – Módulo 7353,Tandil,2014-10-23,16:00,19:00
+7453,3753,8 Pérdidas,8 Pérdidas – Módulo 7453,Tandil,2014-10-30,10:00,11:15
+7553,3753,Programa 5S,Programa 5S – Módulo 7553,Tandil,2014-10-30,11:30,13:00
+7653,3753,8 Pérdidas,8 Pérdidas – Módulo 7653,Tandil,2014-10-30,13:30,15:00
+7753,3753,Programa 5S,Programa 5S – Módulo 7753,Tandil,2014-10-30,15:00,16:30
+7853,3653,Programación y control de la Producción,Programación y control de la Producción – Módulo 7853,Buenos Aires,2014-10-31,13:00,16:00
+7953,3653,Programación y control de la Producción,Programación y control de la Producción – Módulo 7953,Buenos Aires,2014-11-03,09:00,12:15
+8053,3653,Programación y control de la Producción,Programación y control de la Producción – Módulo 8053,Buenos Aires,2014-11-03,13:00,15:45
+8153,3653,Programación y control de la Producción,Programación y control de la Producción – Módulo 8153,Buenos Aires,2014-11-04,09:00,12:00
+8253,3653,Diagnóstico,Diagnóstico – Módulo 8253,Buenos Aires,2014-11-04,13:00,16:00
+8353,3653,Diagnóstico,Diagnóstico – Módulo 8353,Buenos Aires,2014-11-05,09:00,12:15
+8453,3753,Organización de la Producción,Organización de la Producción – Módulo 8453,Tandil,2014-11-06,10:00,13:15
+8553,3753,Organización de la Producción,Organización de la Producción – Módulo 8553,Tandil,2014-11-06,13:30,16:30
+8653,3653,Diagnóstico,Diagnóstico – Módulo 8653,Buenos Aires,2014-11-06,09:00,12:15
+8753,3653,Diagnóstico,Diagnóstico – Módulo 8753,Buenos Aires,2014-11-06,13:00,16:15
+8853,3753,Calidad,Calidad – Módulo 8853,Tandil,2014-11-13,10:00,12:45
+8953,3753,Calidad,Calidad – Módulo 8953,Tandil,2014-11-13,13:30,16:45
+9053,3853,8 Pérdidas,8 Pérdidas – Módulo 9053,Mar del Plata,2015-04-21,14:00,16:45
+9153,3853,Programa 5S,Programa 5S – Módulo 9153,Mar del Plata,2015-04-28,14:00,16:45
+9253,3853,Estudio del trabajo,Estudio del trabajo – Módulo 9253,Mar del Plata,2015-05-05,14:00,16:45
+9353,3853,Organización de la Producción,Organización de la Producción – Módulo 9353,Mar del Plata,2015-05-12,14:00,16:45
+9453,4353,8 Pérdidas,8 Pérdidas – Módulo 9453,Tandil,2015-05-13,10:00,13:00
+9553,3853,Organización de la Producción,Organización de la Producción – Módulo 9553,Mar del Plata,2015-05-19,14:00,17:00
+9653,4353,Programa 5S,Programa 5S – Módulo 9653,Tandil,2015-05-21,10:00,13:00
+9753,3853,Calidad,Calidad – Módulo 9753,Mar del Plata,2015-05-26,14:00,17:15
+9853,3853,Costos,Costos – Módulo 9853,Mar del Plata,2015-06-02,14:00,17:15
+9953,4353,Organización de la Producción,Organización de la Producción – Módulo 9953,Tandil,2015-06-04,10:00,13:00
+10053,3853,Costos,Costos – Módulo 10053,Mar del Plata,2015-06-09,14:00,17:15
+10153,3853,Organización de la Producción,Organización de la Producción – Módulo 10153,Mar del Plata,2015-06-09,14:00,17:15
+10253,4353,Calidad,Calidad – Módulo 10253,Tandil,2015-06-11,10:00,13:00
+10353,3853,Gestión,Gestión – Módulo 10353,Mar del Plata,2015-06-23,14:00,17:00
+10453,4253,8 Pérdidas,8 Pérdidas – Módulo 10453,Tandil,2015-06-25,10:00,13:15
+10553,4253,Programa 5S,Programa 5S – Módulo 10553,Tandil,2015-07-02,10:00,13:00
+10653,4253,Organización de la Producción,Organización de la Producción – Módulo 10653,Tandil,2015-07-09,10:00,12:45
+10753,3953,8 Pérdidas,8 Pérdidas – Módulo 10753,Tandil,2015-07-30,14:00,17:00
+10853,4253,Calidad,Calidad – Módulo 10853,Tandil,2015-07-30,10:00,13:00
+10953,3953,Programa 5S,Programa 5S – Módulo 10953,Tandil,2015-08-06,14:00,16:45
+11053,4053,8 Pérdidas,8 Pérdidas – Módulo 11053,Nicaragua,2015-08-10,13:00,18:00
+11153,3953,Estudio del trabajo,Estudio del trabajo – Módulo 11153,Tandil,2015-08-13,14:00,17:15
+11253,4053,Calidad,Calidad – Módulo 11253,Nicaragua,2015-08-14,13:00,17:45
+11353,4053,Calidad,Calidad – Módulo 11353,Nicaragua,2015-08-14,08:00,12:00
+11453,3953,Organización de la Producción,Organización de la Producción – Módulo 11453,Tandil,2015-08-20,14:00,17:00
+11553,3953,Organización de la Producción,Organización de la Producción – Módulo 11553,Tandil,2015-08-27,14:00,17:00
+11653,4053,Organización de la Producción,Organización de la Producción – Módulo 11653,Nicaragua,2015-09-02,13:00,16:00
+11753,3953,Calidad,Calidad – Módulo 11753,Tandil,2015-09-03,14:00,17:00
+11853,4053,Organización de la Producción,Organización de la Producción – Módulo 11853,Nicaragua,2015-09-04,13:00,16:15
+11953,4053,Organización de la Producción,Organización de la Producción – Módulo 11953,Nicaragua,2015-09-05,13:00,15:45
+12053,3953,Costos,Costos – Módulo 12053,Tandil,2015-09-10,14:00,17:15
+12153,3953,Gestión,Gestión – Módulo 12153,Tandil,2015-09-17,14:00,17:00
+12253,4053,Diagnóstico,Diagnóstico – Módulo 12253,Nicaragua,2015-10-08,13:00,17:45
+12353,4153,Organización de la Producción,Organización de la Producción – Módulo 12353,Tandil,2015-10-29,10:00,11:15
+12453,4153,Layout,Layout – Módulo 12453,Tandil,2015-10-29,11:30,13:00
+12553,4153,Calidad,Calidad – Módulo 12553,Tandil,2015-10-29,14:00,14:45
+12653,4153,Diagnóstico,Diagnóstico – Módulo 12653,Tandil,2015-11-05,10:00,13:00
+12753,4153,Diagnóstico,Diagnóstico – Módulo 12753,Tandil,2015-11-05,14:00,17:00
+12853,4453,8 Pérdidas,8 Pérdidas – Módulo 12853,Mar del Plata,2016-04-12,14:00,17:00
+12953,4453,Programa 5S,Programa 5S – Módulo 12953,Mar del Plata,2016-04-19,14:00,17:00
+13053,4453,Estudio del trabajo,Estudio del trabajo – Módulo 13053,Mar del Plata,2016-04-26,14:00,17:00
+13153,4453,Organización de la Producción,Organización de la Producción – Módulo 13153,Mar del Plata,2016-05-03,14:00,16:45
+13253,4753,Programa 5S,Programa 5S – Módulo 13253,Buenos Aires,2016-05-09,14:00,16:15
+13353,4753,8 Pérdidas,8 Pérdidas – Módulo 13353,Buenos Aires,2016-05-09,16:00,18:00
+13453,4753,Layout,Layout – Módulo 13453,Buenos Aires,2016-05-09,18:00,19:45
+13553,4453,Programación y control de la Producción,Programación y control de la Producción – Módulo 13553,Mar del Plata,2016-05-10,14:00,17:00
+13653,4453,Calidad,Calidad – Módulo 13653,Mar del Plata,2016-05-17,14:00,17:00
+13753,4453,Gestión,Gestión – Módulo 13753,Mar del Plata,2016-05-24,14:00,17:00
+13853,4453,Organización de la Producción,Organización de la Producción – Módulo 13853,Mar del Plata,2016-05-31,14:00,17:15
+13953,4853,Organización de la Producción,Organización de la Producción – Módulo 13953,Buenos Aires,2016-07-13,14:00,20:00
+14053,4853,Programación y control de la Producción,Programación y control de la Producción – Módulo 14053,Buenos Aires,2016-07-14,14:00,20:15
+14153,4853,TOC,TOC – Módulo 14153,Buenos Aires,2016-07-15,14:00,19:45
+14253,4653,Cambio rápido,Cambio rápido – Módulo 14253,Mar del Plata,2016-08-23,09:00,12:00
+14353,4653,Programación y control de la Producción,Programación y control de la Producción – Módulo 14353,Mar del Plata,2016-08-23,13:00,16:15
+14453,4653,Logística,Logística – Módulo 14453,Mar del Plata,2016-08-24,13:00,16:00
+14553,4653,Organización de la Producción,Organización de la Producción – Módulo 14553,Mar del Plata,2016-08-24,14:00,17:00
+14653,4653,Organización de la Producción,Organización de la Producción – Módulo 14653,Mar del Plata,2016-08-25,09:00,11:45
+14753,4653,Organización de la Producción,Organización de la Producción – Módulo 14753,Mar del Plata,2016-08-25,13:00,15:45
+14853,4553,8 Pérdidas,8 Pérdidas – Módulo 14853,Tandil,2016-09-14,14:00,16:45
+14953,4553,Programa 5S,Programa 5S – Módulo 14953,Tandil,2016-09-21,14:00,16:45
+15053,4553,Estudio del trabajo,Estudio del trabajo – Módulo 15053,Tandil,2016-09-28,14:00,17:00
+15153,4553,Programación y control de la Producción,Programación y control de la Producción – Módulo 15153,Tandil,2016-10-05,14:00,16:45
+15253,5053,Costos,Costos – Módulo 15253,General Pico,2016-10-12,16:00,20:00
+15353,4553,Organización de la Producción,Organización de la Producción – Módulo 15353,Tandil,2016-10-12,14:00,17:00
+15453,5053,Costos,Costos – Módulo 15453,General Pico,2016-10-13,16:00,20:15
+15553,5053,Costos,Costos – Módulo 15553,General Pico,2016-10-14,16:00,20:00
+15653,4553,Gestión de stocks,Gestión de stocks – Módulo 15653,Tandil,2016-10-19,14:00,17:15
+15754,5154,Organización de la Producción,Organización de la Producción – Módulo 15754,Tandil,2016-10-26,10:00,13:15
+15854,5154,Estudio del trabajo,Estudio del trabajo – Módulo 15854,Tandil,2016-10-26,14:00,16:45
+15953,4553,Calidad,Calidad – Módulo 15953,Tandil,2016-10-26,14:00,17:00
+16053,4953,8 Pérdidas,8 Pérdidas – Módulo 16053,Buenos Aires,2016-11-01,09:00,12:00
+16154,5154,Diagnóstico,Diagnóstico – Módulo 16154,Tandil,2016-11-02,10:00,12:45
+16253,5153,Organización de la Producción,Organización de la Producción – Módulo 16253,Tandil,2016-11-02,14:00,17:00
+16353,4553,Organización de la Producción,Organización de la Producción – Módulo 16353,Tandil,2016-11-02,14:00,17:00
+16454,5254,Recursos Humanos,Recursos Humanos – Módulo 16454,Tandil,2016-11-03,13:00,15:15
+16553,5153,Diagnóstico,Diagnóstico – Módulo 16553,Tandil,2016-11-09,10:00,12:15
+16653,5153,Diagnóstico,Diagnóstico – Módulo 16653,Tandil,2016-11-23,14:00,16:00
+16754,5254,Recursos Humanos,Recursos Humanos – Módulo 16754,Tandil,2016-11-24,13:00,15:45
+16853,5353,Programa 5S,Programa 5S – Módulo 16853,Tandil,2017-04-05,17:00,20:00
+16953,5453,8 Pérdidas,8 Pérdidas – Módulo 16953,Mar del Plata,2017-04-11,14:00,17:15
+17053,5453,Programa 5S,Programa 5S – Módulo 17053,Mar del Plata,2017-04-18,14:00,17:15
+17153,5453,Estudio del trabajo,Estudio del trabajo – Módulo 17153,Mar del Plata,2017-04-25,14:00,17:00
+17254,5554,Recursos Humanos,Recursos Humanos – Módulo 17254,Tandil,2017-05-01,13:15,17:00
+17353,5453,Programación y control de la Producción,Programación y control de la Producción – Módulo 17353,Mar del Plata,2017-05-02,14:00,17:00
+17453,5453,Organización de la Producción,Organización de la Producción – Módulo 17453,Mar del Plata,2017-05-09,14:00,16:45
+17553,5353,Kaizen,Kaizen – Módulo 17553,Tandil,2017-06-01,17:00,20:15
+17653,5653,8 Pérdidas,8 Pérdidas – Módulo 17653,Mar del Plata,2017-06-28,18:00,20:45
+17753,5653,Programa 5S,Programa 5S – Módulo 17753,Mar del Plata,2017-07-05,18:00,20:45
+17853,5653,Layout,Layout – Módulo 17853,Mar del Plata,2017-07-12,18:00,21:00
+17953,5653,Programación y control de la Producción,Programación y control de la Producción – Módulo 17953,Mar del Plata,2017-07-19,18:00,21:00
+18053,5653,Costos,Costos – Módulo 18053,Mar del Plata,2017-07-26,18:00,21:15
+18153,5753,8 Pérdidas,8 Pérdidas – Módulo 18153,Tierra del Fuego,2017-07-27,17:00,20:00
+18253,5753,Layout,Layout – Módulo 18253,Tierra del Fuego,2017-08-01,17:00,20:15
+18354,6354,Programa 5S,Programa 5S – Módulo 18354,Tandil,2017-08-02,09:00,17:15
+18453,5653,Gestión de stocks,Gestión de stocks – Módulo 18453,Mar del Plata,2017-08-02,18:00,21:00
+18554,6354,Programa 5S,Programa 5S – Módulo 18554,Tandil,2017-08-08,13:00,16:45
+18653,5653,Calidad,Calidad – Módulo 18653,Mar del Plata,2017-08-09,18:00,21:00
+18753,5353,Gestión,Gestión – Módulo 18753,Tandil,2017-08-10,17:00,20:00
+18854,6354,Programa 5S,Programa 5S – Módulo 18854,Tandil,2017-08-15,13:00,16:45
+18953,5653,Organización de la Producción,Organización de la Producción – Módulo 18953,Mar del Plata,2017-08-16,18:00,20:45
+19053,5953,Gestión,Gestión – Módulo 19053,Mar del Plata,2017-08-19,09:00,17:15
+19154,6354,Programa 5S,Programa 5S – Módulo 19154,Tandil,2017-08-29,13:00,17:00
+19253,5353,Recursos Humanos,Recursos Humanos – Módulo 19253,Tandil,2017-09-21,17:00,20:45
+19353,6053,Programación y control de la Producción,Programación y control de la Producción – Módulo 19353,Buenos Aires,2017-09-27,14:00,20:15
+19453,6053,Nivelación de la producción,Nivelación de la producción – Módulo 19453,Buenos Aires,2017-09-28,14:00,20:00
+19554,6454,Mejora de la productividad,Mejora de la productividad – Módulo 19554,Benito Juarez,2017-11-03,09:00,15:00
+19653,6153,Costos,Costos – Módulo 19653,Mar del Plata,2017-11-21,14:00,17:00
+19753,6153,Costos,Costos – Módulo 19753,Mar del Plata,2017-11-23,14:00,17:00
+19854,6254,Recursos Humanos,Recursos Humanos – Módulo 19854,Tandil,2017-12-11,12:00,16:00
+19953,6153,Costos,Costos – Módulo 19953,Mar del Plata,2017-12-14,14:00,17:15
+20053,6153,Costos,Costos – Módulo 20053,Mar del Plata,2017-12-20,14:00,16:45
+20154,6654,Recursos Humanos,Recursos Humanos – Módulo 20154,Tandil,2018-04-16,13:30,16:15
+20253,6553,Mejora de la productividad,Mejora de la productividad – Módulo 20253,Tandil,2018-04-17,14:00,16:45
+20354,6754,Programa 5S,Programa 5S – Módulo 20354,Benito Juarez,2018-04-20,09:30,14:45
+20454,6654,Recursos Humanos,Recursos Humanos – Módulo 20454,Tandil,2018-04-23,13:30,16:30
+20553,6553,Organización de la Producción,Organización de la Producción – Módulo 20553,Tandil,2018-04-24,14:00,17:00
+20654,6754,Recursos Humanos,Recursos Humanos – Módulo 20654,Benito Juarez,2018-04-27,09:30,14:45
+20753,6553,Layout,Layout – Módulo 20753,Tandil,2018-05-01,14:00,16:45
+20854,6854,Gestión,Gestión – Módulo 20854,Tandil,2018-05-02,08:30,10:30
+20953,6553,Calidad,Calidad – Módulo 20953,Tandil,2018-05-08,14:00,17:00
+21054,6854,Gestión,Gestión – Módulo 21054,Tandil,2018-05-09,08:30,11:15
+21154,6754,Layout,Layout – Módulo 21154,Benito Juarez,2018-05-11,09:39,14:45
+21253,6553,,Módulo – Módulo 21253,Tandil,2018-05-15,14:00,17:00
+21354,6854,Programa 5S,Programa 5S – Módulo 21354,Tandil,2018-05-16,08:30,10:15
+21453,6553,,Módulo – Módulo 21453,Tandil,2018-05-29,14:00,16:45
+21553,6953,Planificación estratégica,Planificación estratégica – Módulo 21553,Tandil,2018-05-30,14:00,17:00
+21654,6854,Gestión,Gestión – Módulo 21654,Tandil,2018-06-04,14:00,15:45
+21753,7053,Mejora de la productividad,Mejora de la productividad – Módulo 21753,Mar del Plata,2018-07-03,14:00,17:00
+21853,7053,Layout,Layout – Módulo 21853,Mar del Plata,2018-07-10,14:00,17:00
+21953,6953,Mejora de la productividad,Mejora de la productividad – Módulo 21953,Tandil,2018-07-11,14:00,17:15
+22053,7053,Organización de la Producción,Organización de la Producción – Módulo 22053,Mar del Plata,2018-07-17,14:00,17:00
+22153,7053,Calidad,Calidad – Módulo 22153,Mar del Plata,2018-07-24,14:00,17:00
+22253,7053,,Módulo – Módulo 22253,Mar del Plata,2018-07-31,14:00,17:00
+22353,7353,Costos,Costos – Módulo 22353,Tandil,2018-08-08,13:00,17:00
+22453,7053,,Módulo – Módulo 22453,Mar del Plata,2018-08-14,14:00,17:15
+22553,7353,Costos,Costos – Módulo 22553,Tandil,2018-08-15,13:00,17:00
+22654,6954,Recursos Humanos,Recursos Humanos – Módulo 22654,Tandil,2018-08-21,17:00,19:45
+22753,7353,Costos,Costos – Módulo 22753,Tandil,2018-08-22,13:00,16:45
+22853,7253,Mejora de la productividad,Mejora de la productividad – Módulo 22853,Mar del Plata,2018-09-13,08:30,11:45
+22953,7153,Mejora de la productividad,Mejora de la productividad – Módulo 22953,Olavarría,2018-10-16,14:00,17:00
+23053,7153,Estudio del trabajo,Estudio del trabajo – Módulo 23053,Olavarría,2018-10-17,09:00,11:45
+23154,7154,Programa 5S,Programa 5S – Módulo 23154,Olavarría,2018-10-23,14:00,17:00
+23254,7154,Gestión de stocks,Gestión de stocks – Módulo 23254,Olavarría,2018-10-24,09:00,12:00
+23354,6954,Marketing y ventas,Marketing y ventas – Módulo 23354,Tandil,2018-10-30,14:00,17:15
+23453,7153,Programación y control de la Producción,Programación y control de la Producción – Módulo 23453,Olavarría,2018-10-30,14:00,17:00
+23553,7153,Nivelación de la producción,Nivelación de la producción – Módulo 23553,Olavarría,2018-10-31,09:00,12:00
+23653,7153,Calidad,Calidad – Módulo 23653,Olavarría,2018-11-06,14:00,17:00
+23753,7153,Mejora de la productividad,Mejora de la productividad – Módulo 23753,Olavarría,2018-11-07,09:00,11:45
+23853,7853,Kaizen,Kaizen – Módulo 23853,Buenos Aires,2018-12-27,08:30,12:00
+23953,7853,Kaizen,Kaizen – Módulo 23953,Buenos Aires,2018-12-27,13:30,16:15
+24053,7853,Kaizen,Kaizen – Módulo 24053,Buenos Aires,2018-12-28,08:30,09:45
+24153,7853,Kaizen,Kaizen – Módulo 24153,Buenos Aires,2018-12-28,10:00,11:45
+24254,8054,Recursos Humanos,Recursos Humanos – Módulo 24254,Tandil,2019-04-26,13:00,16:00
+24353,8253,Estudio del trabajo,Estudio del trabajo – Módulo 24353,Tandil,2019-04-30,14:00,17:00
+24453,8353,Costos,Costos – Módulo 24453,Santiago del Estero,2019-05-07,17:00,20:15
+24554,8054,Recursos Humanos,Recursos Humanos – Módulo 24554,Tandil,2019-05-08,13:00,15:45
+24653,8353,Costos,Costos – Módulo 24653,Santiago del Estero,2019-05-08,17:00,20:30
+24753,8153,Costos,Costos – Módulo 24753,Olavarría,2019-05-14,14:00,17:00
+24853,8153,Costos,Costos – Módulo 24853,Olavarría,2019-05-15,09:00,12:15
+24953,8253,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 24953,Tandil,2019-05-16,14:00,17:00
+25053,8153,Costos,Costos – Módulo 25053,Olavarría,2019-05-21,14:00,16:45
+25153,8153,Costos,Costos – Módulo 25153,Olavarría,2019-05-22,09:00,12:15
+25253,8453,Mejora de la productividad,Mejora de la productividad – Módulo 25253,Tres Arroyos,2019-05-29,14:00,17:15
+25353,8453,Estudio del trabajo,Estudio del trabajo – Módulo 25353,Tres Arroyos,2019-05-30,09:00,12:15
+25454,8454,Programa 5S,Programa 5S – Módulo 25454,Tres Arroyos,2019-06-05,14:00,17:00
+25554,8454,Nivelación de la producción,Nivelación de la producción – Módulo 25554,Tres Arroyos,2019-06-06,09:00,11:45
+25653,8453,Programación y control de la Producción,Programación y control de la Producción – Módulo 25653,Tres Arroyos,2019-06-12,14:00,16:45
+25753,8453,Gestión de stocks,Gestión de stocks – Módulo 25753,Tres Arroyos,2019-06-13,09:00,12:00
+25853,8453,Calidad,Calidad – Módulo 25853,Tres Arroyos,2019-06-19,14:00,16:45
+25953,8453,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 25953,Tres Arroyos,2019-06-20,09:00,12:00
+26053,8753,Layout,Layout – Módulo 26053,Córdoba,2019-07-02,13:00,16:00
+26153,8753,Diagnóstico,Diagnóstico – Módulo 26153,Córdoba,2019-07-05,09:00,16:00
+26253,8553,Costos,Costos – Módulo 26253,Mar del Plata,2019-08-13,14:00,17:00
+26353,8553,Costos,Costos – Módulo 26353,Mar del Plata,2019-08-16,14:00,17:00
+26453,8553,Costos,Costos – Módulo 26453,Mar del Plata,2019-08-20,14:00,16:45
+26553,8653,Costos,Costos – Módulo 26553,Tandil,2019-08-21,14:00,16:45
+26653,8653,Costos,Costos – Módulo 26653,Tandil,2019-08-22,09:00,12:00
+26753,8553,Costos,Costos – Módulo 26753,Mar del Plata,2019-08-23,14:00,17:15
+26853,8653,Costos,Costos – Módulo 26853,Tandil,2019-08-28,14:00,16:45
+26953,8653,Costos,Costos – Módulo 26953,Tandil,2019-08-29,09:00,12:00
+27053,8953,8 Pérdidas,8 Pérdidas – Módulo 27053,Santiago del Estero,2019-09-04,17:00,20:15
+27153,8853,Costos,Costos – Módulo 27153,Tres Arroyos,2019-10-02,14:00,17:00
+27254,8854,Costos,Costos – Módulo 27254,Tres Arroyos,2019-10-03,09:00,12:00
+27353,8853,Costos,Costos – Módulo 27353,Tres Arroyos,2019-10-09,14:00,16:45
+27453,8853,Costos,Costos – Módulo 27453,Tres Arroyos,2019-10-10,09:00,12:15
+27553,9053,8 Pérdidas,8 Pérdidas – Módulo 27553,Olavarría,2019-11-06,14:00,17:00
+27653,9053,Estudio del trabajo,Estudio del trabajo – Módulo 27653,Olavarría,2019-11-07,09:00,12:15
+27754,9054,Programa 5S,Programa 5S – Módulo 27754,Olavarría,2019-11-13,14:00,16:45
+27854,9054,Nivelación de la producción,Nivelación de la producción – Módulo 27854,Olavarría,2019-11-14,09:00,12:00
+27953,9053,Programación y control de la Producción,Programación y control de la Producción – Módulo 27953,Olavarría,2019-11-20,14:00,17:15
+28054,9054,Gestión de stocks,Gestión de stocks – Módulo 28054,Olavarría,2019-11-21,09:00,14:15
+28153,9053,Calidad,Calidad – Módulo 28153,Olavarría,2019-11-27,14:00,17:00
+28253,9053,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 28253,Olavarría,2019-11-28,09:00,11:45
+28354,9254,Recursos Humanos,Recursos Humanos – Módulo 28354,Buenos Aires,2020-05-08,13:00,16:00
+28454,9354,Diagnóstico,Diagnóstico – Módulo 28454,Tandil,2020-05-14,08:00,11:45
+28553,9653,Recursos Humanos,Recursos Humanos – Módulo 28553,Mar del Plata,2020-05-14,14:30,15:30
+28654,9254,Recursos Humanos,Recursos Humanos – Módulo 28654,Buenos Aires,2020-05-15,13:00,15:45
+28754,9354,Programa 5S,Programa 5S – Módulo 28754,Tandil,2020-05-15,08:00,12:00
+28853,9553,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 28853,Mar del Plata,2020-05-15,17:00,18:15
+28953,9453,Costos,Costos – Módulo 28953,Balcarce,2020-05-19,17:00,20:00
+29053,9753,Calidad,Calidad – Módulo 29053,Mar del Plata,2020-05-20,09:00,10:45
+29154,9854,Pymes familiares,Pymes familiares – Módulo 29154,Rauch,2020-05-25,13:30,16:30
+29254,10154,Diagnóstico,Diagnóstico – Módulo 29254,Uruguay,2020-05-25,09:00,12:00
+29354,10154,Planificación estratégica,Planificación estratégica – Módulo 29354,Uruguay,2020-05-25,13:00,16:45
+29454,10154,8 Pérdidas,8 Pérdidas – Módulo 29454,Uruguay,2020-05-26,09:00,12:00
+29554,10154,Programa 5S,Programa 5S – Módulo 29554,Uruguay,2020-05-26,13:00,17:00
+29654,9954,Programa 5S,Programa 5S – Módulo 29654,Olavarría,2020-05-27,09:00,12:15
+29754,10154,Mejora de la productividad,Mejora de la productividad – Módulo 29754,Uruguay,2020-05-27,09:00,12:15
+29854,10154,Mejora de la productividad,Mejora de la productividad – Módulo 29854,Uruguay,2020-05-27,13:00,16:45
+29954,10154,Mejora de la productividad,Mejora de la productividad – Módulo 29954,Uruguay,2020-05-28,09:00,13:00
+30054,10154,Mejora de la productividad,Mejora de la productividad – Módulo 30054,Uruguay,2020-05-28,13:00,14:45
+30153,10453,Costos,Costos – Módulo 30153,Colombia,2020-06-10,08:00,12:00
+30253,10753,Programa 5S,Programa 5S – Módulo 30253,Tres Arroyos,2020-06-12,09:00,09:45
+30353,10653,Programa 5S,Programa 5S – Módulo 30353,Mar del Plata,2020-06-16,17:00,19:45
+30453,10553,Costos,Costos – Módulo 30453,Colombia,2020-06-19,08:00,11:45
+30553,10653,Layout,Layout – Módulo 30553,Mar del Plata,2020-06-23,17:00,19:45
+30653,10353,Cambio rápido,Cambio rápido – Módulo 30653,Buenos Aires,2020-06-24,14:00,17:45
+30753,10353,Programación y control de la Producción,Programación y control de la Producción – Módulo 30753,Buenos Aires,2020-06-25,09:00,13:00
+30853,10353,Gestión de stocks,Gestión de stocks – Módulo 30853,Buenos Aires,2020-06-25,14:00,17:00
+30953,10353,Costos,Costos – Módulo 30953,Buenos Aires,2020-06-26,09:00,18:15
+31053,10853,Programa 5S,Programa 5S – Módulo 31053,Mar del Plata,2020-06-26,09:00,10:00
+31153,10653,Programación y control de la Producción,Programación y control de la Producción – Módulo 31153,Mar del Plata,2020-06-30,17:00,19:45
+31253,11053,Programa 5S,Programa 5S – Módulo 31253,Bahía Blanca,2020-06-30,17:00,20:00
+31353,10653,Gestión de stocks,Gestión de stocks – Módulo 31353,Mar del Plata,2020-07-07,17:00,20:00
+31453,11153,Kaizen,Kaizen – Módulo 31453,Mar del Plata,2020-07-09,18:30,21:00
+31553,11253,Mantenimiento,Mantenimiento – Módulo 31553,Mar del Plata,2020-07-09,17:00,20:15
+31653,11253,Mantenimiento,Mantenimiento – Módulo 31653,Mar del Plata,2020-07-10,17:00,19:45
+31753,11153,Programa 5S,Programa 5S – Módulo 31753,Mar del Plata,2020-07-24,18:30,21:15
+31853,10353,Tablero de comando,Tablero de comando – Módulo 31853,Buenos Aires,2020-07-28,09:00,12:45
+31953,11453,Mantenimiento,Mantenimiento – Módulo 31953,Mar del Plata,2020-09-01,17:00,19:45
+32054,11554,Pymes familiares,Pymes familiares – Módulo 32054,Tandil,2020-09-03,08:30,11:15
+32153,11653,Logística,Logística – Módulo 32153,Mar del Plata,2020-09-04,10:00,17:00
+32253,11853,Logística,Logística – Módulo 32253,Tandil,2020-09-11,10:00,16:45
+32353,11953,Logística,Logística – Módulo 32353,Lobos,2020-09-23,10:00,17:00
+32454,12354,Programa 5S,Programa 5S – Módulo 32454,Tandil,2020-10-01,13:30,16:15
+32553,12553,Programa 5S,Programa 5S – Módulo 32553,Mar del Plata,2020-10-06,13:00,16:15
+32653,12553,Programa 5S,Programa 5S – Módulo 32653,Mar del Plata,2020-10-08,13:00,15:45
+32754,12354,Programa 5S,Programa 5S – Módulo 32754,Tandil,2020-10-08,13:30,16:30
+32854,12354,Programa 5S,Programa 5S – Módulo 32854,Tandil,2020-11-02,13:00,16:15
+32953,12553,Programa 5S,Programa 5S – Módulo 32953,Mar del Plata,2020-11-11,09:00,12:45
+33053,12453,Costos,Costos – Módulo 33053,Buenos Aires,2020-11-18,09:00,16:00
+33154,12454,Marketing y ventas,Marketing y ventas – Módulo 33154,Buenos Aires,2020-11-19,13:00,16:00
+33254,12454,Recursos Humanos,Recursos Humanos – Módulo 33254,Buenos Aires,2020-11-20,09:00,12:30
+33353,12453,Programación y control de la Producción,Programación y control de la Producción – Módulo 33353,Buenos Aires,2020-11-23,13:30,16:15
+33454,12454,Logística,Logística – Módulo 33454,Buenos Aires,2020-11-24,09:00,12:00
+33553,12453,Diagnóstico,Diagnóstico – Módulo 33553,Buenos Aires,2020-11-24,13:00,16:00
+33653,12453,Diagnóstico,Diagnóstico – Módulo 33653,Buenos Aires,2020-11-25,13:00,15:45
+33753,12453,Mantenimiento,Mantenimiento – Módulo 33753,Buenos Aires,2020-11-26,09:00,12:00
+33853,12453,Simulación,Simulación – Módulo 33853,Buenos Aires,2020-11-30,09:00,12:15
+33954,12354,Programa 5S,Programa 5S – Módulo 33954,Tandil,2020-11-30,13:00,16:15
+34053,12553,Programa 5S,Programa 5S – Módulo 34053,Mar del Plata,2020-12-09,08:30,12:15
+34153,12653,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 34153,Mozambique,2020-09-23,08:00,10:00
+34253,12653,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 34253,Mozambique,2020-09-23,14:00,16:15
+34353,12653,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 34353,Mozambique,2020-09-24,14:00,15:45
+34453,12653,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 34453,Mozambique,2020-09-25,08:00,10:15
+34553,12753,Calidad,Calidad – Módulo 34553,Bahía Blanca,2020-07-01,08:30,09:45
+34653,12753,Recursos Humanos,Recursos Humanos – Módulo 34653,Bahía Blanca,2020-07-01,10:30,11:15
+34753,12453,Simulación,Simulación – Módulo 34753,Buenos Aires,2020-11-26,13:00,16:15
+34853,12453,Simulación,Simulación – Módulo 34853,Buenos Aires,2020-11-27,09:00,12:00
+34953,12453,Organización de la Producción,Organización de la Producción – Módulo 34953,Buenos Aires,2020-11-23,09:00,11:45
+35053,12853,Marketing y ventas,Marketing y ventas – Módulo 35053,Colombia,2020-05-08,09:00,12:15
+35153,12953,Marketing y ventas,Marketing y ventas – Módulo 35153,Colombia,2020-05-14,09:00,11:45
+35254,6954,Mejora de la productividad,Mejora de la productividad – Módulo 35254,Tandil,2018-07-11,14:00,17:00
+35354,8254,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 35354,Tandil,2019-05-16,14:00,17:15
+35454,5154,Diagnóstico,Diagnóstico – Módulo 35454,Tandil,2016-11-09,10:00,12:00
+35554,5154,Diagnóstico,Diagnóstico – Módulo 35554,Tandil,2016-11-23,14:00,16:00
+35654,5154,Organización de la Producción,Organización de la Producción – Módulo 35654,Tandil,2016-11-02,14:00,17:00
+35754,11654,Logística,Logística – Módulo 35754,Mar del Plata,2020-09-04,10:00,17:15
+35854,11854,Logística,Logística – Módulo 35854,Tandil,2020-09-11,10:00,17:00
+35954,11954,Logística,Logística – Módulo 35954,Lobos,2020-09-23,10:00,17:00
+35253,12553,Programa 5S,Programa 5S – Módulo 35253,Mar del Plata,2021-01-13,08:30,11:15
+111,211,Programa 5S,Programa 5S – Módulo 111,Gral. San Martín,2021-01-29,09:00,12:00
+36054,12354,Programa 5S,Programa 5S – Módulo 36054,Tandil,2021-02-01,13:00,16:00
+36154,12354,Programa 5S,Programa 5S – Módulo 36154,Tandil,2021-01-04,13:00,16:15
+211,211,Programa 5S,Programa 5S – Módulo 211,Gral. San Martín,2021-02-19,09:00,12:15
+142,142,Programa 5S,Programa 5S – Módulo 142,Corrientes Capital,2020-06-04,14:00,16:15
+242,142,8 Pérdidas,8 Pérdidas – Módulo 242,Corrientes Capital,2020-06-16,14:00,16:30
+342,142,Calidad,Calidad – Módulo 342,Corrientes Capital,2020-07-02,14:00,16:30
+442,242,Costos,Costos – Módulo 442,Corrientes Capital,2020-10-15,14:00,16:30
+542,342,Gestión,Gestión – Módulo 542,Paso de Los Libres,2020-09-02,13:00,18:45
+642,342,Marketing y ventas,Marketing y ventas – Módulo 642,Paso de Los Libres,2020-09-03,13:00,19:15
+742,342,Costos,Costos – Módulo 742,Paso de Los Libres,2020-09-04,13:00,19:15
+842,442,Gestión,Gestión – Módulo 842,Bella Vista,2020-09-16,09:00,12:45
+942,442,Marketing y ventas,Marketing y ventas – Módulo 942,Bella Vista,2020-09-25,09:00,13:00
+1042,542,Administración y finanzas,Administración y finanzas – Módulo 1042,Corrientes Capital,2020-11-03,09:00,11:15
+1142,542,Gestión,Gestión – Módulo 1142,Corrientes Capital,2020-11-27,09:00,12:15
+1242,642,Gestión,Gestión – Módulo 1242,Corrientes Capital,2020-12-02,11:00,13:30
+1342,742,Planificación estratégica,Planificación estratégica – Módulo 1342,Corrientes Capital,2020-09-16,14:00,15:45
+1442,842,Costos,Costos – Módulo 1442,Corrientes Capital,2020-10-05,14:00,16:00
+1542,942,Planificación estratégica,Planificación estratégica – Módulo 1542,Corrientes Capital,2020-12-10,11:00,12:30
+1642,942,Recursos Humanos,Recursos Humanos – Módulo 1642,Corrientes Capital,2020-02-10,08:30,10:30
+1742,1042,Calidad,Calidad – Módulo 1742,Corrientes Capital,2021-02-22,12:00,16:00
+36254,12554,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 36254,Azul,2021-02-25,19:30,20:45
+143,143,Costos,Costos – Módulo 143,Formosa,2021-03-11,14:00,16:15
+243,243,Planificación estratégica,Planificación estratégica – Módulo 243,Formosa,2021-03-11,16:00,17:45
+35353,12553,Programa 5S,Programa 5S – Módulo 35353,Mar del Plata,2021-03-10,10:00,13:30
+311,311,Programa 5S,Programa 5S – Módulo 311,Gral. San Martín,2021-03-12,09:00,12:15
+35453,13053,Programa 5S,Programa 5S – Módulo 35453,Mar del Plata,2021-03-11,14:00,16:00
+35553,13053,Programa 5S,Programa 5S – Módulo 35553,Mar del Plata,2021-03-12,14:00,16:00
+36354,12654,Mejora de la productividad,Mejora de la productividad – Módulo 36354,Rauch,2021-03-26,11:00,11:30
+36454,12654,Logística,Logística – Módulo 36454,Rauch,2021-03-26,11:30,12:30
+1842,1142,Gestión,Gestión – Módulo 1842,Corrientes Capital,2111-03-26,09:00,12:45
+1942,1142,Marketing y ventas,Marketing y ventas – Módulo 1942,Corrientes Capital,2021-03-25,13:00,16:45
+2042,1142,Costos,Costos – Módulo 2042,Corrientes Capital,2021-03-26,09:00,13:00
+2142,1142,Calidad,Calidad – Módulo 2142,Corrientes Capital,2021-03-26,13:00,17:15
+411,311,Programa 5S,Programa 5S – Módulo 411,Gral. San Martín,2021-04-02,09:00,12:00
+511,611,Programa 5S,Programa 5S – Módulo 511,Gral. San Martín,2021-04-01,17:00,19:15
+36554,12754,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 36554,Tandil,2021-04-01,10:00,11:45
+35653,13153,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 35653,Mar del Plata,2021-04-05,13:00,15:00
+141,141,Marketing y ventas,Marketing y ventas – Módulo 141,Resistencia,2021-04-02,08:30,12:15
+611,611,Programa 5S,Programa 5S – Módulo 611,Gral. San Martín,2021-04-08,17:00,19:30
+271,271,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 271,Pto. Madryn,2021-04-02,14:30,15:45
+124,124,Calidad,Calidad – Módulo 124,Rosario,2021-03-25,18:00,20:30
+224,224,Calidad,Calidad – Módulo 224,Alvear,2021-04-06,08:00,13:45
+324,324,Calidad,Calidad – Módulo 324,Rosario,2021-04-09,18:00,20:30
+35753,12553,Programa 5S,Programa 5S – Módulo 35753,Mar del Plata,2021-04-13,09:00,12:15
+711,711,Programa 5S,Programa 5S – Módulo 711,Gral. San Martín,2021-04-19,14:00,16:45
+811,711,8 Pérdidas,8 Pérdidas – Módulo 811,Gral. San Martín,2021-04-19,17:00,19:30
+911,711,Cambio rápido,Cambio rápido – Módulo 911,Gral. San Martín,2021-04-22,14:00,17:45
+1011,711,Layout,Layout – Módulo 1011,Gral. San Martín,2021-04-22,18:00,19:30
+1111,711,Calidad,Calidad – Módulo 1111,Gral. San Martín,2021-04-20,14:00,19:15
+1211,711,Diagnóstico,Diagnóstico – Módulo 1211,Gral. San Martín,2021-04-23,14:00,19:45
+1311,311,Programa 5S,Programa 5S – Módulo 1311,Gral. San Martín,2021-04-23,09:30,12:45
+241,141,Marketing y ventas,Marketing y ventas – Módulo 241,Resistencia,2021-04-24,14:00,17:45
+151,151,Mantenimiento,Mantenimiento – Módulo 151,San Martín,2021-04-21,14:00,19:30
+2242,1242,Programa 5S,Programa 5S – Módulo 2242,Corrientes Capital,2021-04-27,13:30,16:00
+123,223,8 Pérdidas,8 Pérdidas – Módulo 123,Romang,2021-05-05,08:30,11:45
+35853,13253,Recursos Humanos,Recursos Humanos – Módulo 35853,Mar del Plata,2021-05-05,09:00,12:30
+371,371,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 371,Comodoro Rivadavia,2021-04-08,09:00,12:00
+341,241,Trazabilidad,Trazabilidad – Módulo 341,Resistencia,2021-05-08,15:00,16:15
+1411,811,8 Pérdidas,8 Pérdidas – Módulo 1411,Gral. San Martín,2021-04-29,16:30,20:45
+1511,811,Programa 5S,Programa 5S – Módulo 1511,Gral. San Martín,2021-05-04,16:30,17:30
+1611,811,Estudio del trabajo,Estudio del trabajo – Módulo 1611,Gral. San Martín,2021-05-04,17:30,19:00
+1711,811,Cambio rápido,Cambio rápido – Módulo 1711,Gral. San Martín,2021-05-04,19:00,20:30
+1811,811,Nivelación de la producción,Nivelación de la producción – Módulo 1811,Gral. San Martín,2021-05-06,16:30,17:30
+1911,811,Balanceo de línea,Balanceo de línea – Módulo 1911,Gral. San Martín,2021-05-06,17:30,19:00
+2011,811,TOC,TOC – Módulo 2011,Gral. San Martín,2021-05-06,19:00,20:15
+2111,811,Calidad,Calidad – Módulo 2111,Gral. San Martín,2021-05-11,16:30,20:30
+2342,1342,Costos,Costos – Módulo 2342,Corrientes Capital,2021-05-12,14:00,16:15
+424,924,Kaizen,Kaizen – Módulo 424,Alvear,2021-04-12,08:30,10:45
+524,924,Kaizen,Kaizen – Módulo 524,Alvear,2021-04-12,10:30,12:30
+624,824,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 624,Alvear,2021-04-26,08:30,10:30
+724,824,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 724,Alvear,2021-04-26,10:30,12:00
+223,123,8 Pérdidas,8 Pérdidas – Módulo 223,Romang,2021-05-12,08:30,11:45
+2442,1242,Programa 5S,Programa 5S – Módulo 2442,Corrientes Capital,2021-05-18,11:00,13:30
+441,141,Marketing y ventas,Marketing y ventas – Módulo 441,Resistencia,2021-04-30,08:00,12:00
+35953,13353,Gestión,Gestión – Módulo 35953,Mar del Plata,2021-05-20,09:00,12:30
+541,141,Marketing y ventas,Marketing y ventas – Módulo 541,Resistencia,2021-05-31,14:00,18:00
+2211,311,Programa 5S,Programa 5S – Módulo 2211,Gral. San Martín,2021-05-14,09:00,11:45
+2311,311,Programa 5S,Programa 5S – Módulo 2311,Gral. San Martín,2021-06-04,09:00,12:00
+144,844,Calidad,Calidad – Módulo 144,Pto. Iguazú,2021-06-01,16:00,18:15
+244,844,Mejora de la productividad,Mejora de la productividad – Módulo 244,Pto. Iguazú,2021-06-01,15:00,16:00
+641,141,Marketing y ventas,Marketing y ventas – Módulo 641,Resistencia,2021-06-21,14:00,18:00
+323,323,Programación y control de la Producción,Programación y control de la Producción – Módulo 323,Rafaela,2021-05-18,16:30,19:30
+423,323,Programación y control de la Producción,Programación y control de la Producción – Módulo 423,Rafaela,2021-05-20,16:30,19:45
+523,323,Programación y control de la Producción,Programación y control de la Producción – Módulo 523,Rafaela,2021-05-25,16:30,19:30
+623,323,Programación y control de la Producción,Programación y control de la Producción – Módulo 623,Rafaela,2021-05-27,16:30,19:30
+723,423,Programación y control de la Producción,Programación y control de la Producción – Módulo 723,Rafaela,2021-06-01,16:30,19:30
+823,423,Programación y control de la Producción,Programación y control de la Producción – Módulo 823,Rafaela,2021-06-03,16:30,19:15
+923,423,Programación y control de la Producción,Programación y control de la Producción – Módulo 923,Rafaela,2021-06-10,16:30,19:30
+1023,423,Programación y control de la Producción,Programación y control de la Producción – Módulo 1023,Rafaela,2021-06-16,16:30,19:30
+1123,523,Costos,Costos – Módulo 1123,Rafaela,2021-06-15,17:00,19:45
+1223,523,Costos,Costos – Módulo 1223,Rafaela,2021-06-16,17:00,19:15
+1323,523,Costos,Costos – Módulo 1323,Rafaela,2021-06-22,17:00,19:45
+1423,523,Costos,Costos – Módulo 1423,Rafaela,2021-06-23,17:00,19:15
+1523,623,Costos,Costos – Módulo 1523,Rafaela,2021-06-29,16:00,19:30
+1623,623,Costos,Costos – Módulo 1623,Rafaela,2021-06-30,16:00,19:15
+1723,623,Costos,Costos – Módulo 1723,Rafaela,2021-07-01,16:00,19:15
+36654,12854,Estudio del trabajo,Estudio del trabajo – Módulo 36654,Bahía Blanca,2021-06-30,14:00,17:15
+36754,12954,Kaizen,Kaizen – Módulo 36754,Tandil,2021-06-24,17:30,21:45
+36854,12954,Programación y control de la Producción,Programación y control de la Producción – Módulo 36854,Tandil,2021-07-01,17:30,21:15
+36954,12954,Estudio del trabajo,Estudio del trabajo – Módulo 36954,Tandil,2021-07-08,17:30,21:30
+37054,13054,Kaizen,Kaizen – Módulo 37054,Tandil,2021-06-23,13:00,15:45
+37154,13054,Kaizen,Kaizen – Módulo 37154,Tandil,2021-06-25,13:00,15:45
+37254,13154,Kaizen,Kaizen – Módulo 37254,Bahía Blanca,2021-07-01,10:00,12:45
+37354,13154,Kaizen,Kaizen – Módulo 37354,Bahía Blanca,2021-04-08,10:00,13:00
+37454,13354,Programa 5S,Programa 5S – Módulo 37454,Olavarría,2021-06-30,09:00,12:00
+37554,13354,Programa 5S,Programa 5S – Módulo 37554,Olavarría,2021-07-07,09:00,12:00
+37654,13254,Kaizen,Kaizen – Módulo 37654,Tres Arroyos,2021-07-01,10:00,12:45
+37754,13254,Kaizen,Kaizen – Módulo 37754,Tres Arroyos,2021-07-02,10:00,12:45
+344,944,Gestión,Gestión – Módulo 344,Corrientes Capital,2021-06-29,08:30,12:00
+444,944,Planificación estratégica,Planificación estratégica – Módulo 444,Corrientes Capital,2021-06-29,13:00,15:15
+2542,1442,Planificación estratégica,Planificación estratégica – Módulo 2542,Corrientes Capital,2021-06-29,13:00,15:00
+741,341,Marketing y ventas,Marketing y ventas – Módulo 741,Corrientes Capital,2021-06-29,09:00,11:00
+2642,1542,Programa 5S,Programa 5S – Módulo 2642,Formosa,2021-06-22,08:30,11:30
+36053,13453,Kaizen,Kaizen – Módulo 36053,Mar del Plata,2021-07-08,14:00,17:00
+36153,13453,Kaizen,Kaizen – Módulo 36153,Mar del Plata,2021-07-09,14:00,17:00
+36253,13453,Kaizen,Kaizen – Módulo 36253,Mar del Plata,2021-07-23,14:00,17:00
+841,141,Marketing y ventas,Marketing y ventas – Módulo 841,Resistencia,2021-07-23,08:30,12:45
+2742,1642,Gestión,Gestión – Módulo 2742,Corrientes Capital,2021-06-15,10:00,11:45
+2842,1642,Gestión,Gestión – Módulo 2842,Corrientes Capital,2021-06-29,11:00,13:00
+2411,1011,Kaizen,Kaizen – Módulo 2411,San Martín,2021-06-10,16:00,20:15
+2511,1011,Kaizen,Kaizen – Módulo 2511,Gral. San Martín,2021-07-16,14:00,18:15
+2611,1111,Kaizen,Kaizen – Módulo 2611,Gral. San Martín,2021-08-02,14:30,16:15
+2711,1111,Calidad,Calidad – Módulo 2711,Gral. San Martín,2021-08-03,08:30,12:15
+2811,1111,Kaizen,Kaizen – Módulo 2811,Gral. San Martín,2021-08-04,14:00,16:45
+2942,1642,Gestión,Gestión – Módulo 2942,Corrientes Capital,2021-08-03,10:00,12:00
+2911,1111,Planificación estratégica,Planificación estratégica – Módulo 2911,Gral. San Martín,2021-08-05,08:30,12:15
+163,363,Recursos Humanos,Recursos Humanos – Módulo 163,salta,2021-02-18,13:00,15:45
+263,363,Planificación estratégica,Planificación estratégica – Módulo 263,Salta,2021-03-04,13:30,17:45
+363,363,Planificación estratégica,Planificación estratégica – Módulo 363,Salta,2021-03-18,13:30,17:15
+463,363,Planificación estratégica,Planificación estratégica – Módulo 463,Salta,2021-04-01,13:30,17:30
+563,363,Marketing y ventas,Marketing y ventas – Módulo 563,Salta,2021-04-22,13:30,17:00
+663,363,Marketing y ventas,Marketing y ventas – Módulo 663,Salta,2021-05-06,13:00,16:00
+763,363,Costos,Costos – Módulo 763,Salta,2021-05-27,13:30,17:30
+863,1463,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 863,Salta,2021-06-04,09:00,12:00
+963,1463,Calidad,Calidad – Módulo 963,Salta,2021-06-25,09:00,12:15
+1063,1463,Programación y control de la Producción,Programación y control de la Producción – Módulo 1063,Salta,2021-07-23,09:00,11:45
+37854,13454,Kaizen,Kaizen – Módulo 37854,Tandil,2021-08-10,09:00,12:00
+1163,1563,Recursos Humanos,Recursos Humanos – Módulo 1163,Salta,2021-06-10,13:00,16:00
+1263,1563,Programa 5S,Programa 5S – Módulo 1263,Salta,2021-07-22,13:00,16:00
+3011,1211,Marketing y ventas,Marketing y ventas – Módulo 3011,Monserrat,2021-07-27,16:30,20:00
+37954,13554,Planificación estratégica,Planificación estratégica – Módulo 37954,Olavarría,2021-08-11,09:00,12:00
+1363,1963,Planificación estratégica,Planificación estratégica – Módulo 1363,Salta,2021-08-10,14:00,17:00
+36353,13553,Nivelación de la producción,Nivelación de la producción – Módulo 36353,San Martín,2021-08-04,13:00,16:30
+36453,13553,Mantenimiento,Mantenimiento – Módulo 36453,San Martín,2021-08-04,08:30,14:30
+36553,13653,Kaizen,Kaizen – Módulo 36553,Mar del Plata,2021-08-11,09:00,11:45
+36653,13753,Mantenimiento,Mantenimiento – Módulo 36653,Mar del Plata,2021-08-12,09:00,12:00
+544,1044,Planificación estratégica,Planificación estratégica – Módulo 544,Posadas,2021-12-26,08:00,11:45
+644,1144,Planificación estratégica,Planificación estratégica – Módulo 644,Posadas,2021-08-09,08:00,12:15
+3111,1111,Planificación estratégica,Planificación estratégica – Módulo 3111,Gral. San Martín,2021-08-06,08:30,11:30
+38054,13454,Programa 5S,Programa 5S – Módulo 38054,Tandil,2021-08-17,09:30,11:45
+38154,13554,Recursos Humanos,Recursos Humanos – Módulo 38154,Olavarría,2021-08-18,09:00,12:15
+1463,2063,Programa 5S,Programa 5S – Módulo 1463,Salta,2021-07-11,14:00,16:15
+1563,2063,8 Pérdidas,8 Pérdidas – Módulo 1563,Salta,2021-08-05,14:00,17:00
+1663,2063,Calidad,Calidad – Módulo 1663,Salta,2021-08-19,14:00,16:15
+824,724,8 Pérdidas,8 Pérdidas – Módulo 824,Las Parejas,2021-08-03,10:00,12:45
+38254,13554,Marketing y ventas,Marketing y ventas – Módulo 38254,Olavarría,2021-08-25,09:00,12:15
+38354,13654,Kaizen,Kaizen – Módulo 38354,Bahía Blanca,2021-08-05,09:00,13:15
+38454,13754,Kaizen,Kaizen – Módulo 38454,Bahía Blanca,2021-08-04,09:00,13:00
+38554,13654,Kaizen,Kaizen – Módulo 38554,Bahía Blanca,2021-08-24,09:00,13:15
+38654,13754,Kaizen,Kaizen – Módulo 38654,Bahía Blanca,2021-08-25,09:00,13:00
+36753,13153,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 36753,Mar del Plata,2021-08-26,13:00,16:30
+744,1144,Planificación estratégica,Planificación estratégica – Módulo 744,Posadas,2021-08-09,08:00,12:15
+924,1224,Calidad,Calidad – Módulo 924,Rosario,2021-08-25,08:30,14:15
+3211,1311,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 3211,Gral. San Martín,2021-09-01,17:00,20:15
+36853,13653,Kaizen,Kaizen – Módulo 36853,Mar del Plata,2021-09-01,14:00,17:00
+112,412,Kaizen,Kaizen – Módulo 112,San Martín,2021-09-02,17:00,19:45
+941,141,Marketing y ventas,Marketing y ventas – Módulo 941,Resistencia,2021-08-27,08:30,12:15
+38754,13854,Kaizen,Kaizen – Módulo 38754,Tandil,2021-08-03,09:00,13:00
+38854,13854,Kaizen,Kaizen – Módulo 38854,Tandil,2021-08-31,09:00,13:00
+3311,1411,Costos,Costos – Módulo 3311,Gral. San Martín,2021-08-30,17:00,20:00
+3411,1411,Costos,Costos – Módulo 3411,Gral. San Martín,2021-09-06,17:00,20:15
+3511,1311,Programa 5S,Programa 5S – Módulo 3511,Gral. San Martín,2021-09-08,17:00,20:00
+3611,1511,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 3611,Capital Federal,2021-09-09,09:00,16:15
+1763,2063,Recursos Humanos,Recursos Humanos – Módulo 1763,Salta,2021-09-08,14:00,16:15
+3711,1411,Costos,Costos – Módulo 3711,Gral. San Martín,2021-09-13,17:00,20:00
+3811,1311,Cambio rápido,Cambio rápido – Módulo 3811,Gral. San Martín,2021-09-10,17:00,20:00
+3911,1311,Layout,Layout – Módulo 3911,Gral. San Martín,2021-09-15,17:00,20:00
+4011,1311,Balanceo de línea,Balanceo de línea – Módulo 4011,Gral. San Martín,2021-09-17,17:00,20:00
+38954,13954,Recursos Humanos,Recursos Humanos – Módulo 38954,Capital Federal,2021-09-15,16:00,19:15
+1863,1763,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 1863,Salta,2021-09-03,09:00,11:45
+1963,1763,Programa 5S,Programa 5S – Módulo 1963,Salta,2021-09-01,09:00,12:00
+2063,1763,Calidad,Calidad – Módulo 2063,Salta,2021-10-01,09:00,11:45
+2163,1763,Recursos Humanos,Recursos Humanos – Módulo 2163,Salta,2021-10-15,09:00,11:45
+2263,1763,Organización de la Producción,Organización de la Producción – Módulo 2263,Salta,2021-10-29,09:00,12:00
+4111,1311,Nivelación de la producción,Nivelación de la producción – Módulo 4111,Gral. San Martín,2021-09-22,17:00,19:45
+39054,13654,Gestión,Gestión – Módulo 39054,Bahía Blanca,2021-09-22,09:00,12:45
+39154,13754,Gestión,Gestión – Módulo 39154,Bahía Blanca,2021-09-22,09:00,13:00
+4211,1511,Programa 5S,Programa 5S – Módulo 4211,Capital Federal,2021-09-23,09:00,16:15
+4311,1611,Planificación estratégica,Planificación estratégica – Módulo 4311,Gral. San Martín,2021-09-28,17:00,20:00
+2363,2063,Recursos Humanos,Recursos Humanos – Módulo 2363,Salta,2021-09-08,14:00,15:45
+2463,2063,Nivelación de la producción,Nivelación de la producción – Módulo 2463,Salta,2021-10-06,12:00,15:45
+4411,1711,Planificación estratégica,Planificación estratégica – Módulo 4411,Palermo,2021-10-07,15:00,16:00
+4511,1711,Calidad,Calidad – Módulo 4511,Palermo,2021-10-07,15:00,16:00
+4611,1711,Mantenimiento,Mantenimiento – Módulo 4611,Palermo,2021-10-07,15:00,16:00
+4711,1811,8 Pérdidas,8 Pérdidas – Módulo 4711,San Martín,2021-10-05,16:30,20:15
+4811,1811,Nivelación de la producción,Nivelación de la producción – Módulo 4811,San Martín,2021-10-12,16:30,20:45
+4911,1611,Planificación estratégica,Planificación estratégica – Módulo 4911,Gral. San Martín,2021-10-05,17:00,20:00
+5011,1611,Planificación estratégica,Planificación estratégica – Módulo 5011,Gral. San Martín,2021-10-12,17:00,20:15
+5111,1811,Calidad,Calidad – Módulo 5111,San Martín,2021-10-14,16:30,20:15
+1041,141,Marketing y ventas,Marketing y ventas – Módulo 1041,Barranqueras,2021-10-18,13:30,16:30
+5211,1811,Cambio rápido,Cambio rápido – Módulo 5211,San Martín,2021-10-19,16:30,20:15
+36953,13653,Kaizen,Kaizen – Módulo 36953,Mar del Plata,2021-09-30,14:00,17:00
+37053,13653,Kaizen,Kaizen – Módulo 37053,Mar del Plata,2021-10-21,14:00,16:45
+5311,1911,Programa 5S,Programa 5S – Módulo 5311,Gral. San Martín,2021-11-01,09:00,12:15
+212,1212,Kaizen,Kaizen – Módulo 212,San Martín,2021-08-04,10:00,13:30
+312,1412,Kaizen,Kaizen – Módulo 312,San Martín,2021-09-07,10:00,13:15
+412,1512,Kaizen,Kaizen – Módulo 412,San Martín,2021-10-13,10:00,13:30
+512,1612,Kaizen,Kaizen – Módulo 512,San Martín,2021-11-03,10:00,13:30
+5411,2011,Calidad,Calidad – Módulo 5411,Gral. San Martín,2021-11-04,11:30,12:00
+162,162,Calidad,Calidad – Módulo 162,Palpalá,2021-10-12,14:00,19:15
+262,162,Costos,Costos – Módulo 262,Palpalá,2021-10-18,14:00,19:00
+2563,1463,Mejora de la productividad,Mejora de la productividad – Módulo 2563,Salta,2021-09-07,09:00,12:15
+2663,1763,Programa 5S,Programa 5S – Módulo 2663,Salta,2021-09-17,09:00,12:00
+2763,1463,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 2763,Salta,2021-06-04,09:00,12:00
+2863,1463,Programación y control de la Producción,Programación y control de la Producción – Módulo 2863,Salta,2021-06-25,09:00,12:15
+2963,1463,Programación y control de la Producción,Programación y control de la Producción – Módulo 2963,Salta,2021-07-30,09:00,12:15
+3063,1463,Costos,Costos – Módulo 3063,Salta,2021-11-12,09:00,11:45
+3163,1463,Planificación estratégica,Planificación estratégica – Módulo 3163,Salta,2021-11-23,09:00,12:15
+3263,2263,Mantenimiento,Mantenimiento – Módulo 3263,San Martín,2021-11-08,09:00,12:00
+3363,1563,Diagnóstico,Diagnóstico – Módulo 3363,Salta,2021-04-29,13:00,15:45
+3463,1563,Recursos Humanos,Recursos Humanos – Módulo 3463,Salta,2021-08-05,13:00,16:15
+3563,1563,Mejora de la productividad,Mejora de la productividad – Módulo 3563,Salta,2021-08-19,13:00,16:00
+3663,1563,Nivelación de la producción,Nivelación de la producción – Módulo 3663,Salta,2021-09-09,13:00,16:00
+5511,2211,Kaizen,Kaizen – Módulo 5511,Los Polvorines,2021-07-13,09:00,11:45
+5611,2211,Kaizen,Kaizen – Módulo 5611,Los Polvorines,2021-07-16,09:00,12:15
+5711,2311,Kaizen,Kaizen – Módulo 5711,Los Polvorines,2021-08-11,13:00,16:45
+5811,2311,Kaizen,Kaizen – Módulo 5811,Los Polvorines,2021-09-03,09:00,12:45
+5911,2311,Kaizen,Kaizen – Módulo 5911,Los Polvorines,2021-09-24,09:00,13:00
+6011,2311,Kaizen,Kaizen – Módulo 6011,Los Polvorines,2021-10-14,09:00,13:15
+6111,2311,Kaizen,Kaizen – Módulo 6111,Los Polvorines,2021-11-05,09:00,12:45
+37153,13953,Programación y control de la Producción,Programación y control de la Producción – Módulo 37153,Mar del Plata,2021-11-11,14:00,17:15
+37253,13653,Kaizen,Kaizen – Módulo 37253,Mar del Plata,2021-11-10,14:00,16:45
+1141,141,Marketing y ventas,Marketing y ventas – Módulo 1141,Resistencia,2021-11-06,09:00,12:45
+1241,141,Marketing y ventas,Marketing y ventas – Módulo 1241,Resistencia,2021-11-20,09:00,13:00
+6211,2411,Estudio del trabajo,Estudio del trabajo – Módulo 6211,Lomas de Zamora,2021-11-26,14:00,16:30
+37353,14053,Calidad,Calidad – Módulo 37353,Mar del Plata,2021-11-23,17:00,20:00
+37453,14053,Calidad,Calidad – Módulo 37453,Mar del Plata,2021-11-25,17:00,19:45
+37553,14053,Calidad,Calidad – Módulo 37553,Mar del Plata,2021-11-30,17:00,20:15
+39254,14054,Kaizen,Kaizen – Módulo 39254,Tandil,2021-10-26,09:30,13:00
+39354,14054,Estudio del trabajo,Estudio del trabajo – Módulo 39354,Tandil,2021-10-26,13:00,16:15
+39454,14054,Recursos Humanos,Recursos Humanos – Módulo 39454,Tandil,2021-10-27,13:00,16:00
+39554,14054,Logística,Logística – Módulo 39554,Tandil,2021-10-28,13:00,16:15
+39654,13654,Kaizen,Kaizen – Módulo 39654,Bahía Blanca,2021-10-27,09:00,13:15
+39754,13754,Kaizen,Kaizen – Módulo 39754,Bahía Blanca,2021-10-27,09:00,13:00
+39854,13654,Kaizen,Kaizen – Módulo 39854,Bahía Blanca,2021-11-08,09:00,13:45
+39954,13754,Kaizen,Kaizen – Módulo 39954,Bahía Blanca,2021-11-08,09:00,14:00
+40054,14154,Kaizen,Kaizen – Módulo 40054,Bahía Blanca,2021-11-24,16:30,19:15
+37653,13153,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 37653,Mar del Plata,2021-12-01,13:00,16:15
+40154,13854,Kaizen,Kaizen – Módulo 40154,Tandil,2021-09-21,09:00,13:15
+40254,13854,Kaizen,Kaizen – Módulo 40254,Tandil,2021-10-25,09:00,13:15
+40354,13854,Kaizen,Kaizen – Módulo 40354,Tandil,2021-11-04,09:00,13:00
+612,1712,Kaizen,Kaizen – Módulo 612,San Martín,2021-11-09,17:00,20:00
+37753,14253,Mantenimiento,Mantenimiento – Módulo 37753,Mar del Plata,2021-12-09,09:00,13:15
+121,521,Kaizen,Kaizen – Módulo 121,San Francisco,2021-11-17,10:00,13:45
+221,521,Kaizen,Kaizen – Módulo 221,San Francisco,2021-12-09,10:00,13:45
+321,521,Kaizen,Kaizen – Módulo 321,San Francisco,2021-12-23,10:00,13:30
+421,621,Kaizen,Kaizen – Módulo 421,San Francisco,2021-10-14,17:00,20:15
+521,721,Kaizen,Kaizen – Módulo 521,Villa María,2021-10-20,10:00,14:15
+621,721,Kaizen,Kaizen – Módulo 621,Villa María,2021-11-09,10:30,15:00
+721,721,Kaizen,Kaizen – Módulo 721,Villa María,2021-11-29,10:30,15:15
+821,821,Kaizen,Kaizen – Módulo 821,Córdoba,2021-08-25,10:00,13:00
+921,821,Kaizen,Kaizen – Módulo 921,Córdoba,2021-09-16,09:30,13:30
+1021,821,Kaizen,Kaizen – Módulo 1021,Córdoba,2021-10-07,09:00,12:30
+1121,821,Kaizen,Kaizen – Módulo 1121,Córdoba,2021-11-02,09:30,13:00
+1221,121,Kaizen,Kaizen – Módulo 1221,Córdoba,2021-07-27,09:00,11:45
+1321,121,Kaizen,Kaizen – Módulo 1321,Córdoba,2021-07-29,09:00,12:00
+1421,221,Kaizen,Kaizen – Módulo 1421,Villa María,2021-08-13,10:00,14:00
+1521,221,Kaizen,Kaizen – Módulo 1521,Villa María,2021-09-09,10:00,15:00
+6311,2511,Estudio del trabajo,Estudio del trabajo – Módulo 6311,Caseros,2022-03-02,09:30,11:45
+40454,14254,Kaizen,Kaizen – Módulo 40454,Tandil,2022-03-03,16:00,17:00
+3042,1642,Recursos Humanos,Recursos Humanos – Módulo 3042,Corrientes Capital,2022-05-05,14:00,17:15
+3142,1642,Recursos Humanos,Recursos Humanos – Módulo 3142,Corrientes Capital,2022-06-07,11:00,13:00
+1823,1423,Costos,Costos – Módulo 1823,Malabrigo,2022-07-04,18:00,19:45
+1923,1423,Costos,Costos – Módulo 1923,Malabrigo,2022-07-06,18:00,20:00
+2023,1423,Costos,Costos – Módulo 2023,Malabrigo,2022-07-11,18:00,20:00
+3242,1942,Gestión,Gestión – Módulo 3242,Corrientes Capital,2022-07-13,14:00,16:00
+3342,1942,Gestión,Gestión – Módulo 3342,Corrientes Capital,2022-07-13,14:00,15:45
+3442,1942,Gestión,Gestión – Módulo 3442,Corrientes Capital,2022-07-13,14:00,16:15
+6411,2711,Kaizen,Kaizen – Módulo 6411,Gral. San Martín,2022-07-14,10:00,12:00
+6511,2711,Programa 5S,Programa 5S – Módulo 6511,Gral. San Martín,2022-07-21,10:00,12:15
+6611,2711,Cambio rápido,Cambio rápido – Módulo 6611,Gral. San Martín,2022-07-28,10:00,11:45
+6711,2711,Calidad,Calidad – Módulo 6711,Gral. San Martín,2022-08-04,10:00,12:15
+6811,2711,Nivelación de la producción,Nivelación de la producción – Módulo 6811,Gral. San Martín,2022-08-11,10:00,12:00
+6911,2811,Gestión,Gestión – Módulo 6911,Gral. San Martín,2022-10-11,10:00,12:15
+7011,2811,Gestión,Gestión – Módulo 7011,Gral. San Martín,2022-10-17,10:00,11:45
+7111,2911,Gestión,Gestión – Módulo 7111,Gral. San Martín,2022-10-14,10:00,11:45
+7211,3011,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 7211,Gral. San Martín,2022-06-09,16:00,17:30
+7311,3111,Kaizen,Kaizen – Módulo 7311,Gral. San Martín,2022-07-15,15:00,16:00
+37853,14653,Kaizen,Kaizen – Módulo 37853,Mar del Plata,2022-07-08,17:00,18:00
+1341,441,Gestión,Gestión – Módulo 1341,Resistencia,2022-08-23,14:00,16:00
+1441,441,Marketing y ventas,Marketing y ventas – Módulo 1441,Resistencia,2022-08-30,14:00,16:00
+1541,441,Marketing y ventas,Marketing y ventas – Módulo 1541,Resistencia,2022-09-06,14:00,16:00
+1641,441,Marketing y ventas,Marketing y ventas – Módulo 1641,Resistencia,2022-09-13,14:00,16:00
+40554,14354,Kaizen,Kaizen – Módulo 40554,Tandil,2022-07-05,17:00,19:00
+40654,14354,Kaizen,Kaizen – Módulo 40654,Tandil,2022-07-26,17:00,19:00
+40754,14454,Kaizen,Kaizen – Módulo 40754,Olavarría,2022-08-25,16:00,17:00
+1741,441,Marketing y ventas,Marketing y ventas – Módulo 1741,Resistencia,2022-09-20,14:00,16:00
+1841,441,Marketing y ventas,Marketing y ventas – Módulo 1841,Resistencia,2022-09-27,14:00,16:00
+1941,441,Marketing y ventas,Marketing y ventas – Módulo 1941,Resistencia,2022-10-04,14:00,16:00
+2041,441,Marketing y ventas,Marketing y ventas – Módulo 2041,Resistencia,2022-10-11,14:00,16:00
+2141,441,Marketing y ventas,Marketing y ventas – Módulo 2141,Resistencia,2022-10-18,14:00,16:15
+37953,14753,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 37953,Cuba,2022-12-01,14:00,15:00
+38053,14853,Reducción del plazo de entrega,Reducción del plazo de entrega – Módulo 38053,Mozambique,2022-09-27,09:00,10:30
+40854,14554,Costos,Costos – Módulo 40854,Gral. Belgrano,2022-11-22,18:00,20:00
+40954,14554,Costos,Costos – Módulo 40954,Gral. Belgrano,2022-11-24,18:00,19:45
+41054,14554,Costos,Costos – Módulo 41054,Gral. Belgrano,2022-11-29,18:00,19:45
+41154,14554,Costos,Costos – Módulo 41154,Gral. Belgrano,2022-12-01,18:00,19:15
+251,1451,Mantenimiento,Mantenimiento – Módulo 251,Ezeiza,2022-07-06,15:00,17:00
+351,1451,Mantenimiento,Mantenimiento – Módulo 351,Ezeiza,2022-07-27,15:00,17:00
+451,1451,Mantenimiento,Mantenimiento – Módulo 451,Ezeiza,2022-08-17,15:00,17:00
+551,1451,Mantenimiento,Mantenimiento – Módulo 551,Ezeiza,2022-09-07,14:00,15:45
+651,1451,Mantenimiento,Mantenimiento – Módulo 651,Ezeiza,2022-09-28,14:00,16:00
+751,1451,Mantenimiento,Mantenimiento – Módulo 751,Ezeiza,2022-10-19,14:00,16:00
+851,1451,Mantenimiento,Mantenimiento – Módulo 851,Ezeiza,2022-11-16,14:00,15:45
+951,1451,Mantenimiento,Mantenimiento – Módulo 951,Ezeiza,2022-12-07,14:00,16:15
+172,372,Programa 5S,Programa 5S – Módulo 172,Bariloche,2022-12-09,09:00,13:15
+7411,3211,Kaizen,Kaizen – Módulo 7411,Gral. San Martín,2022-08-10,15:00,16:45
+7511,3311,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 7511,Gral. San Martín,2022-10-20,16:00,17:30
+7611,3711,Calidad,Calidad – Módulo 7611,Gral. San Martín,2022-08-19,09:00,11:15
+7711,3611,Mejora de la productividad,Mejora de la productividad – Módulo 7711,Gral. San Martín,2022-08-05,09:00,11:00
+7811,3811,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 7811,Gral. San Martín,2022-08-06,18:00,19:00
+1051,1451,Mantenimiento,Mantenimiento – Módulo 1051,Ezeiza,2023-02-15,14:00,16:00
+1151,1451,Mantenimiento,Mantenimiento – Módulo 1151,Ezeiza,2023-03-01,14:00,16:00
+38153,14953,Mantenimiento,Mantenimiento – Módulo 38153,Ezeiza,2022-07-06,15:00,17:00
+38253,14953,Mantenimiento,Mantenimiento – Módulo 38253,Ezeiza,2022-07-27,15:00,17:15
+38353,14953,Mantenimiento,Mantenimiento – Módulo 38353,Ezeiza,2022-08-17,15:00,16:45
+38453,14953,Mantenimiento,Mantenimiento – Módulo 38453,Ezeiza,2022-09-07,14:00,15:45
+38553,14953,Mantenimiento,Mantenimiento – Módulo 38553,Ezeiza,2022-09-28,14:00,16:00
+38653,14953,Mantenimiento,Mantenimiento – Módulo 38653,Ezeiza,2022-10-19,14:00,16:00
+38753,14953,Mantenimiento,Mantenimiento – Módulo 38753,Ezeiza,2022-11-16,14:00,16:15
+38853,14953,Kaizen,Kaizen – Módulo 38853,Ezeiza,2022-12-07,14:00,16:00
+38953,14953,Mantenimiento,Mantenimiento – Módulo 38953,Ezeiza,2023-02-15,14:00,15:45
+39053,14953,Mantenimiento,Mantenimiento – Módulo 39053,Ezeiza,2023-03-01,14:00,15:45
+39153,14953,Mantenimiento,Mantenimiento – Módulo 39153,Ezeiza,2023-03-02,08:00,09:15
+1124,1424,Calidad,Calidad – Módulo 1124,Alvear,2023-01-10,13:00,17:00
+1621,1721,Costos,Costos – Módulo 1621,Mozambique,2022-09-09,09:00,10:30
+165,165,Kaizen,Kaizen – Módulo 165,San Miguel de Tucumán,2023-03-28,09:00,10:15
+265,165,Kaizen,Kaizen – Módulo 265,San Miguel de Tucumán,2023-04-04,09:00,10:45
+365,165,Kaizen,Kaizen – Módulo 365,San Miguel de Tucumán,2023-04-11,09:00,10:30
+7911,3911,Calidad,Calidad – Módulo 7911,Concordia,2023-04-27,16:00,19:45
+8011,3911,Calidad,Calidad – Módulo 8011,Concordia,2023-04-28,16:00,19:45
+8111,4011,Programa 5S,Programa 5S – Módulo 8111,Gral. San Martín,2023-05-19,17:00,20:00
+8211,4011,Programa 5S,Programa 5S – Módulo 8211,Gral. San Martín,2023-05-26,17:00,20:00
+571,871,Kaizen,Kaizen – Módulo 571,Pto. Madryn,2023-05-09,14:00,15:45
+671,871,Mejora de la productividad,Mejora de la productividad – Módulo 671,Pto. Madryn,2023-05-30,14:00,16:15
+41254,14654,Programa 5S,Programa 5S – Módulo 41254,Tandil,2023-05-14,15:30,17:15
+41354,14654,Programa 5S,Programa 5S – Módulo 41354,Tandil,2023-05-24,15:30,17:00
+41454,14654,Programa 5S,Programa 5S – Módulo 41454,Tandil,2023-05-31,15:30,17:00
+8311,4111,Kaizen,Kaizen – Módulo 8311,Cañuelas,2023-06-16,09:00,10:45
+8411,4111,Estudio del trabajo,Estudio del trabajo – Módulo 8411,Cañuelas,2023-06-23,09:00,12:30
+771,871,Mejora de la productividad,Mejora de la productividad – Módulo 771,Pto. Madryn,2023-06-13,14:00,15:45
+8511,4111,Calidad,Calidad – Módulo 8511,Cañuelas,2023-06-30,09:00,11:15
+1721,1821,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 1721,Concordia,2023-04-21,16:00,18:45
+1821,1821,Gestión,Gestión – Módulo 1821,Concordia,2023-04-14,16:00,19:00
+122,3522,8 Pérdidas,8 Pérdidas – Módulo 122,Concordia,2023-04-13,16:00,19:00
+8611,4111,Nivelación de la producción,Nivelación de la producción – Módulo 8611,Cañuelas,2023-07-06,09:00,11:45
+41554,14754,Kaizen,Kaizen – Módulo 41554,Olavarría,2023-06-12,09:00,10:15
+41654,14754,Programa 5S,Programa 5S – Módulo 41654,Olavarría,2023-06-29,09:00,10:45
+41754,14854,Mejora de la productividad,Mejora de la productividad – Módulo 41754,Olavarría,2023-06-09,09:00,10:30
+41854,14854,Mejora de la productividad,Mejora de la productividad – Módulo 41854,Olavarría,2023-06-16,09:00,10:30
+41954,14854,Mejora de la productividad,Mejora de la productividad – Módulo 41954,Olavarría,2023-06-23,09:00,10:15
+42054,14854,Mejora de la productividad,Mejora de la productividad – Módulo 42054,Olavarría,2023-06-30,09:00,10:30
+42154,14954,Kaizen,Kaizen – Módulo 42154,Olavarría,2023-07-03,18:00,18:45
+42254,14754,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 42254,Olavarría,2023-06-05,09:00,10:15
+42354,14754,8 Pérdidas,8 Pérdidas – Módulo 42354,Olavarría,2023-06-08,09:00,10:15
+42454,14754,Calidad,Calidad – Módulo 42454,Olavarría,2023-06-15,09:00,10:15
+42554,14754,Calidad,Calidad – Módulo 42554,Olavarría,2023-06-22,09:00,10:45
+42654,14754,Kaizen,Kaizen – Módulo 42654,Olavarría,2023-06-26,09:00,10:15
+39253,15053,Kaizen,Kaizen – Módulo 39253,Mar del Plata,2023-07-17,17:00,19:15
+39353,15053,Kaizen,Kaizen – Módulo 39353,Mar del Plata,2023-07-19,17:00,18:45
+39453,15053,Kaizen,Kaizen – Módulo 39453,Mar del Plata,2023-07-21,17:00,18:45
+39553,15153,Kaizen,Kaizen – Módulo 39553,Mar del Plata,2023-07-18,15:00,16:30
+1251,1551,Programa 5S,Programa 5S – Módulo 1251,La Pampa,2023-06-30,10:00,11:45
+1351,1551,Programa 5S,Programa 5S – Módulo 1351,La Pampa,2023-07-14,10:00,12:00
+2123,1823,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 2123,Rafaela,2023-07-26,15:00,18:15
+2223,1823,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 2223,Rafaela,2023-08-02,15:00,17:45
+2323,1923,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 2323,Rafaela,2023-07-19,14:00,16:30
+871,971,8 Pérdidas,8 Pérdidas – Módulo 871,Trelew,2023-08-03,16:00,19:15
+971,971,Programa 5S,Programa 5S – Módulo 971,Trelew,2023-08-18,16:00,18:45
+2423,2023,Costos,Costos – Módulo 2423,Malabrigo,2023-08-15,14:30,16:45
+2523,2023,Costos,Costos – Módulo 2523,Malabrigo,2023-08-22,14:30,16:45
+2623,2023,Costos,Costos – Módulo 2623,Malabrigo,2023-08-29,14:30,16:30
+2723,2123,Costos,Costos – Módulo 2723,Malabrigo,2023-08-15,17:00,19:00
+2823,2123,Costos,Costos – Módulo 2823,Malabrigo,2023-08-22,17:00,19:00
+2923,2123,Costos,Costos – Módulo 2923,Malabrigo,2023-08-29,17:00,19:00
+1921,1921,Tablero de comando,Tablero de comando – Módulo 1921,Venado Tuerto,2023-08-04,16:00,19:15
+2021,1821,Tablero de comando,Tablero de comando – Módulo 2021,Concordia,2023-04-14,16:00,19:00
+2121,1821,Programa 5S,Programa 5S – Módulo 2121,Concordia,2023-04-21,16:00,19:30
+2221,1821,Reducción del plazo de entrega,Reducción del plazo de entrega – Módulo 2221,Concordia,2023-08-03,17:00,18:45
+222,3122,8 Pérdidas,8 Pérdidas – Módulo 222,Concepción del Uruguay,2023-04-20,14:00,16:00
+322,3222,Calidad,Calidad – Módulo 322,Concepción del Uruguay,2023-04-27,14:00,16:15
+422,3322,Mejora de la productividad,Mejora de la productividad – Módulo 422,Concepción del Uruguay,2023-05-04,14:00,15:45
+522,3622,Costos,Costos – Módulo 522,Concepción del Uruguay,2023-05-11,14:00,16:15
+622,3722,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 622,Concepción del Uruguay,2023-07-21,16:00,19:15
+722,3822,Diagnóstico,Diagnóstico – Módulo 722,Concordia,2023-09-01,09:30,12:45
+42754,15054,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 42754,Tandil,2023-08-08,19:00,21:30
+42854,15054,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 42854,Tandil,2023-08-10,19:00,21:15
+42954,15054,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 42954,Tandil,2023-08-15,19:00,21:30
+43054,15054,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 43054,Tandil,2023-08-17,19:00,21:30
+43154,15054,Kaizen,Kaizen – Módulo 43154,Tandil,2023-08-22,19:00,21:30
+43254,15054,Programa 5S,Programa 5S – Módulo 43254,Tandil,2023-08-24,19:00,21:30
+43354,15054,Programa 5S,Programa 5S – Módulo 43354,Tandil,2023-08-29,19:00,21:45
+43454,15054,Programa 5S,Programa 5S – Módulo 43454,Tandil,2023-06-30,19:00,21:45
+43554,15054,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 43554,Tandil,2023-09-05,19:00,21:15
+3023,2123,Costos,Costos – Módulo 3023,Malabrigo,2023-09-08,08:00,15:15
+3123,2123,Costos,Costos – Módulo 3123,Malabrigo,2023-09-15,08:00,15:00
+43654,15054,Calidad,Calidad – Módulo 43654,Tandil,2023-09-12,19:00,21:15
+43754,15054,Calidad,Calidad – Módulo 43754,Tandil,2023-09-14,19:00,21:15
+43854,15154,Planificación estratégica,Planificación estratégica – Módulo 43854,Capital Federal,2023-09-06,18:00,20:00
+43954,15154,Pymes familiares,Pymes familiares – Módulo 43954,Capital Federal,2023-09-13,18:00,19:45
+1451,1851,Mantenimiento,Mantenimiento – Módulo 1451,La Pampa,2023-09-20,14:00,15:15
+8711,4211,Kaizen,Kaizen – Módulo 8711,Gral. San Martín,2023-08-25,17:00,18:45
+8811,4211,Programa 5S,Programa 5S – Módulo 8811,Gral. San Martín,2023-09-01,17:00,19:15
+8911,4211,Cambio rápido,Cambio rápido – Módulo 8911,Gral. San Martín,2023-09-08,17:00,19:00
+9011,4211,Calidad,Calidad – Módulo 9011,Gral. San Martín,2023-09-15,17:00,18:45
+9111,4211,Nivelación de la producción,Nivelación de la producción – Módulo 9111,Gral. San Martín,2023-09-22,17:00,19:00
+9211,4211,Gestión,Gestión – Módulo 9211,Gral. San Martín,2023-09-29,17:00,19:00
+39653,15253,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 39653,Mar del Plata,2023-08-16,09:30,11:00
+39753,15253,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 39753,Mar del Plata,2023-08-18,09:30,11:00
+39853,15253,Kaizen,Kaizen – Módulo 39853,Mar del Plata,2023-08-23,09:30,11:15
+39953,15253,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 39953,Mar del Plata,2023-08-25,09:30,11:00
+40053,15253,Kaizen,Kaizen – Módulo 40053,Mar del Plata,2023-08-31,09:30,11:00
+40153,15253,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 40153,Mar del Plata,2023-09-01,09:30,11:15
+40253,15253,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 40253,Mar del Plata,2023-09-08,09:30,11:00
+40353,15353,Recursos Humanos,Recursos Humanos – Módulo 40353,Mar del Plata,2023-09-09,14:00,16:15
+9311,4311,Kaizen,Kaizen – Módulo 9311,Avellaneda,2023-09-21,16:00,16:30
+44054,15054,Calidad,Calidad – Módulo 44054,Tandil,2023-09-26,19:00,21:30
+44154,15054,Calidad,Calidad – Módulo 44154,Tandil,2023-09-19,19:00,21:30
+44254,15054,Calidad,Calidad – Módulo 44254,Tandil,2023-09-21,19:00,21:30
+9411,4411,Calidad,Calidad – Módulo 9411,Gral. San Martín,2023-09-12,19:00,21:30
+9511,4411,Calidad,Calidad – Módulo 9511,Gral. San Martín,2023-09-19,19:00,21:30
+9611,4411,Calidad,Calidad – Módulo 9611,Gral. San Martín,2023-09-21,19:00,21:30
+9711,4411,Calidad,Calidad – Módulo 9711,Gral. San Martín,2023-09-26,19:00,21:30
+44354,15054,Mejora de la productividad,Mejora de la productividad – Módulo 44354,Tandil,2023-10-03,18:00,20:30
+44454,15054,Mejora de la productividad,Mejora de la productividad – Módulo 44454,Tandil,2023-10-05,18:00,20:15
+44554,15054,Mejora de la productividad,Mejora de la productividad – Módulo 44554,Tandil,2023-10-10,18:00,20:15
+44654,15054,Gestión,Gestión – Módulo 44654,Tandil,2023-10-12,18:00,20:30
+44754,15054,Gestión,Gestión – Módulo 44754,Tandil,2023-10-17,18:00,20:00
+44854,15054,Gestión de stocks,Gestión de stocks – Módulo 44854,Tandil,2023-10-24,18:00,20:00
+44954,15054,Gestión de stocks,Gestión de stocks – Módulo 44954,Tandil,2023-10-26,18:00,20:15
+45054,15054,Gestión,Gestión – Módulo 45054,Tandil,2023-10-31,18:00,20:15
+45154,15054,Gestión,Gestión – Módulo 45154,Tandil,2023-11-02,18:00,20:15
+1071,1071,Calidad,Calidad – Módulo 1071,San Salvador,2023-10-18,09:00,11:15
+40453,15453,Kaizen,Kaizen – Módulo 40453,Mar del Plata,2023-10-28,09:00,09:45
+3223,2523,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 3223,Rafaela,2023-10-17,09:00,16:00
+3323,2523,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 3323,Rafaela,2023-10-24,09:00,16:00
+3423,2523,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 3423,Rafaela,2023-10-31,09:00,16:15
+3523,2523,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 3523,Rafaela,2023-11-07,09:00,16:15
+40553,15553,Programa 5S,Programa 5S – Módulo 40553,Mar del Plata,2023-11-09,13:00,15:00
+40653,15553,Programa 5S,Programa 5S – Módulo 40653,Mar del Plata,2023-11-17,09:00,11:15
+3623,2623,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 3623,Rafaela,2023-11-09,11:00,14:00
+1551,2151,Mantenimiento,Mantenimiento – Módulo 1551,Gral. Pico,2023-11-24,14:00,16:15
+1651,2151,Mantenimiento,Mantenimiento – Módulo 1651,Gral. Pico,2023-11-28,14:00,16:00
+40753,15553,Programa 5S,Programa 5S – Módulo 40753,Mar del Plata,2023-11-22,09:00,10:45
+40853,15553,Programa 5S,Programa 5S – Módulo 40853,Mar del Plata,2023-11-24,09:00,11:15
+40953,15553,Programa 5S,Programa 5S – Módulo 40953,Mar del Plata,2023-11-27,13:00,14:45
+41053,15553,Programa 5S,Programa 5S – Módulo 41053,Mar del Plata,2023-11-30,13:00,14:45
+844,1444,Gestión,Gestión – Módulo 844,Posadas,2023-07-04,08:00,11:45
+944,1444,Gestión,Gestión – Módulo 944,Posadas,2023-08-04,08:00,12:00
+1044,1444,Gestión,Gestión – Módulo 1044,Posadas,2023-09-04,07:30,13:00
+1144,1444,Gestión,Gestión – Módulo 1144,Posadas,2023-10-08,08:00,12:00
+1244,1544,Gestión,Gestión – Módulo 1244,Posadas,2022-06-04,07:00,09:30
+1344,1544,Gestión,Gestión – Módulo 1344,Posadas,2022-06-13,08:00,12:00
+1444,1544,Gestión,Gestión – Módulo 1444,Posadas,2022-06-13,06:30,09:00
+1544,1544,Gestión,Gestión – Módulo 1544,Posadas,2022-07-26,08:00,11:45
+1644,1644,Gestión,Gestión – Módulo 1644,Posadas,2023-07-30,08:00,16:00
+1744,1644,Gestión,Gestión – Módulo 1744,Posadas,2023-08-13,06:30,12:00
+1844,1644,Gestión,Gestión – Módulo 1844,Posadas,2023-08-30,08:00,12:00
+1944,1744,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 1944,Posadas,2023-10-04,2021-10-06,14:30
+2044,1844,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 2044,Concordia,2023-06-29,2021-07-01,18:45
+45254,15054,Mantenimiento,Mantenimiento – Módulo 45254,Tandil,2023-11-14,18:00,20:15
+2144,1844,TOC,TOC – Módulo 2144,Concordia,2023-06-30,2021-07-02,18:45
+45354,15054,Mantenimiento,Mantenimiento – Módulo 45354,Tandil,2023-11-16,18:00,20:30
+2244,1844,Programación y control de la Producción,Programación y control de la Producción – Módulo 2244,Concordia,2023-08-13,2021-08-15,19:00
+45454,15054,Mantenimiento,Mantenimiento – Módulo 45454,Tandil,2023-11-21,18:00,20:30
+45554,15054,Mantenimiento,Mantenimiento – Módulo 45554,Tandil,2023-11-23,18:00,20:30
+2344,1944,Kaizen,Kaizen – Módulo 2344,Posadas,2023-11-20,2021-11-22,10:45
+2444,1944,Kaizen,Kaizen – Módulo 2444,Posadas,2023-11-23,2021-11-25,11:15
+45654,15054,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 45654,Tandil,2023-11-28,18:00,20:15
+45754,15054,Recursos Humanos,Recursos Humanos – Módulo 45754,Tandil,2023-12-05,18:00,20:45
+45854,15154,Recursos Humanos,Recursos Humanos – Módulo 45854,Tandil,2023-12-07,18:00,20:30
+45954,15054,Recursos Humanos,Recursos Humanos – Módulo 45954,Tandil,2023-12-12,18:00,20:45
+2544,1944,Marketing y ventas,Marketing y ventas – Módulo 2544,Posadas,2023-12-07,2021-12-09,11:00
+46054,15254,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 46054,Tandil,2023-10-17,12:00,14:15
+46154,15254,Mejora de la productividad,Mejora de la productividad – Módulo 46154,Tandil,2023-10-19,12:00,14:15
+46254,15254,Estudio del trabajo,Estudio del trabajo – Módulo 46254,Tandil,2023-10-24,12:00,14:15
+46354,15254,Calidad,Calidad – Módulo 46354,Tandil,2023-10-26,12:00,13:45
+46454,15254,Gestión,Gestión – Módulo 46454,Tandil,2023-10-31,12:00,14:00
+46554,15254,Nivelación de la producción,Nivelación de la producción – Módulo 46554,Tandil,2023-11-02,12:00,14:00
+46654,15254,Planificación estratégica,Planificación estratégica – Módulo 46654,Tandil,2023-11-07,12:00,14:15
+46754,15254,Gestión,Gestión – Módulo 46754,Tandil,2023-11-09,12:00,14:00
+46854,15254,Recursos Humanos,Recursos Humanos – Módulo 46854,Tandil,2023-11-14,12:00,13:45
+46954,15254,Gestión,Gestión – Módulo 46954,Tandil,2023-11-16,12:00,14:15
+47054,15254,Gestión,Gestión – Módulo 47054,Tandil,2023-11-16,12:00,14:00
+47154,15254,Gestión,Gestión – Módulo 47154,Tandil,2023-11-21,12:00,13:45
+47254,15254,Diagnóstico,Diagnóstico – Módulo 47254,Tandil,2023-11-23,12:00,14:00
+41153,15653,Mantenimiento,Mantenimiento – Módulo 41153,Mar del Plata,2023-11-30,14:00,16:00
+41253,15653,Mantenimiento,Mantenimiento – Módulo 41253,Mar del Plata,2023-12-05,14:00,16:15
+41353,15653,Mantenimiento,Mantenimiento – Módulo 41353,Mar del Plata,2023-12-07,14:00,16:00
+41453,15753,Mantenimiento,Mantenimiento – Módulo 41453,Mar del Plata,2023-09-06,14:00,16:00
+41553,15753,Mantenimiento,Mantenimiento – Módulo 41553,Mar del Plata,2023-09-13,14:00,16:00
+41653,15753,Mantenimiento,Mantenimiento – Módulo 41653,Mar del Plata,2023-09-27,14:00,16:00
+41753,15753,Mantenimiento,Mantenimiento – Módulo 41753,Mar del Plata,2023-10-04,14:00,15:45
+47354,15054,Gestión,Gestión – Módulo 47354,Tandil,2024-01-23,18:00,19:45
+47454,15054,Programación y control de la Producción,Programación y control de la Producción – Módulo 47454,Tandil,2024-01-09,18:00,19:45
+47554,15054,Programación y control de la Producción,Programación y control de la Producción – Módulo 47554,Tandil,2024-01-11,18:00,20:00
+47654,15054,Programación y control de la Producción,Programación y control de la Producción – Módulo 47654,Tandil,2024-01-16,18:00,20:15
+47754,15054,Programación y control de la Producción,Programación y control de la Producción – Módulo 47754,Tandil,2024-01-18,18:00,19:45
+47854,15054,Costos,Costos – Módulo 47854,Tandil,2024-01-30,18:00,20:15
+47954,15054,Costos,Costos – Módulo 47954,Tandil,2024-02-01,18:00,19:45
+48054,15054,Costos,Costos – Módulo 48054,Tandil,2024-02-06,18:00,20:00
+48154,15054,Costos,Costos – Módulo 48154,Tandil,2024-01-02,18:00,20:15
+48254,15054,Costos,Costos – Módulo 48254,Tandil,2024-02-13,18:00,19:45
+1751,2351,8 Pérdidas,8 Pérdidas – Módulo 1751,Santa Rosa,2024-03-05,08:00,09:45
+1851,2351,Programa 5S,Programa 5S – Módulo 1851,Santa Rosa,2024-03-19,08:00,10:00
+1951,2351,Kaizen,Kaizen – Módulo 1951,Santa Rosa,2024-04-02,08:00,10:00
+2051,2351,Kaizen,Kaizen – Módulo 2051,Santa Rosa,2024-04-16,08:00,09:45
+2251,2451,8 Pérdidas,8 Pérdidas – Módulo 2251,Gral. Pico,2024-02-08,08:00,10:00
+2351,2451,Programa 5S,Programa 5S – Módulo 2351,Gral. Pico,2024-03-22,08:00,10:00
+2451,2451,Kaizen,Kaizen – Módulo 2451,Gral. Pico,2024-04-04,08:00,10:00
+2551,2451,Kaizen,Kaizen – Módulo 2551,Gral. Pico,2024-04-18,08:00,10:15
+1371,1271,8 Pérdidas,8 Pérdidas – Módulo 1371,Río Grande,2024-04-18,09:00,12:15
+822,4522,Programa 5S,Programa 5S – Módulo 822,Concordia,2024-04-17,08:30,11:30
+922,4522,8 Pérdidas,8 Pérdidas – Módulo 922,Concordia,2024-04-17,11:30,14:15
+1471,1271,Calidad,Calidad – Módulo 1471,Río Grande,2024-05-09,09:00,12:00
+1571,1271,Kaizen,Kaizen – Módulo 1571,Río Grande,2024-05-23,09:00,12:00
+1671,1371,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 1671,Trelew,2024-05-02,15:30,16:30
+1771,1471,Calidad,Calidad – Módulo 1771,Río Gallegos,2024-04-02,11:00,12:30
+2651,2551,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 2651,Santa Rosa,2024-02-16,10:00,11:45
+2751,2551,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 2751,Santa Rosa,2024-03-29,10:00,12:00
+2851,2551,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 2851,Santa Rosa,2024-05-10,10:00,12:00
+2951,2551,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 2951,Santa Rosa,2024-07-05,10:00,12:15
+1871,1271,Kaizen,Kaizen – Módulo 1871,Río Grande,2024-04-23,09:00,10:45
+1971,1271,Kaizen,Kaizen – Módulo 1971,Río Grande,2024-04-23,11:00,12:15
+2071,1271,Kaizen,Kaizen – Módulo 2071,Río Grande,2024-04-23,10:00,11:30
+2171,1271,Kaizen,Kaizen – Módulo 2171,Río Grande,2024-04-30,09:00,10:45
+2271,1271,Kaizen,Kaizen – Módulo 2271,Río Grande,2024-04-30,11:00,12:30
+2371,1271,Kaizen,Kaizen – Módulo 2371,Río Grande,2024-04-30,10:00,11:15
+2471,1271,Kaizen,Kaizen – Módulo 2471,Río Grande,2024-05-14,09:00,10:30
+2571,1271,Kaizen,Kaizen – Módulo 2571,Río Grande,2024-05-14,11:00,12:45
+2671,1271,Kaizen,Kaizen – Módulo 2671,Río Grande,2024-05-14,10:00,11:30
+2771,1271,Kaizen,Kaizen – Módulo 2771,Río Grande,2024-05-20,08:30,10:15
+2871,1271,Kaizen,Kaizen – Módulo 2871,Río Grande,2024-05-21,11:00,12:45
+2971,1271,Kaizen,Kaizen – Módulo 2971,Río Grande,2024-05-21,10:00,11:30
+3071,1271,Kaizen,Kaizen – Módulo 3071,Río Grande,2024-05-28,09:00,10:30
+3171,1271,Kaizen,Kaizen – Módulo 3171,Río Grande,2024-05-28,11:00,12:45
+3271,1271,Kaizen,Kaizen – Módulo 3271,Río Grande,2024-05-28,10:00,11:30
+3371,1271,Kaizen,Kaizen – Módulo 3371,Río Grande,2024-06-04,10:00,11:45
+3471,1271,Kaizen,Kaizen – Módulo 3471,Río Grande,2024-06-25,13:30,15:00
+3571,1271,Kaizen,Kaizen – Módulo 3571,Río Grande,2024-07-10,10:00,11:30
+48354,15354,Planificación estratégica,Planificación estratégica – Módulo 48354,Tandil,2024-06-13,14:00,16:00
+48454,15354,Pymes familiares,Pymes familiares – Módulo 48454,Tandil,2024-06-20,14:00,16:00
+48554,15354,Marketing y ventas,Marketing y ventas – Módulo 48554,Tandil,2024-06-27,14:00,16:00
+48654,15354,Recursos Humanos,Recursos Humanos – Módulo 48654,Tandil,2024-06-04,14:00,16:00
+48754,15454,Recursos Humanos,Recursos Humanos – Módulo 48754,Tandil,2024-07-01,09:00,11:45
+48854,15454,Recursos Humanos,Recursos Humanos – Módulo 48854,Tandil,2024-07-05,09:00,11:45
+48954,15454,Recursos Humanos,Recursos Humanos – Módulo 48954,Tandil,2024-07-08,09:00,12:15
+3671,1571,Calidad,Calidad – Módulo 3671,Trelew,2024-07-09,19:30,21:30
+3771,1571,Kaizen,Kaizen – Módulo 3771,Trelew,2024-07-11,19:30,22:15
+3871,1671,Calidad,Calidad – Módulo 3871,Trelew,2024-07-13,11:00,15:45
+3971,1671,Kaizen,Kaizen – Módulo 3971,Trelew,2024-07-20,11:00,16:15
+3051,2651,8 Pérdidas,8 Pérdidas – Módulo 3051,Santa Rosa,2024-09-13,08:30,11:15
+3151,2751,Mantenimiento,Mantenimiento – Módulo 3151,Gral. Pico,2024-08-01,14:00,16:15
+3251,2751,Mantenimiento,Mantenimiento – Módulo 3251,Gral. Pico,2024-08-06,14:00,16:00
+3351,2651,Programa 5S,Programa 5S – Módulo 3351,Santa Rosa,2024-09-27,09:30,12:30
+3451,2651,Nivelación de la producción,Nivelación de la producción – Módulo 3451,Santa Rosa,2024-10-18,07:00,09:45
+3551,2651,Organización de la Producción,Organización de la Producción – Módulo 3551,Santa Rosa,2024-11-22,07:00,10:15
+41853,15853,8 Pérdidas,8 Pérdidas – Módulo 41853,Mar del Plata,2024-10-31,08:30,10:30
+41953,15853,Kaizen,Kaizen – Módulo 41953,Mar del Plata,2024-11-05,08:30,10:15
+42053,15853,8 Pérdidas,8 Pérdidas – Módulo 42053,Mar del Plata,2024-08-07,14:00,17:00
+42153,15953,8 Pérdidas,8 Pérdidas – Módulo 42153,Mar del Plata,2024-08-07,14:00,17:00
+42253,15953,Programa 5S,Programa 5S – Módulo 42253,Mar del Plata,2024-08-14,14:00,17:15
+42353,15953,Kaizen,Kaizen – Módulo 42353,Mar del Plata,2024-08-21,14:00,17:00
+42453,15953,Calidad,Calidad – Módulo 42453,Mar del Plata,2024-08-28,14:00,16:45
+42553,15953,Nivelación de la producción,Nivelación de la producción – Módulo 42553,Mar del Plata,2024-10-04,14:00,17:00
+42653,15953,Organización de la Producción,Organización de la Producción – Módulo 42653,Mar del Plata,2024-09-11,14:00,17:15
+42753,15953,Recursos Humanos,Recursos Humanos – Módulo 42753,Mar del Plata,2024-09-18,14:00,17:00
+42853,15953,Mejora de la productividad,Mejora de la productividad – Módulo 42853,Mar del Plata,2024-09-25,14:00,17:00
+42953,16053,Programa 5S,Programa 5S – Módulo 42953,Mar del Plata,2024-11-06,14:00,17:15
+43053,16053,Programa 5S,Programa 5S – Módulo 43053,Mar del Plata,2024-11-13,14:00,17:00
+43153,16153,Gestión,Gestión – Módulo 43153,Mar del Plata,2024-11-08,09:00,10:45
+49054,15554,Recursos Humanos,Recursos Humanos – Módulo 49054,Tandil,2024-10-01,09:00,12:00
+49154,15554,Recursos Humanos,Recursos Humanos – Módulo 49154,Tandil,2024-10-03,09:00,12:00
+49254,15554,Recursos Humanos,Recursos Humanos – Módulo 49254,Tandil,2024-10-08,09:00,11:45
+43253,16253,Kaizen,Kaizen – Módulo 43253,Mar del Plata,2024-08-05,18:00,19:45
+43353,16253,Kaizen,Kaizen – Módulo 43353,Mar del Plata,2024-08-14,18:00,20:15
+3651,2851,Mantenimiento,Mantenimiento – Módulo 3651,Gral. Pico,2024-10-03,14:00,16:00
+3751,2851,Mantenimiento,Mantenimiento – Módulo 3751,Gral. Pico,2024-10-08,14:00,16:15

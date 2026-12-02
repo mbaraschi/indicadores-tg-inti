@@ -1,0 +1,28 @@
+ID_Nodo,Nodo,Region
+21,Cordoba,Centro
+22,Entre Ríos,Centro
+23,Rafaela-Reconquista-Santa Fe,Centro
+24,Rosario,Centro
+31,La Rioja,Cuyo
+32,Mendoza,Cuyo
+33,San Juan,Cuyo
+34,San Luis,Cuyo
+35,San Rafael (Petróleo),Cuyo
+41,Chaco,NEA
+42,Corrientes,NEA
+43,Formosa,NEA
+44,Misiones,NEA
+61,Catamarca,NOA
+62,Jujuy,NOA
+63,Salta,NOA
+64,Santiago del Estero,NOA
+65,Tucumán,NOA
+51,La Pampa,Pampa
+52,Bahía Blanca,Pampa
+53,Mar del Plata,Pampa
+54,Tandil,Pampa
+71,Patagonia Sur,Patagonia
+72,Patagonia Norte,Patagonia
+11,Tecnologías de Gestión,Buenos Aires
+12,La Plata,Buenos Aires
+13,Hurlingham,Buenos Aires

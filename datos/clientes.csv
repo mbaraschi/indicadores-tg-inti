@@ -1,0 +1,1524 @@
+ID_Cliente (CUIT),Nombre,Localidad,Rubro,Actividad principal
+99-00000049-9,Metalúrgica Calden S.A.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000359-9,Metalúrgica Casterra S.R.L.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000357-7,Tecnologías Viñaluz e Hijos S.R.L.,Tandil,Otro,Otro
+99-00000770-0,Lácteos Atalaya S.A.,Barker,Alimentos,Alimentos
+99-00000411-1,Alimentos Nordelia S.R.L.,Mar del Plata,Alimentos,Alimentos
+99-00000493-3,Industrias Jacarandá S.R.L.,Colombia,Salud,Salud
+99-00001445-5,Conservas Ventisca Coop. Ltda.,Tandil,Alimentos,Alimentos
+99-00000677-7,Talleres Ferralia Coop. Ltda.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00001315-5,Servicios Ribera Alta Coop. Ltda.,Colombia,Servicios,Servicios
+99-00000726-6,Polímeros Arenal Sur S.A.,Mar del Plata,Plástico,Plástico
+99-00000305-5,Grupo Orvalia S.A.,Tandil,Otro,Otro
+99-00001213-3,Frigorífico Pampiris S.A.,Tandil,Alimentos,Alimentos
+99-00000787-7,Tecnologías Fortaleza e Hijos S.R.L.,Mozambique,Otro,Otro
+99-00001483-3,Aserradero Cumbrera S.A.,Mar del Plata,Madera y muebles,Madera y muebles
+99-00000875-5,Frigorífico Llanura S.R.L.,Tandil,Alimentos,Alimentos
+99-00000136-6,Frigorífico Pampiris Coop. Ltda.,Mar del Plata,Alimentos,Alimentos
+99-00000626-6,Conservas Calandra S.A.,Rauch,Alimentos,Alimentos
+99-00000438-8,Grupo Sierra Clara e Hijos S.R.L.,Barker,Otro,Otro
+99-00000873-3,Talleres Hornero Coop. Ltda.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00001047-7,Estructuras Lucero Coop. Ltda.,Azul,Cerámicos,Cerámicos
+99-00000689-9,Industrias Llanura S.R.L.,Tandil,,
+99-00001052-2,Frigorífico Brisamar S.R.L.,Tandil,Alimentos,Alimentos
+99-00001058-8,Matricería Alamedas S.A.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00001272-2,Muebles Albora Coop. Ltda.,Tandil,Madera y muebles,Madera y muebles
+99-00001284-4,Fundición Gaviota S.R.L.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00001494-4,Alimentos Cardenal S.A.S.,Mar del Plata,Alimentos,Alimentos
+99-00000314-4,Consultora Jacarandá S.R.L.,Colombia,Servicios,Servicios
+99-00000691-1,Industrias Riomar e Hijos S.R.L.,Colombia,Salud,Salud
+99-00001414-4,Manufacturas Tormenta S.A.S.,Colombia,Otro,Otro
+99-00001007-7,Matricería Cielomar Coop. Ltda.,Colombia,Metalmecánica,Metalmecánica
+99-00001246-6,Tecnologías Hornero S.R.L.,Colombia,Salud,Salud
+99-00000180-0,Confecciones Albora S.R.L.,Mar del Plata,Textil,Textil
+99-00001075-5,Frigorífico Peñaclara e Hijos S.R.L.,Tandil,Alimentos,Alimentos
+99-00000800-0,Fundición Quintela S.A.S.,Barker,Metalmecánica,Metalmecánica
+99-00001439-9,Soluciones Tramonte Coop. Ltda.,Balcarce,Servicios,Servicios
+99-00000096-6,Matricería Solvara S.A.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000052-2,Matricería Mirador S.A.,Tandil,Metalmecánica,Metalmecánica
+99-00001300-0,Metalmecánica Vantera S.A.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00001421-1,Grupo Atalaya S.A.,Tandil,Otro,Otro
+99-00001266-6,Manufacturas Brisamar S.A.S.,Localidades,Otro,Otro
+99-00000127-7,Metalmecánica Pampiris Coop. Ltda.,Mar del Plata,Maquinaria,Maquinaria
+99-00001230-0,Textil Vientosur S.A.S.,Mar del Plata,Textil,Textil
+99-00001399-9,Matricería Valdemora e Hijos S.R.L.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000717-7,Molinos Cumbrera S.A.,Tres Arroyos,Agroindustria,Agroindustria
+99-00001128-8,Fundición Solvara S.A.,Coronel Dorrego,Metalúrgica,Metalúrgica
+99-00000617-7,Alimentos Duranza S.R.L.,Tandil,Alimentos,Alimentos
+99-00001228-8,Hilandería Talaverde S.R.L.,Azul,Textil,Textil
+99-00000269-9,Estructuras Atalaya S.A.,Miramar,Construcción,Construcción
+99-00001066-6,Tecnologías Duranza e Hijos S.R.L.,Mar del Plata,Otro,Otro
+99-00000302-2,Manufacturas Atalaya Coop. Ltda.,Mar del Plata,Salud,Salud
+99-00000705-5,Productos Lumbrera S.A.S.,Colombia,Otro,Otro
+99-00001332-2,Fundición Viñaluz S.R.L.,Colombia,Metalmecánica,Metalmecánica
+99-00000060-0,Metalmecánica Casterra e Hijos S.R.L.,Olavarría,Metalúrgica,Metalúrgica
+99-00000844-4,Tecnologías Totoral S.A.S.,Colombia,Otro,Otro
+99-00000311-1,Panificados Mirador e Hijos S.R.L.,Mar del Plata,Alimentos,Alimentos
+99-00001475-5,Textil Algarrobal S.R.L.,Mar del Plata,Textil,Textil
+99-00001402-2,Textil Duranza S.A.S.,Mar del Plata,Textil,Textil
+99-00001049-9,Matricería Dunamar Coop. Ltda.,Olavarría,Metalmecánica,Metalmecánica
+99-00001285-5,Lácteos Marvento S.R.L.,Barker,Alimentos,Alimentos
+99-00001491-1,Panificados Pehuén S.R.L.,Mar del Plata,Alimentos,Alimentos
+99-00000814-4,Metalúrgica Totoral S.A.S.,Mar del Plata,Metalúrgica,Metalúrgica
+99-00000870-0,Fundición Mirador S.A.,Quequen,Metalmecánica,Metalmecánica
+99-00000679-9,Panificados Orvalia S.A.,Mar del Plata,Pesca,Pesca
+99-00000735-5,Panificados Altoverde S.A.,Mar del Plata,Pesca,Pesca
+99-00001481-1,Hilandería Fortaleza S.R.L.,Mar del Plata,Textil,Textil
+99-00000033-3,Metalmecánica Aurelia Coop. Ltda.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000778-8,Manufacturas Quebrachal S.A.S.,Colombia,Otro,Otro
+99-00000528-8,Metalúrgica Vantera S.A.S.,Colombia,Metalmecánica,Metalmecánica
+99-00000855-5,Maderera Estrella Austral Coop. Ltda.,Mar del Plata,Madera y muebles,Madera y muebles
+99-00000172-2,Panificados Tormenta S.A.S.,Tandil,Alimentos,Alimentos
+99-00001417-7,Grupo Quebrachal S.R.L.,Lobería,Otro,Otro
+99-00000058-8,Industrias Corvalis Coop. Ltda.,Olavarría,Otro,Otro
+99-00001170-0,Matricería Fortaleza Coop. Ltda.,Olavarría,Maquinaria,Maquinaria
+99-00001004-4,Alimentos Llanura S.A.S.,Barker,Alimentos,Alimentos
+99-00000655-5,Construcciones Cruz del Valle S.A.S.,Tandil,Cerámicos,Cerámicos
+99-00001235-5,Molinos Viñaluz S.A.S.,Balcarce,Agroindustria,Agroindustria
+99-00000520-0,Grupo Lucero e Hijos S.R.L.,Buenos Aires,Automotriz,Automotriz
+99-00001001-1,Agroindustrias Nogalia S.A.,Tandil,Agroindustria,Agroindustria
+99-00001105-5,Construcciones Selvana S.R.L.,Tandil,Construcción,Construcción
+99-00001050-0,Talleres Cielomar e Hijos S.R.L.,Balcarce,Maquinaria,Maquinaria
+99-00000975-5,Talleres Pampiris Coop. Ltda.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00001119-9,Alimentos Fortaleza S.A.,Tandil,Alimentos,Alimentos
+99-00000488-8,Panificados Cruz del Valle S.A.S.,Mar del Plata,Alimentos,Alimentos
+99-00000285-5,Plásticos Vientosur S.A.,Mar del Plata,Química,Química
+99-00000483-3,Productos Calden S.A.S.,Mar del Plata,Salud,Salud
+99-00000593-3,Industrias Estrella Austral e Hijos S.R.L.,Balcarce,Otro,Otro
+99-00000119-9,Metalmecánica Quintela Coop. Ltda.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00001297-7,Fundición Fortaleza Coop. Ltda.,Olavarría,Metalmecánica,Metalmecánica
+99-00000177-7,Matricería Ventisca S.A.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00001496-6,Matricería Aromo Dorado S.A.S.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000097-7,Polímeros Casterra S.R.L.,Azul,Química,Química
+99-00000843-3,Soluciones Selvana e Hijos S.R.L.,Colombia,Servicios,Servicios
+99-00000803-3,Estructuras Dunamar e Hijos S.R.L.,Balcarce,Construcción,Construcción
+99-00000183-3,Talleres Tormenta S.A.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000963-3,Tecnologías Monteluz S.A.S.,Colombia,Otro,Otro
+99-00000294-4,Servicios Orvalia S.A.,Colombia,Servicios,Servicios
+99-00001185-5,Matricería Brioza S.R.L.,Mar del Plata,Metalúrgica,Metalúrgica
+99-00000050-0,Premoldeados Brioza S.R.L.,Tandil,Construcción,Construcción
+99-00000834-4,Conservas Nuevo Sol Coop. Ltda.,Mar del Plata,Pesca,Pesca
+99-00001405-5,Manufacturas Lucero S.A.S.,Rauch,Otro,Otro
+99-00000592-2,Agropecuaria Hornero e Hijos S.R.L.,Azul,Agroindustria,Agroindustria
+99-00000529-9,Matricería Nogalia S.R.L.,Tandil,Metalmecánica,Metalmecánica
+99-00000651-1,Metalúrgica Nordelia S.A.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00001473-3,Alimentos Orvalia Coop. Ltda.,Mar del Plata,Pesca,Pesca
+99-00000898-8,Talleres Albora S.A.,Tres Arroyos,Metalmecánica,Metalmecánica
+99-00001351-1,Talleres Algarrobal S.R.L.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000887-7,Consultora Sierra Clara S.A.S.,Olavarría,Servicios,Servicios
+99-00000371-1,Frigorífico Jacarandá S.R.L.,Balcarce,Alimentos,Alimentos
+99-00000355-5,Productos Rocalta S.A.,Mar del Plata,TIC,TIC
+99-00001253-3,Muebles Tramonte S.A.,Tandil,Madera y muebles,Madera y muebles
+99-00000085-5,Metalúrgica Tormenta S.R.L.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000372-2,Industrias Corvalis S.A.,Burzaco,Automotriz,Automotriz
+99-00000610-0,Conservas Hornero S.A.S.,Mar del Plata,Pesca,Pesca
+99-00001523-3,Premoldeados Viñaluz e Hijos S.R.L.,Gral. Pico,Construcción,Construcción
+99-00001249-9,Talleres Peñaclara e Hijos S.R.L.,Gral. Pico,Metalmecánica,Metalmecánica
+99-00000751-1,Polímeros Jacarandá e Hijos S.R.L.,Gral Pico,Plástico,Plástico
+99-00000571-1,Grupo Duranza Coop. Ltda.,Gral. Pico,Automotriz,Automotriz
+99-00000323-3,Manufacturas Peñaclara S.A.S.,Gral. Pico,Automotriz,Automotriz
+99-00000546-6,Maderera Tramonte Coop. Ltda.,Santa Rosa,Madera y muebles,Madera y muebles
+99-00001311-1,Aserradero Valdemora S.R.L.,Ataliva Roca,Madera y muebles,Madera y muebles
+99-00000297-7,Molinos Algarrobal Coop. Ltda.,Santa Rosa,Agroindustria,Agroindustria
+99-00001107-7,Plásticos Gaviota S.A.S.,Realicó,Plástico,Plástico
+99-00000840-0,Estructuras Marvento S.R.L.,Munro,Construcción,Construcción
+99-00000698-8,Industrias Alamedas S.A.,Junin de los Andes - Neuquén,Oil & Gas,Oil & Gas
+99-00000661-1,Tecnologías Peñaclara S.A.S.,Neuquén,Oil & Gas,Oil & Gas
+99-00001502-2,Tecnologías Lumbrera Coop. Ltda.,Neuquén,Oil & Gas,Oil & Gas
+99-00001337-7,Industrias Piedramora S.A.,Neuquén,Oil & Gas,Oil & Gas
+99-00001410-0,Fundición Cielomar S.A.S.,Villa Mercedes,Metalmecánica,Metalmecánica
+99-00001321-1,Industrias Calandra S.A.,Plaza Huincul,Oil & Gas,Oil & Gas
+99-00000836-6,Tecnologías Pampiris S.A.,Añelo,Oil & Gas,Oil & Gas
+99-00000375-5,Conservas Tramonte S.R.L.,Azul,Alimentos,Alimentos
+99-00000932-2,Lácteos Solvara S.A.S.,Riachuelo,Alimentos,Alimentos
+99-00001408-8,Matricería Vantera S.R.L.,Lujan/Sarandí,Metalúrgica,Metalúrgica
+99-00000268-8,Estructuras Valdemora Coop. Ltda.,Reconquista,Cerámicos,Cerámicos
+99-00001150-0,Metalmecánica Pampiris S.A.S.,Romang,Metalúrgica,Metalúrgica
+99-00000942-2,Aserradero Nordelia Coop. Ltda.,El Dorado,forestal ,forestal 
+99-00000773-3,Metalúrgica Peñaclara Coop. Ltda.,Haedo,Metalmecánica,Metalmecánica
+99-00001319-9,Metalúrgica Aurelia e Hijos S.R.L.,La Tablada,Metalúrgica,Metalúrgica
+99-00001484-4,Grupo Calandra S.A.S.,Vicente López,Otro,Otro
+99-00000344-4,Conservas Aurelia Coop. Ltda.,Localidad,Alimentos,Alimentos
+99-00000745-5,Confecciones Mirador Coop. Ltda.,Exaltación de la Cruz,Calzado,Calzado
+99-00000612-2,Industrias Tramonte S.A.,Villa del Parque,Automotriz,Automotriz
+99-00000197-7,Matricería Valdemora S.A.S.,Caseros,Metalmecánica,Metalmecánica
+99-00000828-8,Talleres Altoverde e Hijos S.R.L.,San Fernando,Metalmecánica,Metalmecánica
+99-00000742-2,Frigorífico Fortaleza S.A.S.,Luján,Alimentos,Alimentos
+99-00000991-1,Panificados Alamedas S.A.,Localidad,Alimentos,Alimentos
+99-00000885-5,Confecciones Marvento e Hijos S.R.L.,Luján,Textil,Textil
+99-00000368-8,Talleres Riomar S.A.,Luján,Metalmecánica,Metalmecánica
+99-00000011-1,Plásticos Ribera Alta S.A.S.,Luján,Química,Química
+99-00000036-6,Lácteos Valdemora S.R.L.,Localidad,Alimentos,Alimentos
+99-00000402-2,Confecciones Atalaya S.A.S.,Luján,Textil,Textil
+99-00000777-7,Alimentos Orvalia S.A.,El Palomar,Alimentos,Alimentos
+99-00000669-9,Servicios Corvalis S.A.S.,San Isidro,Servicios,Servicios
+99-00001204-4,Alimentos Viñaluz S.A.,Capital,Alimentos,Alimentos
+99-00000743-3,Grupo Llanura S.A.,Florida,Otro,Otro
+99-00001168-8,Lácteos Llanura S.R.L.,Villa Luzuriaga,Alimentos,Alimentos
+99-00000736-6,Polímeros Mirador Coop. Ltda.,Mataderos,Plástico,Plástico
+99-00000154-4,Soluciones Duranza e Hijos S.R.L.,Plaza Huincul,Servicios,Servicios
+99-00000362-2,Premoldeados Monteluz S.A.S.,Neuquén,Construcción,Construcción
+99-00000518-8,Servicios Dunamar S.A.,Reconquista,Servicios,Servicios
+99-00000720-0,Matricería Cumbrera S.R.L.,Tandil,Metalmecánica,Metalmecánica
+99-00000533-3,Industrias Hornero Coop. Ltda.,Ayacucho,Automotriz,Automotriz
+99-00001458-8,Metalúrgica Alamedas S.R.L.,San Justo,Metalmecánica,Metalmecánica
+99-00001467-7,Metalúrgica Arenal Sur S.A.S.,San Martín,Metalmecánica,Metalmecánica
+99-00000316-6,Metalmecánica Cruz del Valle Coop. Ltda.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000746-6,Plásticos Hornero Coop. Ltda.,Monte Grande,Química,Química
+99-00000486-6,Talleres Ventisca S.R.L.,Luján De Cuyo,Maquinaria,Maquinaria
+99-00000764-4,Plásticos Nogalia e Hijos S.R.L.,Chimbas,Química,Química
+99-00001175-5,Grupo Vientosur S.A.S.,San Juan,Otro,Otro
+99-00001239-9,Productos Cielomar S.A.,San Juan,Otro,Otro
+99-00000361-1,Metalúrgica Totoral e Hijos S.R.L.,Santa Lucía,Metalúrgica,Metalúrgica
+99-00001432-2,Textil Horizonte Andino S.A.S.,San Juan,Textil,Textil
+99-00000812-2,Grupo Brisamar Coop. Ltda.,San Juan,Automotriz,Automotriz
+99-00001398-8,Consultora Nuevo Sol S.A.S.,Neuquén,Servicios,Servicios
+99-00000968-8,Metalmecánica Brioza S.R.L.,Obera,Metalmecánica,Metalmecánica
+99-00000256-6,Muebles Aromo Dorado Coop. Ltda.,Garupá,Madera y muebles,Madera y muebles
+99-00000930-0,Conservas Riomar e Hijos S.R.L.,Obera,Alimentos,Alimentos
+99-00000389-9,Matricería Quebrachal S.A.S.,Garupá,Metalmecánica,Metalmecánica
+99-00000920-0,Maderera Dunamar S.A.,Leandro N. Alem,Madera y muebles,Madera y muebles
+99-00001265-5,Hilandería Sierra Clara Coop. Ltda.,SAN LUIS ,Textil,Textil
+99-00000615-5,Confecciones Ferralia S.R.L.,Oberá,Textil,Textil
+99-00000864-4,Polímeros Altoverde S.A.S.,San Luis ,Plástico,Plástico
+99-00001375-5,Aserradero Vientosur e Hijos S.R.L.,El Dorado,Madera y muebles,Madera y muebles
+99-00000231-1,Frigorífico Lucero Coop. Ltda.,San Pedro,Alimentos,Alimentos
+99-00000716-6,Matricería Sierra Clara S.A.S.,Corrientes Capital,Metalúrgica,Metalúrgica
+99-00000690-0,Metalúrgica Mirador S.A.,Corrientes Capital,Metalúrgica,Metalúrgica
+99-00000779-9,Productos Cumbrera Coop. Ltda.,San Luis,Otro,Otro
+99-00000926-6,Lácteos Pehuén S.A.S.,Garupá,Alimentos,Alimentos
+99-00000377-7,Frigorífico Tormenta S.A.,Maipú,Alimentos,Alimentos
+99-00000604-4,Fundición Tunal S.R.L.,Corrientes ,Metalúrgica,Metalúrgica
+99-00001208-8,Premoldeados Talaverde S.A.,Corrientes ,Construcción,Construcción
+99-00000441-1,Maderera Llanura Coop. Ltda.,Corrientes ,Madera y muebles,Madera y muebles
+99-00000150-0,Aberturas Solvara S.A.S.,Corrientes ,Madera y muebles,Madera y muebles
+99-00000678-8,Frigorífico Algarrobal S.R.L.,Corrientes,Alimentos,Alimentos
+99-00000157-7,Aserradero Mirador e Hijos S.R.L.,Corrientes ,Madera y muebles,Madera y muebles
+99-00000497-7,Aberturas Ribera Alta S.A.S.,Corrientes ,Madera y muebles,Madera y muebles
+99-00001433-3,Aberturas Lucero e Hijos S.R.L.,Corrientes ,Madera y muebles,Madera y muebles
+99-00000715-5,Soluciones Cumbrera e Hijos S.R.L.,Puerto Madryn,Servicios,Servicios
+99-00000106-6,Manufacturas Quebrachal Coop. Ltda.,Capital,Electrónica,Electrónica
+99-00001495-5,Talleres Atalaya S.A.,2021-01-31,Metalúrgica,Metalúrgica
+99-00000688-8,Matricería Tormenta Coop. Ltda.,San Martín,Metalúrgica,Metalúrgica
+99-00001117-7,Metalúrgica Ribera Alta e Hijos S.R.L.,Malvinas Argentinas,Metalmecánica,Metalmecánica
+99-00000396-6,Fundición Ventisca e Hijos S.R.L.,Ezeiza,Metalmecánica,Metalmecánica
+99-00001520-0,Fundición Quebrachal e Hijos S.R.L.,Quilmes,Metalúrgica,Metalúrgica
+99-00001512-2,Metalúrgica Tramonte S.R.L.,Munro,Metalúrgica,Metalúrgica
+99-00000664-4,Grupo Ferralia e Hijos S.R.L.,Capital,Automotriz,Automotriz
+99-00000509-9,Productos Nordelia e Hijos S.R.L.,SAN LUIS,Otro,Otro
+99-00001461-1,Tecnologías Quintela S.A.S.,Capital,Otro,Otro
+99-00000906-6,Matricería Monteluz e Hijos S.R.L.,Monte Grande,Maquinaria,Maquinaria
+99-00000988-8,Industrias Nogalia S.A.,Garín,Otro,Otro
+99-00001087-7,Fundición Altoverde e Hijos S.R.L.,Avellaneda,Metalmecánica,Metalmecánica
+99-00001205-5,Metalmecánica Vantera Coop. Ltda.,2021-01-31,Metalmecánica,Metalmecánica
+99-00000306-6,Matricería Calden S.A.S.,Ituzaingó,Metalmecánica,Metalmecánica
+99-00000042-2,Conservas Lumbrera Coop. Ltda.,SAN LUIS,Alimentos,Alimentos
+99-00001200-0,Lácteos Jacarandá S.A.S.,SAN LUIS,Alimentos,Alimentos
+99-00000962-2,Talleres Cruz del Valle Coop. Ltda.,Oberá,Metalmecánica,Metalmecánica
+99-00000495-5,Alimentos Orvalia S.R.L.,Posadas,Alimentos,Alimentos
+99-00000620-0,Tecnologías Algarrobal S.A.S.,Aristóbulo Del Valle,Otro,Otro
+99-00000820-0,Textil Calandra S.A.S.,Guaymallén,Textil,Textil
+99-00000310-0,Frigorífico Brioza Coop. Ltda.,Maipú,Alimentos,Alimentos
+99-00000943-3,Muebles Tunal e Hijos S.R.L.,Las Heras,Madera y muebles,Madera y muebles
+99-00000070-0,Productos Tormenta e Hijos S.R.L.,Guaymallén,Otro,Otro
+99-00000785-5,Plásticos Valdemora S.A.S.,Villa Mercedes,Plástico,Plástico
+99-00000879-9,Confecciones Ventisca S.A.S.,Olavarría,Textil,Textil
+99-00000508-8,Agropecuaria Nogalia S.A.S.,Lujan de Cuyo,Agroindustria,Agroindustria
+99-00001032-2,Plásticos Vantera Coop. Ltda.,SAN LUIS,Plástica,Plástica
+99-00000613-3,Talleres Arenal Sur e Hijos S.R.L.,SAN LUIS,Metalmecánica,Metalmecánica
+99-00001055-5,Matricería Cumbrera S.A.S.,Pto. Madryn,Metalmecánica,Metalmecánica
+99-00000544-4,Productos Albora Coop. Ltda.,Puerto Madryn,Otro,Otro
+99-00000257-7,Soluciones Cardenal S.A.S.,Salta,Servicios,Servicios
+99-00001043-3,Frigorífico Sierra Clara S.R.L.,Maipú,Alimentos,Alimentos
+99-00000014-4,Metalmecánica Atalaya S.A.S.,Luján De Cuyo,Metalmecánica,Metalmecánica
+99-00000072-2,Consultora Quebrachal S.R.L.,Godoy Cruz,Servicios,Servicios
+99-00000234-4,Talleres Nogalia S.R.L.,Maipú,Metalmecánica,Metalmecánica
+99-00000282-2,Plásticos Mirador e Hijos S.R.L.,Salta,Química,Química
+99-00000754-4,Química Tormenta Coop. Ltda.,Salta,Química,Química
+99-00000561-1,Química Horizonte Andino S.A.,Salta,Química,Química
+99-00001443-3,Alimentos Quebrachal e Hijos S.R.L.,Salta,Alimentos,Alimentos
+99-00001212-2,Soluciones Tramonte S.A.S.,Salta,Servicios,Servicios
+99-00000827-7,Estructuras Quebrachal S.A.S.,Salta,Construcción,Construcción
+99-00000365-5,Consultora Gaviota S.R.L.,Salta,Servicios,Servicios
+99-00000526-6,Tecnologías Ferralia S.A.,Resistencia,Otro,Otro
+99-00000757-7,Servicios Corvalis e Hijos S.R.L.,Resistencia,Servicios,Servicios
+99-00000998-8,Servicios Marvento S.A.S.,Corrientes Capital,Servicios,Servicios
+99-00000948-8,Grupo Atalaya S.R.L.,Formosa,Otro,Otro
+99-00000954-4,Química Algarrobal S.R.L.,Villa Martelli,Plástico,Plástico
+99-00000574-4,Panificados Nogalia e Hijos S.R.L.,Corrientes Capital,Alimentos,Alimentos
+99-00001131-1,Tecnologías Tormenta e Hijos S.R.L.,Villa Mercedes,Automotriz,Automotriz
+99-00000748-8,Metalúrgica Monteluz e Hijos S.R.L.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000245-5,Construcciones Nordelia S.A.,Corrientes Capital,Construcción,Construcción
+99-00000872-2,Metalúrgica Pehuén S.R.L.,LA RIOJA,Metalúrgica,Metalúrgica
+99-00000766-6,Agroindustrias Tormenta S.A.,LA RIOJA,Agroindustria,Agroindustria
+99-00001216-6,Metalmecánica Lumbrera e Hijos S.R.L.,LA RIOJA,Maquinaria,Maquinaria
+99-00000938-8,Metalúrgica Orvalia S.R.L.,LA RIOJA,Metalúrgica,Metalúrgica
+99-00000216-6,Grupo Piedramora S.A.,LA RIOJA,Otro,Otro
+99-00001522-2,Textil Cruz del Valle S.A.,LA RIOJA,Textil,Textil
+99-00000551-1,Semillas Tormenta S.A.S.,LA RIOJA,Agroindustria,Agroindustria
+99-00000247-7,Confecciones Calandra Coop. Ltda.,LA RIOJA,Textil,Textil
+99-00001135-5,Frigorífico Selvana Coop. Ltda.,LA RIOJA,Alimentos,Alimentos
+99-00000008-8,Textil Algarrobal S.A.,LA RIOJA,Textil,Textil
+99-00001207-7,Confecciones Totoral S.A.S.,LA RIOJA,Textil,Textil
+99-00000789-9,Agroindustrias Valdemora S.A.S.,LA RIOJA,Agroindustria,Agroindustria
+99-00001247-7,Grupo Sierra Clara S.A.S.,LA RIOJA,Otro,Otro
+99-00000733-3,Confecciones Marvento S.A.S.,LA RIOJA,Textil,Textil
+99-00000444-4,Talleres Atalaya S.R.L.,LA RIOJA,Metalmecánica,Metalmecánica
+99-00001176-6,Agroindustrias Jacarandá Coop. Ltda.,Chilecito,Agroindustria,Agroindustria
+99-00001178-8,Soluciones Brioza S.R.L.,LA RIOJA,Servicios,Servicios
+99-00001444-4,Plásticos Vantera e Hijos S.R.L.,LA RIOJA,Plástico,Plástico
+99-00000236-6,Talleres Ferralia S.A.,San Juan,Maquinaria,Maquinaria
+99-00001069-9,Panificados Jacarandá S.A.,San Juan,Alimentos,Alimentos
+99-00000961-1,Manufacturas Altoverde S.A.S.,San Juan,TIC,TIC
+99-00001084-4,Conservas Orvalia e Hijos S.R.L.,San Juan,Alimentos,Alimentos
+99-00001233-3,Fundición Sierra Clara S.R.L.,San Juan,Metalúrgica,Metalúrgica
+99-00000737-7,Hilandería Monteluz e Hijos S.R.L.,San Juan,Textil,Textil
+99-00000470-0,Industrias Altoverde e Hijos S.R.L.,San Juan,Electrónica,Electrónica
+99-00000381-1,Hilandería Atalaya S.R.L.,San Juan,Textil,Textil
+99-00000910-0,Industrias Piedramora e Hijos S.R.L.,Cipolletti,Oil & Gas,Oil & Gas
+99-00000429-9,Conservas Ceibal S.R.L.,Santiago del Estero,Alimentos,Alimentos
+99-00001262-2,Molinos Albora Coop. Ltda.,Santiago del Estero,Agroindustria,Agroindustria
+99-00001089-9,Frigorífico Aromo Dorado Coop. Ltda.,Santiago del Estero,Alimentos,Alimentos
+99-00001400-0,Panificados Corvalis S.A.,Santiago del Estero,Alimentos,Alimentos
+99-00000295-5,Confecciones Llanura S.A.S.,S.F.V de Catamarca,Textil,Textil
+99-00000781-1,Productos Alamedas e Hijos S.R.L.,LA RIOJA,Otro,Otro
+99-00000336-6,Semillas Fortaleza Coop. Ltda.,LA RIOJA,Agroindustria,Agroindustria
+99-00001322-2,Fundición Fortaleza e Hijos S.R.L.,LA RIOJA,Metalúrgica,Metalúrgica
+99-00001289-9,Grupo Hornero e Hijos S.R.L.,LA RIOJA,Otro,Otro
+99-00000023-3,Tecnologías Ribera Alta S.A.S.,LA RIOJA,Otro,Otro
+99-00000795-5,Consultora Horizonte Andino S.A.S.,Goya,Servicios,Servicios
+99-00000404-4,Conservas Cumbrera S.A.,Formosa,Alimentos,Alimentos
+99-00000238-8,Consultora Calandra S.A.,Posadas,Servicios,Servicios
+99-00000120-0,Industrias Aromo Dorado S.A.S.,Retiro,Energia,Energia
+99-00000636-6,Alimentos Ferralia e Hijos S.R.L.,Goya,Alimentos,Alimentos
+99-00000021-1,Frigorífico Dunamar Coop. Ltda.,Santiago del Estero,Alimentos,Alimentos
+99-00000030-0,Soluciones Horizonte Andino Coop. Ltda.,Monserrat,Servicios,Servicios
+99-00000880-0,Manufacturas Marvento S.R.L.,Paso de Los Libres,Otro,Otro
+99-00001203-3,Soluciones Algarrobal S.A.,San Juan,Servicios,Servicios
+99-00000516-6,Química Nuevo Sol S.R.L.,San Juan,Plástico,Plástico
+99-00001449-9,Plásticos Nuevo Sol e Hijos S.R.L.,San Juan,Química,Química
+99-00000909-9,Consultora Riomar S.R.L.,Corrientes Capital,Servicios,Servicios
+99-00000525-5,Soluciones Ribera Alta S.A.S.,San Juan,Servicios,Servicios
+99-00000126-6,Textil Fortaleza S.A.,LA RIOJA,Textil,Textil
+99-00000703-3,Talleres Ceibal Coop. Ltda.,Chilecito,Metalmecánica,Metalmecánica
+99-00000409-9,Premoldeados Cruz del Valle S.A.,Pto. Madryn,Cerámicos,Cerámicos
+99-00000474-4,Servicios Fortaleza S.R.L.,Trelew,Servicios,Servicios
+99-00000270-0,Consultora Cielomar e Hijos S.R.L.,Corrientes Capital,Servicios,Servicios
+99-00000366-6,Soluciones Mirador S.R.L.,Corrientes Capital,Servicios,Servicios
+99-00000654-4,Fundición Corvalis S.A.S.,Godoy Cruz,Metalmecánica,Metalmecánica
+99-00000228-8,Grupo Tormenta Coop. Ltda.,Tandil,Electrónica,Electrónica
+99-00000750-0,Fundición Tramonte Coop. Ltda.,San Luis ,Metalmecánica,Metalmecánica
+99-00001367-7,Conservas Arenal Sur S.R.L.,San Luis,Alimentos,Alimentos
+99-00000863-3,Plásticos Ferralia Coop. Ltda.,Villa Mercedes,Plástico,Plástico
+99-00001225-5,Industrias Selvana S.A.,Naschel,Celulosa y Papel,Celulosa y Papel
+99-00000562-2,Polímeros Selvana Coop. Ltda.,Tilisarao,Química,Química
+99-00001488-8,Frigorífico Algarrobal e Hijos S.R.L.,Villa Mercedes,Alimentos,Alimentos
+99-00001258-8,Alimentos Viñaluz S.R.L.,Salta,Alimentos,Alimentos
+99-00000288-8,Servicios Hornero e Hijos S.R.L.,Salta,Servicios,Servicios
+99-00000916-6,Productos Albora S.R.L.,Salta,Otro,Otro
+99-00000116-6,Tecnologías Ventisca Coop. Ltda.,Salta,Otro,Otro
+99-00000110-0,Alimentos Calandra e Hijos S.R.L.,Salta,Alimentos,Alimentos
+99-00000174-4,Fundición Albora S.R.L.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000756-6,Frigorífico Aromo Dorado S.A.,Trenque Lauquen,Alimentos,Alimentos
+99-00000995-5,Conservas Ceibal S.A.S.,Trenque Lauquen,Alimentos,Alimentos
+99-00000187-7,Soluciones Fortaleza e Hijos S.R.L.,Corrientes Capital,Servicios,Servicios
+99-00000152-2,Matricería Ceibal S.A.,Trenque Lauquen,Metalmecánica,Metalmecánica
+99-00000038-8,Servicios Quintela e Hijos S.R.L.,Posadas,Servicios,Servicios
+99-00001223-3,Muebles Nuevo Sol S.A.,Luján De Cuyo,Madera y muebles,Madera y muebles
+99-00000103-3,Fundición Pehuén S.R.L.,Burzaco,Metalmecánica,Metalmecánica
+99-00001068-8,Servicios Ventisca S.A.,Pto. Madryn,Servicios,Servicios
+99-00001218-8,Matricería Llanura S.A.,Pto. Madryn,Metalmecánica,Metalmecánica
+99-00000412-2,Servicios Hornero S.R.L.,San Salvador,Servicios,Servicios
+99-00000048-8,Productos Lucero e Hijos S.R.L.,San Salvador,Otro,Otro
+99-00001318-8,Estructuras Jacarandá e Hijos S.R.L.,San Salvador,Construcción,Construcción
+99-00000956-6,Productos Pehuén Coop. Ltda.,San Salvador,Otro,Otro
+99-00000189-9,Soluciones Gaviota e Hijos S.R.L.,San Salvador,Servicios,Servicios
+99-00000459-9,Talleres Duranza Coop. Ltda.,Pto. Madryn,Metalmecánica,Metalmecánica
+99-00000513-3,Soluciones Valdemora Coop. Ltda.,Pto. Madryn,Servicios,Servicios
+99-00001091-1,Matricería Hornero e Hijos S.R.L.,Pto. Madryn,Metalmecánica,Metalmecánica
+99-00000911-1,Construcciones Mirador S.A.,Santiago del Estero,Construcción,Construcción
+99-00000279-9,Productos Quebrachal S.A.,Santiago del Estero,Otro,Otro
+99-00001143-3,Metalmecánica Fortaleza S.R.L.,Avellaneda,Maquinaria,Maquinaria
+99-00000941-1,Fundición Ferralia e Hijos S.R.L.,Reconquista,Metalúrgica,Metalúrgica
+99-00001098-8,Metalmecánica Estrella Austral S.R.L.,Salta,Metalmecánica,Metalmecánica
+99-00000485-5,Talleres Duranza S.A.,Galvez,Metalmecánica,Metalmecánica
+99-00001023-3,Confecciones Aurelia S.A.,Buenos Aires,Calzado,Calzado
+99-00001482-2,Fundición Estrella Austral S.A.S.,Rafaela,Metalmecánica,Metalmecánica
+99-00001347-7,Metalúrgica Solvara S.A.,Galvez,Maquinaria,Maquinaria
+99-00000960-0,Talleres Vantera S.R.L.,Colonia Belgrano,Metalmecánica,Metalmecánica
+99-00000303-3,Aberturas Altoverde S.A.S.,Las Parejas,Madera y muebles,Madera y muebles
+99-00000514-4,Plásticos Cielomar Coop. Ltda.,Santa Fe,Química,Química
+99-00001503-3,Panificados Altoverde S.A.S.,Rafaela,Alimentos,Alimentos
+99-00000833-3,Soluciones Piedramora S.A.,Rafaela,Servicios,Servicios
+99-00000563-3,Matricería Rocalta S.A.,Rafaela,Metalúrgica,Metalúrgica
+99-00001219-9,Matricería Nuevo Sol e Hijos S.R.L.,Rafaela,Metalúrgica,Metalúrgica
+99-00000138-8,Metalúrgica Vientosur S.A.S.,Rafaela,Metalúrgica,Metalúrgica
+99-00001088-8,Metalúrgica Ferralia e Hijos S.R.L.,Rafaela,Metalúrgica,Metalúrgica
+99-00001384-4,Soluciones Mirador e Hijos S.R.L.,Rafaela,Servicios,Servicios
+99-00001287-7,Fundición Totoral S.A.S.,Rafaela,Metalúrgica,Metalúrgica
+99-00001360-0,Metalúrgica Ferralia S.A.,Rafaela,Metalmecánica,Metalmecánica
+99-00000395-5,Matricería Cruz del Valle S.A.S.,Rafaela,Metalúrgica,Metalúrgica
+99-00000958-8,Fundición Gaviota e Hijos S.R.L.,Rafaela,Metalúrgica,Metalúrgica
+99-00000440-0,Productos Viñaluz Coop. Ltda.,Lehmann,Otro,Otro
+99-00000784-4,Metalmecánica Brisamar e Hijos S.R.L.,Rafaela,Metalúrgica,Metalúrgica
+99-00000419-9,Talleres Sierra Clara S.A.,Rafaela,Maquinaria,Maquinaria
+99-00000239-9,Industrias Ceibal S.A.S.,Rafaela,Otro,Otro
+99-00000758-8,Fundición Lucero S.A.,Rafaela,Metalúrgica,Metalúrgica
+99-00000100-0,Consultora Tormenta S.A.S.,Rafaela,Servicios,Servicios
+99-00001376-6,Aberturas Llanura e Hijos S.R.L.,Rafaela,Madera y muebles,Madera y muebles
+99-00000804-4,Matricería Albora Coop. Ltda.,Rafaela,Maquinaria,Maquinaria
+99-00001073-3,Tecnologías Ferralia S.R.L.,Santa Fe,Otro,Otro
+99-00000999-9,Grupo Ventisca S.R.L.,Santa Fe,Otro,Otro
+99-00000075-5,Confecciones Cumbrera S.A.S.,Porteña,Calzado,Calzado
+99-00000003-3,Plásticos Fortaleza S.A.S.,Santa Fe,Química,Química
+99-00001389-9,Polímeros Cielomar S.R.L.,San Rafael,Plástico,Plástico
+99-00000782-2,Textil Hornero Coop. Ltda.,San Rafael,Textil,Textil
+99-00000406-6,Productos Tunal S.R.L.,San Rafael,Otro,Otro
+99-00000308-8,Grupo Hornero Coop. Ltda.,Capital,Electrónica,Electrónica
+99-00001199-9,Polímeros Sierra Clara S.A.S.,San Rafael,Plástico,Plástico
+99-00000769-9,Bebidas Riomar Coop. Ltda.,San Rafael,vitivinícola,vitivinícola
+99-00000839-9,Fundición Tunal Coop. Ltda.,Boulogne,Metalmecánica,Metalmecánica
+99-00001109-9,Matricería Albora S.R.L.,Don Torcuato,Metalmecánica,Metalmecánica
+99-00000105-5,Manufacturas Brioza S.A.,San Martín,Otro,Otro
+99-00000579-9,Metalúrgica Talaverde Coop. Ltda.,Villa Martelli,Metalmecánica,Metalmecánica
+99-00001379-9,Fundición Peñaclara e Hijos S.R.L.,San Rafael,Metalmecánica,Metalmecánica
+99-00001045-5,Alimentos Aromo Dorado S.A.S.,San Rafael,Alimentos,Alimentos
+99-00001450-0,Hilandería Piedramora S.A.,San Rafael,Textil,Textil
+99-00000059-9,Premoldeados Altoverde e Hijos S.R.L.,Caseros,Construcción,Construcción
+99-00000687-7,Metalúrgica Nogalia Coop. Ltda.,Concepción del Uruguay,Metalmecánica,Metalmecánica
+99-00000811-1,Talleres Viñaluz S.A.S.,Concepción del Uruguay,Metalmecánica,Metalmecánica
+99-00000912-2,Talleres Altoverde S.A.,Concepción del Uruguay,Metalúrgica,Metalúrgica
+99-00001409-9,Matricería Sierra Clara e Hijos S.R.L.,Concepción del Uruguay,Metalúrgica,Metalúrgica
+99-00000882-2,Consultora Brioza S.R.L.,Neuquén,Servicios,Servicios
+99-00000894-4,Productos Aurelia e Hijos S.R.L.,Villa Elisa,Otro,Otro
+99-00000143-3,Consultora Aromo Dorado S.A.,Neuquén,Servicios,Servicios
+99-00001518-8,Frigorífico Calden Coop. Ltda.,Corrientes Capital,Alimentos,Alimentos
+99-00001485-5,Conservas Pehuén S.R.L.,Ciudad de Mendoza,Alimentos,Alimentos
+99-00000330-0,Manufacturas Casterra S.R.L.,Rafaela,Otro,Otro
+99-00001385-5,Productos Altoverde Coop. Ltda.,Rafaela,Otro,Otro
+99-00001261-1,Aberturas Brisamar S.R.L.,Elortondo,Madera y muebles,Madera y muebles
+99-00000587-7,Maderera Lumbrera e Hijos S.R.L.,Chajarí,Madera y muebles,Madera y muebles
+99-00000797-7,Maderera Riomar S.A.S.,Federación,Madera y muebles,Madera y muebles
+99-00001446-6,Panificados Gaviota S.R.L.,Concordia,Alimentos,Alimentos
+99-00000878-8,Conservas Albora S.A.,Chajarí,Alimentos,Alimentos
+99-00001160-0,Grupo Duranza e Hijos S.R.L.,Concordia,Otro,Otro
+99-00001019-9,Grupo Ceibal S.A.,Chajarí,TIC,TIC
+99-00001121-1,Frigorífico Lumbrera S.A.,Concordia,Alimentos,Alimentos
+99-00000594-4,Aserradero Arenal Sur e Hijos S.R.L.,Concordia,Madera y muebles,Madera y muebles
+99-00000272-2,Aserradero Tramonte S.R.L.,Alvarez,Madera y muebles,Madera y muebles
+99-00000477-7,Tecnologías Selvana e Hijos S.R.L.,Rosario,Electricidad,Electricidad
+99-00000029-9,Productos Fortaleza Coop. Ltda.,Concordia,Otro,Otro
+99-00000407-7,Industrias Cruz del Valle S.A.,Concordia,Otro,Otro
+99-00000701-1,Metalúrgica Tramonte S.A.S.,Concordia,Metalmecánica,Metalmecánica
+99-00001242-2,Metalmecánica Hornero S.A.,ECUADOR,Metalmecánica,Metalmecánica
+99-00001525-5,Metalmecánica Llanura S.A.,ECUADOR,Metalmecánica,Metalmecánica
+99-00000946-6,Metalmecánica Corvalis S.A.S.,ECUADOR,Metalmecánica,Metalmecánica
+99-00001222-2,Metalmecánica Cumbrera S.A.,ECUADOR,Metalmecánica,Metalmecánica
+99-00000862-2,Talleres Vientosur S.R.L.,ECUADOR,Metalmecánica,Metalmecánica
+99-00000148-8,Metalmecánica Llanura S.A.S.,ECUADOR,Metalmecánica,Metalmecánica
+99-00001177-7,Fundición Cumbrera e Hijos S.R.L.,ECUADOR,Metalmecánica,Metalmecánica
+99-00001079-9,Metalmecánica Alamedas Coop. Ltda.,ECUADOR,Metalmecánica,Metalmecánica
+99-00000959-9,Fundición Brisamar Coop. Ltda.,ECUADOR,Metalmecánica,Metalmecánica
+99-00000417-7,Matricería Hornero S.A.S.,ECUADOR,Metalmecánica,Metalmecánica
+99-00000560-0,Hilandería Brisamar S.A.S.,Rosario,Calzado,Calzado
+99-00000274-4,Metalúrgica Estrella Austral e Hijos S.R.L.,Florencio Varela,Metalúrgica,Metalúrgica
+99-00001077-7,Manufacturas Vientosur S.A.,Alvear,Salud,Salud
+99-00001017-7,Soluciones Cumbrera S.R.L.,Neuquén,Servicios,Servicios
+99-00000605-5,Confecciones Gaviota S.A.S.,Formosa,Textil,Textil
+99-00000573-3,Tecnologías Piedramora e Hijos S.R.L.,Salta,Otro,Otro
+99-00001182-2,Tecnologías Riomar S.A.,Salta,Otro,Otro
+99-00000899-9,Panificados Tunal S.A.,Posadas,Alimentos,Alimentos
+99-00000633-3,Lácteos Algarrobal S.A.,Mar del Plata,Alimentos,Alimentos
+99-00000796-6,Textil Selvana Coop. Ltda.,Córdoba,Calzado,Calzado
+99-00000453-3,Fundición Cardenal S.A.S.,Córdoba,Metalúrgica,Metalúrgica
+99-00000788-8,Muebles Pehuén S.R.L.,Formosa,Madera y muebles,Madera y muebles
+99-00000082-2,Productos Pampiris S.A.S.,San Juan,Otro,Otro
+99-00000890-0,Panificados Horizonte Andino e Hijos S.R.L.,Neuquén,Alimentos,Alimentos
+99-00000454-4,Conservas Totoral S.A.S.,Posadas,Alimentos,Alimentos
+99-00001474-4,Estructuras Llanura S.R.L.,Dina Huapi,Construcción,Construcción
+99-00001100-0,Lácteos Alamedas Coop. Ltda.,Dina Huapi,Alimentos,Alimentos
+99-00001030-0,Frigorífico Marvento Coop. Ltda.,Bariloche,Alimentos,Alimentos
+99-00000771-1,Talleres Ribera Alta S.A.,El Hoyo,Metalmecánica,Metalmecánica
+99-00000676-6,Metalúrgica Pampiris S.R.L.,Marcos Juárez,Metalmecánica,Metalmecánica
+99-00000266-6,Lácteos Arenal Sur e Hijos S.R.L.,Carcarañá,Alimentos,Alimentos
+99-00001094-4,Semillas Gaviota S.A.S.,San Lorenzo,Agroindustria,Agroindustria
+99-00000641-1,Talleres Sierra Clara S.A.S.,Sunchales,Maquinaria,Maquinaria
+99-00001323-3,Tecnologías Albora e Hijos S.R.L.,Rafaela,Otro,Otro
+99-00000854-4,Manufacturas Pehuén Coop. Ltda.,Pto. Madryn,Otro,Otro
+99-00000032-2,Soluciones Calden Coop. Ltda.,Neuquén,Servicios,Servicios
+99-00000568-8,Metalmecánica Peñaclara S.R.L.,San Martín de Los Andes,Metalmecánica,Metalmecánica
+99-00001333-3,Metalúrgica Nordelia S.R.L.,Cipolletti,Metalúrgica,Metalúrgica
+99-00001390-0,Metalúrgica Fortaleza e Hijos S.R.L.,Neuquén,Metalúrgica,Metalúrgica
+99-00001528-8,Construcciones Tormenta S.A.,Neuquén,Construcción,Construcción
+99-00000692-2,Matricería Jacarandá S.A.S.,Bahía Blanca,Metalúrgica,Metalúrgica
+99-00001071-1,Polímeros Horizonte Andino Coop. Ltda.,Bahía Blanca,Plástico,Plástico
+99-00000590-0,Tecnologías Aurelia S.A.,Bahía Blanca,Otro,Otro
+99-00000650-0,Metalmecánica Cruz del Valle S.R.L.,Pto. Madryn,Metalúrgica,Metalúrgica
+99-00000141-1,Química Mirador Coop. Ltda.,Córdoba,Plástico,Plástico
+99-00001314-4,Productos Nogalia Coop. Ltda.,Córdoba,Otro,Otro
+99-00000515-5,Matricería Altoverde S.A.S.,San Juan,Metalúrgica,Metalúrgica
+99-00001191-1,Hilandería Tramonte Coop. Ltda.,Córdoba,Textil,Textil
+99-00000452-2,Frigorífico Tunal e Hijos S.R.L.,Córdoba,Alimentos,Alimentos
+99-00001468-8,Consultora Brisamar S.R.L.,Mar del Plata,Servicios,Servicios
+99-00000749-9,Talleres Calden S.A.,Marcos Juárez,Estructuras Metálicas,Estructuras Metálicas
+99-00000819-9,Construcciones Gaviota e Hijos S.R.L.,Arroyito,Construcción,Construcción
+99-00001151-1,Textil Corvalis S.R.L.,Villa María,Textil,Textil
+99-00001331-1,Metalmecánica Duranza S.A.,Villa María,Maquinaria,Maquinaria
+99-00001305-5,Agropecuaria Riomar S.R.L.,General Cabrera,Agroindustria,Agroindustria
+99-00001231-1,Manufacturas Lumbrera S.R.L.,Toledo,Otro,Otro
+99-00000891-1,Servicios Viñaluz S.A.,Santa Rosa,Servicios,Servicios
+99-00001506-6,Metalmecánica Vantera S.R.L.,Villa Gdor. Gálvez,Metalmecánica,Metalmecánica
+99-00000131-1,Grupo Orvalia S.A.S.,San Martín de Los Andes,Otro,Otro
+99-00000793-3,Lácteos Cardenal Coop. Ltda.,San Martín de Los Andes,Alimentos,Alimentos
+99-00001296-6,Premoldeados Peñaclara S.R.L.,San Martín de Los Andes,Construcción,Construcción
+99-00001463-3,Semillas Atalaya S.R.L.,Mar del Plata,Agroindustria,Agroindustria
+99-00000364-4,Manufacturas Monteluz S.A.S.,Gral. San Martín,Otro,Otro
+99-00000835-5,Matricería Algarrobal Coop. Ltda.,Córdoba,Metalmecánica,Metalmecánica
+99-00000451-1,Premoldeados Ribera Alta S.A.,Centenario,Construcción,Construcción
+99-00000504-4,Industrias Viñaluz S.A.,Santiago del Estero,Salud,Salud
+99-00001302-2,Manufacturas Horizonte Andino S.R.L.,Salta,Otro,Otro
+99-00001293-3,Manufacturas Piedramora S.R.L.,Salta,Otro,Otro
+99-00000929-9,Semillas Selvana S.A.S.,Tandil,Agroindustria,Agroindustria
+99-00001373-3,Matricería Orvalia S.A.,Tupungato,Metalúrgica,Metalúrgica
+99-00000163-3,Textil Riomar Coop. Ltda.,Gaimán,Textil,Textil
+99-00000649-9,Manufacturas Calden e Hijos S.R.L.,Salta,Otro,Otro
+99-00000117-7,Confecciones Riomar Coop. Ltda.,Trelew,Textil,Textil
+99-00001358-8,Manufacturas Peñaclara S.A.,Salta,Otro,Otro
+99-00000134-4,Panificados Riomar Coop. Ltda.,Posadas,Alimentos,Alimentos
+99-00000007-7,Productos Piedramora S.A.S.,Neuquén,Otro,Otro
+99-00000794-4,Soluciones Pampiris e Hijos S.R.L.,Neuquén,Servicios,Servicios
+99-00000693-3,Fundición Orvalia S.R.L.,Neuquén,Metalmecánica,Metalmecánica
+99-00000484-4,Servicios Tormenta S.R.L.,Neuquén,Servicios,Servicios
+99-00000580-0,Productos Lumbrera Coop. Ltda.,Neuquén,Otro,Otro
+99-00001034-4,Matricería Pampiris S.R.L.,Posadas,Metalmecánica,Metalmecánica
+99-00000114-4,Grupo Marvento Coop. Ltda.,Tandil,Otro,Otro
+99-00001391-1,Tecnologías Tunal S.R.L.,Tandil,Otro,Otro
+99-00000092-2,Soluciones Selvana S.A.,Córdoba,Servicios,Servicios
+99-00001492-2,Fundición Arenal Sur S.R.L.,Nueva Pompeya,Metalmecánica,Metalmecánica
+99-00000648-8,Metalúrgica Hornero e Hijos S.R.L.,Parque Patricios,Metalmecánica,Metalmecánica
+99-00001157-7,Tecnologías Hornero S.A.S.,Quilmes,Electrónica,Electrónica
+99-00000776-6,Premoldeados Aurelia S.R.L.,Resistencia,Construcción,Construcción
+99-00000921-1,Tecnologías Casterra Coop. Ltda.,Resistencia,Otro,Otro
+99-00001146-6,Alimentos Atalaya S.A.S.,Resistencia,Alimentos,Alimentos
+99-00001115-5,Premoldeados Nogalia S.A.S.,Resistencia,Cerámicos,Cerámicos
+99-00000251-1,Premoldeados Brisamar e Hijos S.R.L.,Colonia Benitez,Cerámicos,Cerámicos
+99-00000952-2,Manufacturas Aromo Dorado S.A.S.,Resistencia,Otro,Otro
+99-00000135-5,Confecciones Ribera Alta Coop. Ltda.,Resistencia,Textil,Textil
+99-00000051-1,Panificados Algarrobal S.R.L.,Resistencia,Alimentos,Alimentos
+99-00001273-3,Hilandería Totoral S.R.L.,Saenz Peña - Chaco,Textil,Textil
+99-00000555-5,Textil Cardenal S.A.S.,Resistencia,Textil,Textil
+99-00001340-0,Conservas Dunamar e Hijos S.R.L.,Colonia Benitez-Chaco,Alimentos,Alimentos
+99-00001524-4,Confecciones Pehuén e Hijos S.R.L.,Resistencia,Textil,Textil
+99-00000858-8,Industrias Brisamar S.R.L.,Resistencia,Otro,Otro
+99-00000712-2,Hilandería Cruz del Valle Coop. Ltda.,Resistencia,Textil,Textil
+99-00000685-5,Soluciones Tormenta S.A.S.,Resistencia,Servicios,Servicios
+99-00001413-3,Alimentos Valdemora Coop. Ltda.,Fontana-Chaco,Alimentos,Alimentos
+99-00000523-3,Servicios Dunamar Coop. Ltda.,Rosario,Servicios,Servicios
+99-00000057-7,Matricería Marvento S.A.,Capital,Metalmecánica,Metalmecánica
+99-00001051-1,Consultora Mirador e Hijos S.R.L.,Neuquén,Servicios,Servicios
+99-00000439-9,Manufacturas Fortaleza S.A.S.,Godoy Cruz,Otro,Otro
+99-00000945-5,Talleres Selvana Coop. Ltda.,Maipú,Metalmecánica,Metalmecánica
+99-00001440-0,Lácteos Tunal S.A.S.,Las Garcitas,Alimentos,Alimentos
+99-00000190-0,Lácteos Vantera S.A.,Posadas,Alimentos,Alimentos
+99-00001477-7,Fundición Ceibal S.R.L.,Las Varillas,Maquinaria,Maquinaria
+99-00000390-0,Metalúrgica Totoral S.R.L.,Posadas,Metalmecánica,Metalmecánica
+99-00000028-8,Maderera Vantera S.A.S.,Posadas,Madera y muebles,Madera y muebles
+99-00000022-2,Confecciones Mirador S.R.L.,Posadas,Textil,Textil
+99-00000721-1,Tecnologías Vantera e Hijos S.R.L.,Posadas,Otro,Otro
+99-00001298-8,Grupo Cumbrera Coop. Ltda.,Posadas,Otro,Otro
+99-00000233-3,Hilandería Cruz del Valle S.R.L.,Posadas,Textil,Textil
+99-00000385-5,Manufacturas Pampiris S.A.S.,Posadas,Otro,Otro
+99-00001195-5,Productos Tramonte e Hijos S.R.L.,Villa de María,TIC,TIC
+99-00000708-8,Fundición Solvara Coop. Ltda.,Córdoba,Metalmecánica,Metalmecánica
+99-00001364-4,Metalmecánica Viñaluz Coop. Ltda.,Córdoba,Metalmecánica,Metalmecánica
+99-00001403-3,Tecnologías Calandra Coop. Ltda.,Pto. Madryn,Otro,Otro
+99-00000002-2,Metalmecánica Nuevo Sol Coop. Ltda.,Resistencia,Metalúrgica,Metalúrgica
+99-00000363-3,Industrias Quintela S.A.,Rafaela,Otro,Otro
+99-00001078-8,Grupo Orvalia Coop. Ltda.,Santiago del Estero,Salud,Salud
+99-00000931-1,Talleres Nuevo Sol Coop. Ltda.,Córdoba,Metalmecánica,Metalmecánica
+99-00000919-9,Molinos Lumbrera S.A.S.,LA RIOJA,Agroindustria,Agroindustria
+99-00001252-2,Metalmecánica Quintela S.A.S.,Reconquista,Metalúrgica,Metalúrgica
+99-00000182-2,Aberturas Pehuén S.R.L.,Resistencia,Madera y muebles,Madera y muebles
+99-00000261-1,Hilandería Vantera S.A.S.,Resistencia,Textil,Textil
+99-00000739-9,Construcciones Albora S.R.L.,Trelew,Cerámicos,Cerámicos
+99-00001480-0,Confecciones Alamedas S.A.,Rawson,Textil,Textil
+99-00001102-2,Panificados Valdemora S.A.S.,Trelew,Alimentos,Alimentos
+99-00000185-5,Confecciones Atalaya S.A.,Dolavón,Textil,Textil
+99-00000682-2,Metalúrgica Brioza S.A.S.,Viale,Metalurgica,Metalurgica
+99-00001511-1,Industrias Cardenal S.R.L.,Piedras Blancas,Mineria,Mineria
+99-00001033-3,Panificados Totoral Coop. Ltda.,Crespo,Alimentos,Alimentos
+99-00000112-2,Metalmecánica Corvalis e Hijos S.R.L.,Paraná,Metalúrgica,Metalúrgica
+99-00000740-0,Talleres Rocalta S.R.L.,Paraná,Fundición,Fundición
+99-00000874-4,Fundición Nuevo Sol Coop. Ltda.,Maria Grande,Metalurgica,Metalurgica
+99-00000107-7,Soluciones Pehuén S.A.S.,Paraná,Consultoría,Consultoría
+99-00001110-0,Tecnologías Viñaluz S.A.S.,Paraná,Organización Empresaria,Organización Empresaria
+99-00001377-7,Fundición Sierra Clara e Hijos S.R.L.,Paraná,Metalurgica,Metalurgica
+99-00000554-4,Productos Tramonte Coop. Ltda.,Paraná,Municipio,Municipio
+99-00000089-9,Industrias Lucero e Hijos S.R.L.,Maria Grande,Organizacion Empresaria,Organizacion Empresaria
+99-00000273-3,Industrias Pampiris Coop. Ltda.,Paraná,Organización Gremial Empresaria,Organización Gremial Empresaria
+99-00001196-6,Conservas Pehuén Coop. Ltda.,Aldea Ma. Luisa,Alimentos,Alimentos
+99-00000607-7,Lácteos Fortaleza S.A.,Oro Verde,Alimentos,Alimentos
+99-00001316-6,Lácteos Selvana e Hijos S.R.L.,Paraná,Alimentos,Alimentos
+99-00001138-8,Grupo Ceibal e Hijos S.R.L.,Paraná,Organismo Publico,Organismo Publico
+99-00000350-0,Grupo Calden S.A.S.,Paraná,Educación,Educación
+99-00001521-1,Molinos Lumbrera Coop. Ltda.,Viale,Agroindustria,Agroindustria
+99-00001140-0,Textil Tunal e Hijos S.R.L.,Capital Federal,Calzado,Calzado
+99-00000342-2,Confecciones Selvana S.R.L.,Capital,Calzado,Calzado
+99-00001462-2,Confecciones Nuevo Sol e Hijos S.R.L.,Capital Federal,Calzado,Calzado
+99-00001419-9,Consultora Pampiris e Hijos S.R.L.,Paraná,Consultoria,Consultoria
+99-00000410-0,Industrias Ventisca S.A.,Crespo,Carpinteria,Carpinteria
+99-00000877-7,Metalúrgica Horizonte Andino e Hijos S.R.L.,Urdinarrain,Metalurgico,Metalurgico
+99-00000472-2,Textil Casterra S.A.S.,Capital,Calzado,Calzado
+99-00000892-2,Maderera Vientosur S.A.S.,Concordia,Madera y muebles,Madera y muebles
+99-00001259-9,Industrias Orvalia Coop. Ltda.,Olavarría,Otro,Otro
+99-00001010-0,Aberturas Fortaleza e Hijos S.R.L.,Tandil,Madera y muebles,Madera y muebles
+99-00000370-0,Grupo Tunal S.A.,Capital,Electrónica,Electrónica
+99-00001076-6,Lácteos Piedramora e Hijos S.R.L.,San Martín,Alimentos,Alimentos
+99-00000832-2,Industrias Jacarandá Coop. Ltda.,Capital,Electrónica,Electrónica
+99-00001382-2,Servicios Jacarandá S.A.,LA RIOJA,Servicios,Servicios
+99-00000744-4,Confecciones Tormenta e Hijos S.R.L.,Formosa,Textil,Textil
+99-00001324-4,Fundición Rocalta Coop. Ltda.,Urdinarrain,Metalúrgica,Metalúrgica
+99-00000084-4,Grupo Vientosur S.A.,San Salvador,arrocera,arrocera
+99-00001355-5,Manufacturas Talaverde e Hijos S.R.L.,Mocoretá,Citricola,Citricola
+99-00001435-5,Productos Gaviota S.A.,Los Charruas,Arrocera,Arrocera
+99-00001086-6,Maderera Aromo Dorado Coop. Ltda.,Avellaneda,Madera y muebles,Madera y muebles
+99-00000947-7,Aserradero Cielomar S.R.L.,Formosa,Madera y muebles,Madera y muebles
+99-00001145-5,Hilandería Albora S.R.L.,Formosa,Calzado,Calzado
+99-00000837-7,Frigorífico Casterra S.A.S.,Seguí,Alimenticia,Alimenticia
+99-00000068-8,Aserradero Sierra Clara S.A.,Paraná,Aserradero,Aserradero
+99-00001415-5,Alimentos Valdemora e Hijos S.R.L.,Paraná,Alimentos,Alimentos
+99-00001139-9,Maderera Cruz del Valle Coop. Ltda.,San José,Madera y muebles,Madera y muebles
+99-00000632-2,Metalúrgica Dunamar S.A.,Colón,Metalmecánica,Metalmecánica
+99-00001240-0,Matricería Peñaclara S.R.L.,Pdcia. de La Plaza,Metalmecánica,Metalmecánica
+99-00000552-2,Productos Jacarandá S.A.,Posadas,Otro,Otro
+99-00000695-5,Servicios Brioza S.A.,Corrientes Capital,Servicios,Servicios
+99-00000762-2,Productos Aromo Dorado e Hijos S.R.L.,San Juan,Electrónica,Electrónica
+99-00000146-6,Tecnologías Quintela e Hijos S.R.L.,San Juan,Automotriz,Automotriz
+99-00000634-4,Conservas Alamedas e Hijos S.R.L.,Salta,Alimentos,Alimentos
+99-00001026-6,Soluciones Nuevo Sol S.R.L.,Comodoro Rivadavia,Servicios,Servicios
+99-00000572-2,Servicios Talaverde e Hijos S.R.L.,Comodoro Rivadavia,Servicios,Servicios
+99-00001067-7,Servicios Llanura S.R.L.,Comodoro Rivadavia,Servicios,Servicios
+99-00001478-8,Soluciones Nuevo Sol S.A.,Comodoro Rivadavia,Servicios,Servicios
+99-00001336-6,Servicios Llanura e Hijos S.R.L.,Comodoro Rivadavia,Servicios,Servicios
+99-00000845-5,Construcciones Tunal S.A.S.,Neuquén,Construcción,Construcción
+99-00000403-3,Tecnologías Algarrobal S.R.L.,Reconquista,Otro,Otro
+99-00001303-3,Hilandería Arenal Sur S.A.,Guaymallén,Textil,Textil
+99-00000394-4,Grupo Vientosur Coop. Ltda.,Posadas,Salud,Salud
+99-00001064-4,Grupo Ceibal Coop. Ltda.,Santiago del Estero,Otro,Otro
+99-00000076-6,Confecciones Peñaclara S.R.L.,La Plata,Textil,Textil
+99-00001460-0,Agropecuaria Corvalis e Hijos S.R.L.,LA RIOJA,Agroindustria,Agroindustria
+99-00001041-1,Talleres Cruz del Valle S.R.L.,LA RIOJA,Metalmecánica,Metalmecánica
+99-00000492-2,Panificados Piedramora e Hijos S.R.L.,Mar del Plata,Pesca,Pesca
+99-00001042-2,Productos Corvalis S.R.L.,Olavarría,Otro,Otro
+99-00001527-7,Manufacturas Rocalta e Hijos S.R.L.,Olavarría,Rubros,Rubros
+99-00000184-4,Metalmecánica Vientosur Coop. Ltda.,Pergamino,Metalmecánica,Metalmecánica
+99-00000088-8,Servicios Talaverde Coop. Ltda.,Monserrat,Servicios,Servicios
+99-00000790-0,Metalmecánica Calandra S.A.,Roldán,Metalmecánica,Metalmecánica
+99-00000540-0,Alimentos Piedramora e Hijos S.R.L.,Posadas,Alimentos,Alimentos
+99-00000599-9,Manufacturas Ferralia S.A.S.,Cuba,Electrónica,Electrónica
+99-00001330-0,Confecciones Fortaleza e Hijos S.R.L.,Cuba,Textil,Textil
+99-00001394-4,Maderera Nuevo Sol Coop. Ltda.,Cuba,Madera y muebles,Madera y muebles
+99-00000950-0,Polímeros Tormenta e Hijos S.R.L.,Cuba,Química,Química
+99-00000067-7,Confecciones Solvara S.A.S.,Cuba,Textil,Textil
+99-00001065-5,Polímeros Monteluz Coop. Ltda.,Cuba,Química,Química
+99-00000760-0,Fundición Albora e Hijos S.R.L.,Posadas,Metalmecánica,Metalmecánica
+99-00000713-3,Soluciones Talaverde e Hijos S.R.L.,Paso de Los Libres,Servicios,Servicios
+99-00000822-2,Confecciones Talaverde S.A.S.,Resistencia,Textil,Textil
+99-00001243-3,Agroindustrias Cardenal S.A.S.,Salta,Agroindustria,Agroindustria
+99-00001499-9,Metalmecánica Tunal e Hijos S.R.L.,Bahía Blanca,Metalúrgica,Metalúrgica
+99-00000623-3,Grupo Jacarandá S.A.,LA RIOJA,Otro,Otro
+99-00001456-6,Tecnologías Nuevo Sol S.A.S.,LA RIOJA,Otro,Otro
+99-00001148-8,Productos Fortaleza S.A.,LA RIOJA,Otro,Otro
+99-00000196-6,Grupo Cardenal Coop. Ltda.,Villaguay,Otro,Otro
+99-00000570-0,Manufacturas Casterra e Hijos S.R.L.,Villaguay,Otro,Otro
+99-00000806-6,Conservas Pehuén e Hijos S.R.L.,Villaguay,Alimentos,Alimentos
+99-00000936-6,Agroindustrias Gaviota e Hijos S.R.L.,Villaguay,Agroindustria,Agroindustria
+99-00000465-5,Tecnologías Quintela Coop. Ltda.,Olavarría,Otro,Otro
+99-00000581-1,Productos Ribera Alta S.A.,Posadas,Electrónica,Electrónica
+99-00001418-8,Plásticos Calden Coop. Ltda.,Trelew,Química,Química
+99-00000348-8,Soluciones Piedramora S.A.S.,Santa Rosa,Servicios,Servicios
+99-00001270-0,Grupo Ferralia S.A.,Santa Rosa,Otro,Otro
+99-00000468-8,Maderera Aromo Dorado S.A.S.,El Dorado,Madera y muebles,Madera y muebles
+99-00001448-8,Molinos Pampiris S.A.S.,Godoy Cruz,Agroindustria,Agroindustria
+99-00000264-4,Agroindustrias Quebrachal S.A.S.,Godoy Cruz,Agroindustria,Agroindustria
+99-00000747-7,Metalmecánica Piedramora S.A.S.,Sauce Viejo,Metalúrgica,Metalúrgica
+99-00000195-5,Aberturas Horizonte Andino S.A.,Posadas,Madera y muebles,Madera y muebles
+99-00000755-5,Aberturas Valdemora S.R.L.,Federación,Madera y muebles,Madera y muebles
+99-00000489-9,Fundición Monteluz S.R.L.,San Francisco,Metalmecánica,Metalmecánica
+99-00001095-5,Manufacturas Atalaya e Hijos S.R.L.,Reconquista,Otro,Otro
+99-00000816-6,Conservas Quebrachal S.A.S.,Sauce Viejo,Alimentos,Alimentos
+99-00000263-3,Productos Cardenal Coop. Ltda.,Santiago del Estero,Otro,Otro
+99-00000675-5,Metalmecánica Albora S.R.L.,Resistencia,Maquinaria,Maquinaria
+99-00000304-4,Productos Dunamar S.A.,San Juan,Otro,Otro
+99-00000341-1,Aberturas Duranza e Hijos S.R.L.,Palo Santo,Madera y muebles,Madera y muebles
+99-00000805-5,Lácteos Alamedas e Hijos S.R.L.,Formosa,Alimentos,Alimentos
+99-00000768-8,Servicios Ferralia S.R.L.,Vista Alegre,Servicios,Servicios
+99-00000949-9,Grupo Arenal Sur S.A.,Comodoro Rivadavia,TIC,TIC
+99-00001163-3,Aberturas Ferralia S.A.S.,Gral. San Martín,Madera y muebles,Madera y muebles
+99-00000907-7,Molinos Talaverde Coop. Ltda.,Villa Constitución,Agroindustria,Agroindustria
+99-00000549-9,Maderera Cruz del Valle S.A.S.,Posadas,Madera y muebles,Madera y muebles
+99-00000487-7,Grupo Peñaclara S.R.L.,Rosario,Otro,Otro
+99-00000345-5,Servicios Valdemora Coop. Ltda.,Comodoro Rivadavia,Servicios,Servicios
+99-00000752-2,Consultora Hornero S.A.,Comodoro Rivadavia,Servicios,Servicios
+99-00000232-2,Manufacturas Brisamar S.A.,Comodoro Rivadavia,Otro,Otro
+99-00001125-5,Productos Aurelia S.R.L.,Comodoro Rivadavia,Otro,Otro
+99-00000598-8,Frigorífico Totoral S.A.S.,Salta,Alimentos,Alimentos
+99-00000448-8,Servicios Atalaya e Hijos S.R.L.,San Martín de Los Andes,Servicios,Servicios
+99-00001096-6,Manufacturas Quebrachal S.R.L.,Córdoba,Salud,Salud
+99-00001516-6,Molinos Piedramora S.A.,Urdinarrain,Agroindustria,Agroindustria
+99-00000313-3,Plásticos Atalaya S.A.,Urdinarrain,Plástico,Plástico
+99-00000728-8,Industrias Nogalia S.R.L.,Maipú,Otro,Otro
+99-00001312-2,Metalúrgica Brisamar S.R.L.,Córdoba,Metalmecánica,Metalmecánica
+99-00000674-4,Talleres Jacarandá e Hijos S.R.L.,Córdoba,Maquinaria,Maquinaria
+99-00000503-3,Grupo Ribera Alta S.A.,Naschel,Otro,Otro
+99-00000432-2,Productos Brisamar S.A.,LA RIOJA,Otro,Otro
+99-00001372-2,Manufacturas Aromo Dorado S.A.,Brandsen,Salud,Salud
+99-00000027-7,Muebles Ventisca S.A.S.,Formosa,Madera y muebles,Madera y muebles
+99-00000694-4,Productos Ventisca S.A.S.,Catamarca,Otro,Otro
+99-00000414-4,Servicios Aurelia S.A.S.,Neuquén,Servicios,Servicios
+99-00001122-2,Servicios Monteluz S.R.L.,Neuquén,Servicios,Servicios
+99-00000046-6,Química Pehuén e Hijos S.R.L.,Neuquén,Química,Química
+99-00000309-9,Muebles Pampiris S.A.,Pirané,Madera y muebles,Madera y muebles
+99-00000037-7,Tecnologías Corvalis S.A.,Salta,Otro,Otro
+99-00000807-7,Talleres Talaverde e Hijos S.R.L.,Córdoba,Metalmecánica,Metalmecánica
+99-00000847-7,Aserradero Lumbrera S.A.S.,Pirané,Madera y muebles,Madera y muebles
+99-00000206-6,Muebles Ferralia S.A.S.,Pirané,Madera y muebles,Madera y muebles
+99-00001137-7,Muebles Tormenta S.R.L.,Pirané,Madera y muebles,Madera y muebles
+99-00000629-9,Soluciones Arenal Sur S.A.,Corrientes Capital,Servicios,Servicios
+99-00000534-4,Muebles Brisamar e Hijos S.R.L.,Avellaneda,Madera y muebles,Madera y muebles
+99-00001027-7,Fundición Quebrachal S.A.S.,Guadalupe N.,Metalúrgica,Metalúrgica
+99-00000842-2,Soluciones Tunal S.A.,Reconquista,Servicios,Servicios
+99-00000246-6,Talleres Orvalia e Hijos S.R.L.,Trelew,Metalúrgica,Metalúrgica
+99-00000704-4,Metalúrgica Atalaya Coop. Ltda.,Caseros,Metalúrgica,Metalúrgica
+99-00000614-4,Metalmecánica Mirador S.R.L.,Caseros,Metalúrgica,Metalúrgica
+99-00000034-4,Matricería Tramonte e Hijos S.R.L.,Córdoba,Metalmecánica,Metalmecánica
+99-00000074-4,Productos Fortaleza e Hijos S.R.L.,LA RIOJA,Otro,Otro
+99-00000422-2,Productos Lucero S.R.L.,LA RIOJA,Otro,Otro
+99-00000881-1,Matricería Quintela S.A.,Córdoba,Metalmecánica,Metalmecánica
+99-00001211-1,Agropecuaria Pehuén Coop. Ltda.,LA RIOJA,Agroindustria,Agroindustria
+99-00000895-5,Fundición Cumbrera S.A.S.,Caseros,Metalmecánica,Metalmecánica
+99-00001500-0,Textil Selvana S.R.L.,José Ingenieros,Textil,Textil
+99-00001104-4,Metalmecánica Cruz del Valle S.A.,Caseros,Metalmecánica,Metalmecánica
+99-00000696-6,Grupo Tormenta S.A.,Caseros,Otro,Otro
+99-00000123-3,Construcciones Lumbrera S.A.S.,Ciudadela,Construcción,Construcción
+99-00000318-8,Alimentos Rocalta e Hijos S.R.L.,Corrientes Capital,Alimentos,Alimentos
+99-00000471-1,Soluciones Ceibal S.A.,Comodoro Rivadavia,Servicios,Servicios
+99-00001093-3,Servicios Cruz del Valle S.R.L.,Comodoro Rivadavia,Servicios,Servicios
+99-00000883-3,Panificados Vientosur S.A.S.,San Salvador,Alimentos,Alimentos
+99-00000582-2,Fundición Llanura Coop. Ltda.,Córdoba,Metalmecánica,Metalmecánica
+99-00001370-0,Soluciones Brisamar e Hijos S.R.L.,Galvez,Servicios,Servicios
+99-00001526-6,Aserradero Talaverde S.A.,Pirané,Madera y muebles,Madera y muebles
+99-00000165-5,Productos Nuevo Sol Coop. Ltda.,San Juan,Otro,Otro
+99-00001038-8,Muebles Pampiris S.A.S.,Pirané,Madera y muebles,Madera y muebles
+99-00000193-3,Maderera Talaverde S.A.,Pirané,Madera y muebles,Madera y muebles
+99-00001133-3,Maderera Fortaleza S.A.,Pirané,Madera y muebles,Madera y muebles
+99-00000597-7,Maderera Orvalia e Hijos S.R.L.,Pirané,Madera y muebles,Madera y muebles
+99-00000640-0,Lácteos Ventisca S.R.L.,Ezeiza,Alimentos,Alimentos
+99-00000433-3,Frigorífico Nordelia S.A.S.,González Catán,Alimentos,Alimentos
+99-00000980-0,Conservas Vientosur Coop. Ltda.,Trenque Lauquen,Alimentos,Alimentos
+99-00001388-8,Aserradero Vantera Coop. Ltda.,Trenque Lauquen,Madera y muebles,Madera y muebles
+99-00001437-7,Lácteos Sierra Clara S.A.,Trenque Lauquen,Alimentos,Alimentos
+99-00000545-5,Frigorífico Tormenta S.R.L.,Trenque Lauquen,Alimentos,Alimentos
+99-00001024-4,Fundición Nogalia Coop. Ltda.,Trenque Lauquen,Maquinaria,Maquinaria
+99-00000976-6,Molinos Aromo Dorado S.A.S.,Trenque Lauquen,Agroindustria,Agroindustria
+99-00001164-4,Manufacturas Llanura S.A.,Posadas,Otro,Otro
+99-00000161-1,Tecnologías Ventisca S.R.L.,LA RIOJA,Otro,Otro
+99-00000424-4,Servicios Cruz del Valle S.A.,LA RIOJA,Servicios,Servicios
+99-00001436-6,Confecciones Fortaleza S.A.S.,LA RIOJA,Textil,Textil
+99-00000900-0,Grupo Brioza e Hijos S.R.L.,LA RIOJA,Otro,Otro
+99-00000328-8,Manufacturas Quintela Coop. Ltda.,Córdoba,Otro,Otro
+99-00000393-3,Panificados Corvalis e Hijos S.R.L.,Godoy Cruz,Alimentos,Alimentos
+99-00000902-2,Tecnologías Peñaclara S.R.L.,Neuquén,Salud,Salud
+99-00000547-7,Consultora Rocalta Coop. Ltda.,Corrientes Capital,Servicios,Servicios
+99-00000170-0,Textil Selvana e Hijos S.R.L.,Corrientes Capital,Textil,Textil
+99-00000081-1,Talleres Pehuén S.R.L.,Posadas,Metalmecánica,Metalmecánica
+99-00000966-6,Polímeros Solvara S.A.S.,Posadas,Plástico,Plástico
+99-00001396-6,Productos Vientosur Coop. Ltda.,Oberá,Otro,Otro
+99-00000841-1,Industrias Calandra S.A.S.,Mar del Plata,Salud,Salud
+99-00001464-4,Panificados Viñaluz S.R.L.,Mar del Plata,Pesca,Pesca
+99-00001335-5,Manufacturas Duranza S.A.S.,Mar del Plata,Otro,Otro
+99-00001278-8,Consultora Corvalis S.A.,Formosa,Servicios,Servicios
+99-00000475-5,Alimentos Monteluz e Hijos S.R.L.,Formosa,Alimentos,Alimentos
+99-00000298-8,Metalmecánica Lumbrera S.A.,Gral. Pico,Metalmecánica,Metalmecánica
+99-00000951-1,Consultora Llanura S.A.,Corrientes Capital,Servicios,Servicios
+99-00000876-6,Industrias Calden Coop. Ltda.,La Banda,Otro,Otro
+99-00000697-7,Conservas Cielomar Coop. Ltda.,Corrientes Capital,Alimentos,Alimentos
+99-00001365-5,Panificados Brisamar S.R.L.,Maipú,Alimentos,Alimentos
+99-00001190-0,Aserradero Piedramora S.A.S.,Bahía Blanca,Madera y muebles,Madera y muebles
+99-00000340-0,Fundición Hornero S.R.L.,Bahía Blanca,Metalúrgica,Metalúrgica
+99-00000575-5,Grupo Ventisca e Hijos S.R.L.,Bahía Blanca,Ingeniería,Ingeniería
+99-00000321-1,Confecciones Riomar S.R.L.,Bahía Blanca,Textil,Textil
+99-00000786-6,Industrias Quebrachal S.A.S.,Bahía Blanca,Ingeniería,Ingeniería
+99-00000791-1,Metalúrgica Lucero S.R.L.,Bahía Blanca,Metalúrgica,Metalúrgica
+99-00000125-5,Metalmecánica Aurelia S.A.,Bahía Blanca,Metalúrgica,Metalúrgica
+99-00000326-6,Metalúrgica Dunamar Coop. Ltda.,Bahía Blanca,Metalúrgica,Metalúrgica
+99-00000944-4,Lácteos Vientosur S.A.,Bahía Blanca,Alimentos,Alimentos
+99-00000635-5,Textil Nordelia S.R.L.,Bahía Blanca,Textil,Textil
+99-00000848-8,Confecciones Vantera S.A.S.,Bahía Blanca,Textil,Textil
+99-00001227-7,Consultora Duranza e Hijos S.R.L.,Bahía Blanca,Servicios,Servicios
+99-00000670-0,Consultora Llanura S.A.S.,Bahía Blanca,Servicios,Servicios
+99-00000939-9,Industrias Peñaclara e Hijos S.R.L.,Bahía Blanca,Celulosa y Papel,Celulosa y Papel
+99-00001248-8,Industrias Pehuén S.A.,Bahía Blanca,Ingeniería,Ingeniería
+99-00001306-6,Grupo Pehuén S.R.L.,Bahía Blanca,Otro,Otro
+99-00000010-0,Manufacturas Albora e Hijos S.R.L.,Bahía Blanca,Ingeniería,Ingeniería
+99-00000971-1,Fundición Tormenta S.A.S.,Bahía Blanca,Metalúrgica,Metalúrgica
+99-00000118-8,Productos Brisamar Coop. Ltda.,Bahía Blanca,Ingeniería,Ingeniería
+99-00000223-3,Fundición Quebrachal Coop. Ltda.,Bahía Blanca,Metalúrgica,Metalúrgica
+99-00000430-0,Industrias Ceibal S.A.,Bahía Blanca,Ingeniería,Ingeniería
+99-00001442-2,Lácteos Quintela e Hijos S.R.L.,Tres Arroyos,Alimentos,Alimentos
+99-00000628-8,Conservas Riomar S.R.L.,Tres Arroyos,Alimentos,Alimentos
+99-00001353-3,Semillas Pehuén S.A.,San Cayetano,agroindustria,agroindustria
+99-00000683-3,Agroindustrias Calden S.A.,Tres Arroyos,agroindustria,agroindustria
+99-00000255-5,Metalúrgica Sierra Clara Coop. Ltda.,Tres Arroyos,Metalúrgica,Metalúrgica
+99-00000349-9,Muebles Albora e Hijos S.R.L.,Mar del Plata,Madera y muebles,Madera y muebles
+99-00001393-3,Tecnologías Atalaya e Hijos S.R.L.,Mar del Plata,salud,salud
+99-00001126-6,Metalmecánica Piedramora e Hijos S.R.L.,Azul,Metalúrgica,Metalúrgica
+99-00000753-3,Premoldeados Fortaleza S.R.L.,Olavarría,construcción,construcción
+99-00000775-5,Confecciones Aromo Dorado S.R.L.,Olavarría,Textil,Textil
+99-00000337-7,Semillas Orvalia Coop. Ltda.,Olavarría,agroindustria,agroindustria
+99-00001238-8,Tecnologías Piedramora S.R.L.,Olavarría,Electrónica,Electrónica
+99-00000446-6,Tecnologías Cardenal Coop. Ltda.,Olavarría,Ingeniería,Ingeniería
+99-00000053-3,Soluciones Sierra Clara S.A.S.,Olavarría,Logística,Logística
+99-00000447-7,Molinos Ferralia Coop. Ltda.,Tandil,agroindustria,agroindustria
+99-00001342-2,Panificados Brisamar S.A.S.,Tandil,Alimentos,Alimentos
+99-00001269-9,Talleres Cumbrera e Hijos S.R.L.,Tandil,Metalúrgica,Metalúrgica
+99-00000248-8,Frigorífico Solvara Coop. Ltda.,Tandil,Alimentos,Alimentos
+99-00000624-4,Metalmecánica Piedramora Coop. Ltda.,Salta,Metalmecánica,Metalmecánica
+99-00001022-2,Confecciones Tunal S.R.L.,Loma Hermosa,Textil,Textil
+99-00000993-3,Metalúrgica Quintela Coop. Ltda.,Caseros,Metalmecánica,Metalmecánica
+99-00000553-3,Plásticos Ribera Alta e Hijos S.R.L.,Paraná,Plastico,Plastico
+99-00001431-1,Frigorífico Brioza S.A.S.,Santiago del Estero,Alimentos,Alimentos
+99-00001053-3,Conservas Cumbrera S.A.S.,Santiago del Estero,Alimentos,Alimentos
+99-00001141-1,Hilandería Talaverde S.A.,Santiago del Estero,Textil,Textil
+99-00001180-0,Tecnologías Horizonte Andino Coop. Ltda.,LA RIOJA,Otro,Otro
+99-00000896-6,Productos Horizonte Andino S.R.L.,Salta,Otro,Otro
+99-00000621-1,Metalmecánica Atalaya S.A.,Guaymallén,Metalmecánica,Metalmecánica
+99-00000619-9,Aberturas Calden S.A.,Machagai,Madera y muebles,Madera y muebles
+99-00001236-6,Maderera Albora e Hijos S.R.L.,Machagai,Madera y muebles,Madera y muebles
+99-00000199-9,Aberturas Viñaluz e Hijos S.R.L.,Machagai,Madera y muebles,Madera y muebles
+99-00000767-7,Muebles Cruz del Valle S.R.L.,Machagai,Madera y muebles,Madera y muebles
+99-00000871-1,Aberturas Piedramora S.A.,Machagai,Madera y muebles,Madera y muebles
+99-00001194-4,Maderera Orvalia S.R.L.,Machagai,Madera y muebles,Madera y muebles
+99-00001149-9,Aberturas Lumbrera Coop. Ltda.,Machagai,Madera y muebles,Madera y muebles
+99-00001359-9,Muebles Cumbrera S.A.,Machagai,Madera y muebles,Madera y muebles
+99-00000681-1,Aberturas Pampiris S.A.S.,Machagai,Madera y muebles,Madera y muebles
+99-00000684-4,Aserradero Quintela Coop. Ltda.,Machagai,Madera y muebles,Madera y muebles
+99-00000611-1,Aserradero Talaverde e Hijos S.R.L.,Machagai,Madera y muebles,Madera y muebles
+99-00000066-6,Muebles Gaviota e Hijos S.R.L.,Machagai,Madera y muebles,Madera y muebles
+99-00000327-7,Aberturas Alamedas S.R.L.,Formosa,Madera y muebles,Madera y muebles
+99-00000421-1,Aberturas Tramonte S.A.S.,Formosa,Madera y muebles,Madera y muebles
+99-00000659-9,Química Brisamar S.A.,Formosa,Química,Química
+99-00000055-5,Aberturas Lucero Coop. Ltda.,Formosa,Madera y muebles,Madera y muebles
+99-00000780-0,Manufacturas Cardenal Coop. Ltda.,Formosa,Otro,Otro
+99-00000480-0,Productos Altoverde e Hijos S.R.L.,Formosa,Otro,Otro
+99-00000830-0,Tecnologías Vantera S.A.,Formosa,Otro,Otro
+99-00000383-3,Grupo Quintela Coop. Ltda.,Formosa,Otro,Otro
+99-00001510-0,Productos Marvento S.R.L.,Formosa,Otro,Otro
+99-00001341-1,Manufacturas Peñaclara e Hijos S.R.L.,Villa Gral. Güemes,Otro,Otro
+99-00001371-1,Tecnologías Arenal Sur S.R.L.,Pirané,Otro,Otro
+99-00001380-0,Consultora Arenal Sur S.A.S.,Córdoba,Logística,Logística
+99-00000009-9,Agropecuaria Nogalia Coop. Ltda.,Colonia Benitez - Chaco,Agroindustria,Agroindustria
+99-00001299-9,Industrias Rocalta Coop. Ltda.,Santiago del Estero,Otro,Otro
+99-00001056-6,Manufacturas Nordelia e Hijos S.R.L.,Santiago del Estero,Otro,Otro
+99-00000937-7,Estructuras Duranza e Hijos S.R.L.,La Plata,Construcción,Construcción
+99-00001103-3,Manufacturas Alamedas S.A.,La Plata,Otro,Otro
+99-00000799-9,Polímeros Viñaluz S.R.L.,La Plata,Plástico,Plástico
+99-00000284-4,Consultora Estrella Austral S.A.S.,La Plata,Servicios,Servicios
+99-00000290-0,Grupo Aurelia S.R.L.,La Plata,Electrónica,Electrónica
+99-00001132-2,Semillas Estrella Austral S.A.,La Plata,Agroindustria,Agroindustria
+99-00000734-4,Metalmecánica Vantera S.A.S.,La Plata,Metalmecánica,Metalmecánica
+99-00001229-9,Industrias Fortaleza S.R.L.,La Plata,Otro,Otro
+99-00000221-1,Estructuras Valdemora S.R.L.,La Plata,Construcción,Construcción
+99-00001304-4,Matricería Alamedas Coop. Ltda.,Berisso,Metalúrgica,Metalúrgica
+99-00000167-7,Textil Ribera Alta S.A.,Capital Federal,Calzado,Calzado
+99-00000809-9,Hilandería Gaviota e Hijos S.R.L.,Capital Federal,Calzado,Calzado
+99-00000400-0,Textil Sierra Clara e Hijos S.R.L.,Capital Federal,Calzado,Calzado
+99-00000005-5,Hilandería Selvana Coop. Ltda.,Villa Martelli,Calzado,Calzado
+99-00001294-4,Hilandería Nuevo Sol Coop. Ltda.,Lanús,Calzado,Calzado
+99-00001021-1,Textil Totoral S.R.L.,Capital Federal,Calzado,Calzado
+99-00000325-5,Industrias Ribera Alta S.A.,Capital Federal,Otro,Otro
+99-00001425-5,Metalmecánica Ferralia S.A.S.,Berazategui,Metalmecánica,Metalmecánica
+99-00001210-0,Metalmecánica Sierra Clara S.A.,Gral. Roca,Metalmecánica,Metalmecánica
+99-00000215-5,Conservas Nogalia S.R.L.,Bariloche,Alimentos,Alimentos
+99-00000044-4,Tecnologías Tramonte Coop. Ltda.,Bariloche,Otro,Otro
+99-00001245-5,Panificados Rocalta e Hijos S.R.L.,Bariloche,Alimentos,Alimentos
+99-00000815-5,Metalmecánica Riomar S.A.,Tandil,Metalmecánica,Metalmecánica
+99-00000224-4,Aserradero Dunamar e Hijos S.R.L.,Gualeguaychú,Madera y muebles,Madera y muebles
+99-00000861-1,Talleres Sierra Clara S.R.L.,San Martín,Metalúrgica,Metalúrgica
+99-00000275-5,Manufacturas Nuevo Sol S.A.S.,Formosa,Otro,Otro
+99-00001072-2,Frigorífico Ventisca e Hijos S.R.L.,Formosa,Alimentos,Alimentos
+99-00001256-6,Metalúrgica Ribera Alta S.A.S.,Córdoba,Metalmecánica,Metalmecánica
+99-00000467-7,Alimentos Llanura S.A.,Reconquista,Alimentos,Alimentos
+99-00000997-7,Industrias Cumbrera e Hijos S.R.L.,Salta,Otro,Otro
+99-00001452-2,Textil Dunamar S.A.S.,Rawson,Textil,Textil
+99-00001329-9,Alimentos Peñaclara S.R.L.,Corrientes Capital,Alimentos,Alimentos
+99-00001081-1,Molinos Tramonte S.R.L.,Marcos Juárez,Agroindustria,Agroindustria
+99-00000530-0,Construcciones Valdemora S.A.,Salta,Construcción,Construcción
+99-00000905-5,Grupo Selvana e Hijos S.R.L.,San Luis,Celulosa y Papel,Celulosa y Papel
+99-00000382-2,Plásticos Brisamar S.R.L.,San Luis,Plástico,Plástico
+99-00001308-8,Plásticos Tunal S.A.S.,San Luis,Plástico,Plástico
+99-00000550-0,Plásticos Vantera S.R.L.,San Luis,Plástico,Plástico
+99-00001271-1,Plásticos Calden S.A.S.,San Luis,Plástico,Plástico
+99-00000194-4,Polímeros Cielomar e Hijos S.R.L.,San Luis,Plástico,Plástico
+99-00000967-7,Química Dunamar S.A.S.,San Luis,Plástico,Plástico
+99-00001381-1,Plásticos Peñaclara e Hijos S.R.L.,San Luis,Plástico,Plástico
+99-00000831-1,Química Gaviota S.A.S.,San Luis,Plástico,Plástico
+99-00000001-1,Polímeros Llanura S.A.,San Luis,Plástico,Plástico
+99-00001197-7,Plásticos Estrella Austral S.A.,Merlo,Plástico,Plástico
+99-00000249-9,Plásticos Sierra Clara e Hijos S.R.L.,Naschel,Plástico,Plástico
+99-00001276-6,Plásticos Tunal S.R.L.,Merlo,Plástico,Plástico
+99-00000524-4,Química Quebrachal S.A.S.,San Luis,Plástico,Plástico
+99-00001035-5,Plásticos Valdemora S.A.,San Luis,Plástico,Plástico
+99-00000461-1,Frigorífico Fortaleza Coop. Ltda.,Salta,Alimentos,Alimentos
+99-00000144-4,Conservas Piedramora S.A.S.,San Juan,Alimentos,Alimentos
+99-00000339-9,Hilandería Viñaluz Coop. Ltda.,Rawson,Textil,Textil
+99-00000095-5,Industrias Solvara Coop. Ltda.,San Juan,Otro,Otro
+99-00000517-7,Metalúrgica Quebrachal S.A.S.,Venado Tuerto,Metalmecánica,Metalmecánica
+99-00000300-0,Industrias Monteluz S.A.S.,Río Cuarto,Electrónica,Electrónica
+99-00000986-6,Química Cielomar e Hijos S.R.L.,Jesús María,Química,Química
+99-00001186-6,Servicios Vientosur S.A.,San Juan,Servicios,Servicios
+99-00001280-0,Alimentos Algarrobal S.A.,Goya,Alimentos,Alimentos
+99-00000292-2,Soluciones Horizonte Andino S.R.L.,Concordia,Logística,Logística
+99-00000710-0,Tecnologías Piedramora S.A.,Rosario,Otro,Otro
+99-00001018-8,Agroindustrias Marvento S.A.S.,Maipú,Agroindustria,Agroindustria
+99-00000589-9,Consultora Ceibal S.A.,Luján De Cuyo,Servicios,Servicios
+99-00000086-6,Manufacturas Valdemora S.A.,Capital Federal,Salud,Salud
+99-00000018-8,Industrias Cardenal e Hijos S.R.L.,Corrinetes,Otro,Otro
+99-00000431-1,Industrias Peñaclara S.R.L.,Salta,Otro,Otro
+99-00000162-2,Soluciones Vientosur Coop. Ltda.,Pto. Madryn,Servicios,Servicios
+99-00001307-7,Química Quebrachal S.R.L.,San Luis,Plástico,Plástico
+99-00000358-8,Plásticos Algarrobal Coop. Ltda.,San Luis,Plástico,Plástico
+99-00000866-6,Muebles Algarrobal e Hijos S.R.L.,Corrientes Capital,Madera y muebles,Madera y muebles
+99-00000965-5,Estructuras Cruz del Valle S.R.L.,San Luis,Cerámicos,Cerámicos
+99-00000566-6,Grupo Estrella Austral e Hijos S.R.L.,SAN LUIS,Otro,Otro
+99-00001387-7,Tecnologías Lucero S.A.S.,San Luis,Otro,Otro
+99-00000258-8,Alimentos Lucero S.R.L.,San Rafael,Alimentos,Alimentos
+99-00001129-9,Soluciones Atalaya e Hijos S.R.L.,Formosa,Servicios,Servicios
+99-00001282-2,Soluciones Algarrobal S.R.L.,Concepción,Servicios,Servicios
+99-00000852-2,Frigorífico Quebrachal S.A.,Esperanza,Alimentos,Alimentos
+99-00001016-6,Metalúrgica Aurelia S.A.S.,Maipú,Metalmecánica,Metalmecánica
+99-00000200-0,Agroindustrias Valdemora Coop. Ltda.,Acheral,Agroindustria,Agroindustria
+99-00000265-5,Fundición Gaviota S.A.,Oncativo,Maquinaria,Maquinaria
+99-00000637-7,Fundición Ribera Alta e Hijos S.R.L.,Oncativo,Maquinaria,Maquinaria
+99-00000927-7,Metalúrgica Ferralia Coop. Ltda.,Oncativo,Metalúrgica,Metalúrgica
+99-00000808-8,Metalúrgica Duranza S.A.,Río Tercero,Metalúrgica,Metalúrgica
+99-00000168-8,Talleres Valdemora S.R.L.,Oncativo,Maquinaria,Maquinaria
+99-00001217-7,Fundición Calden e Hijos S.R.L.,Oncativo,Metalúrgica,Metalúrgica
+99-00000405-5,Semillas Cumbrera Coop. Ltda.,Gral. Roca,Agroindustria,Agroindustria
+99-00000818-8,Grupo Brioza Coop. Ltda.,San Juan,Otro,Otro
+99-00001080-0,Hilandería Estrella Austral Coop. Ltda.,San Juan,Textil,Textil
+99-00001476-6,Consultora Pampiris S.A.,Las Parejas,Logística,Logística
+99-00000047-7,Molinos Estrella Austral S.A.S.,Las Parejas,Agroindustria,Agroindustria
+99-00000992-2,Servicios Ferralia S.A.S.,Mar del Plata,Logística,Logística
+99-00001451-1,Frigorífico Nogalia S.R.L.,LA RIOJA,Alimentos,Alimentos
+99-00000923-3,Talleres Brisamar S.R.L.,Mar del Plata,Metalúrgica,Metalúrgica
+99-00000519-9,Frigorífico Cumbrera S.A.,Mar del Plata,Alimentos,Alimentos
+99-00000917-7,Tecnologías Calden S.R.L.,San Carlos S.,Ingeniería,Ingeniería
+99-00001123-3,Industrias Vantera e Hijos S.R.L.,Corrientes Capital,Otro,Otro
+99-00001014-4,Confecciones Aromo Dorado Coop. Ltda.,San Miguel de Tucumán,Textil,Textil
+99-00000064-4,Servicios Orvalia Coop. Ltda.,San Juan,Servicios,Servicios
+99-00000893-3,Matricería Vientosur S.A.S.,Aldo Bonzi,Metalmecánica,Metalmecánica
+99-00000645-5,Manufacturas Vantera e Hijos S.R.L.,SAN FRANCISCO,Electrónica,Electrónica
+99-00001169-9,Matricería Ribera Alta e Hijos S.R.L.,Marcos Juárez,Metalmecánica,Metalmecánica
+99-00001006-6,Talleres Pehuén S.A.S.,Morteros,Metalmecánica,Metalmecánica
+99-00000054-4,Matricería Selvana S.A.S.,Marcos Juárez,Metalmecánica,Metalmecánica
+99-00000643-3,Consultora Ribera Alta S.A.,Salta,Servicios,Servicios
+99-00001434-4,Tecnologías Ventisca S.A.,Caseros,Otro,Otro
+99-00000178-8,Productos Cumbrera S.A.S.,Capital Federal,Otro,Otro
+99-00000121-1,Industrias Tormenta S.A.S.,MERLO,Otro,Otro
+99-00000536-6,Química Duranza Coop. Ltda.,Pilar,Plástico,Plástico
+99-00000813-3,Fundición Quebrachal S.A.,San Martín,Metalúrgica,Metalúrgica
+99-00000213-3,Plásticos Ceibal S.R.L.,Gregorio de Laferrere,Plástico,Plástico
+99-00001048-8,Plásticos Solvara Coop. Ltda.,Lomas de Zamora,Química,Química
+99-00000171-1,Matricería Orvalia e Hijos S.R.L.,Caseros,Metalúrgica,Metalúrgica
+99-00000153-3,Semillas Calden S.R.L.,Lincoln,Agroindustria,Agroindustria
+99-00000435-5,Agroindustrias Dunamar e Hijos S.R.L.,Carlos Casares,Agroindustria,Agroindustria
+99-00001054-4,Molinos Calden e Hijos S.R.L.,Gral. Arenales,Agroindustria,Agroindustria
+99-00000699-9,Semillas Brisamar S.R.L.,Rojas,Agroindustria,Agroindustria
+99-00000237-7,Lácteos Orvalia S.R.L.,San Vicente,Alimentos,Alimentos
+99-00000373-3,Metalmecánica Calden e Hijos S.R.L.,Valentín Alsina,Metalúrgica,Metalúrgica
+99-00000460-0,Plásticos Ferralia S.R.L.,La Tablada,Plástico,Plástico
+99-00000652-2,Metalúrgica Pehuén Coop. Ltda.,Avellaneda,Metalúrgica,Metalúrgica
+99-00000466-6,Fundición Calandra S.A.S.,Nueve de Julio,Maquinaria,Maquinaria
+99-00001505-5,Semillas Pampiris e Hijos S.R.L.,Nueve de Julio,Agroindustria,Agroindustria
+99-00000934-4,Molinos Valdemora e Hijos S.R.L.,Bragado,Agroindustria,Agroindustria
+99-00000473-3,Molinos Vientosur S.R.L.,Las Parejas,Agroindustria,Agroindustria
+99-00000203-3,Soluciones Gaviota S.A.S.,Corrientes Capital,Servicios,Servicios
+99-00000301-1,Industrias Riomar Coop. Ltda.,Zárate,Otro,Otro
+99-00000450-0,Matricería Calandra S.A.S.,Morteros,Maquinaria,Maquinaria
+99-00001025-5,Matricería Nogalia e Hijos S.R.L.,San Francisco,Maquinaria,Maquinaria
+99-00000077-7,Matricería Atalaya S.R.L.,Brinkmann,Maquinaria,Maquinaria
+99-00001349-9,Panificados Vantera e Hijos S.R.L.,Luján De Cuyo,Alimentos,Alimentos
+99-00000093-3,Matricería Vantera Coop. Ltda.,Quilmes,Metalúrgica,Metalúrgica
+99-00000442-2,Fundición Ceibal S.A.S.,Oncativo,Metalmecánica,Metalmecánica
+99-00000289-9,Matricería Albora e Hijos S.R.L.,Monte Maíz,Metalmecánica,Metalmecánica
+99-00000369-9,Manufacturas Tunal S.A.S.,Romang,Automotriz,Automotriz
+99-00001392-2,Talleres Mirador Coop. Ltda.,Noetinger,Maquinaria,Maquinaria
+99-00000426-6,Fundición Cardenal S.A.,Río Tercero,Metalmecánica,Metalmecánica
+99-00001420-0,Fundición Totoral S.A.,Noetinger,Metalmecánica,Metalmecánica
+99-00000531-1,Industrias Selvana Coop. Ltda.,San Luis,Otro,Otro
+99-00000250-0,Premoldeados Calandra S.R.L.,Santiago del Estero,Construcción,Construcción
+99-00001317-7,Fundición Dunamar Coop. Ltda.,Wilde,Metalúrgica,Metalúrgica
+99-00001514-4,Manufacturas Valdemora Coop. Ltda.,San Miguel de Tucumán,Otro,Otro
+99-00000312-2,Conservas Nuevo Sol S.R.L.,Santiago del Estero,Alimentos,Alimentos
+99-00001513-3,Frigorífico Calden S.A.S.,Santiago del Estero,Alimentos,Alimentos
+99-00001099-9,Hilandería Altoverde e Hijos S.R.L.,Santiago del Estero,Textil,Textil
+99-00000774-4,Lácteos Viñaluz S.A.,Santiago del Estero,Alimentos,Alimentos
+99-00001040-0,Grupo Cardenal S.R.L.,Santiago del Estero,Otro,Otro
+99-00000817-7,Industrias Ribera Alta S.A.S.,Mina Pirquitas,Otro,Otro
+99-00001509-9,Frigorífico Mirador S.A.S.,San Miguel de Tucumán,Alimentos,Alimentos
+99-00000686-6,Fundición Atalaya S.A.S.,Marcos Juárez,Maquinaria,Maquinaria
+99-00000996-6,Grupo Jacarandá S.A.S.,VILLA MERCEDES,Otro,Otro
+99-00000979-9,Química Duranza e Hijos S.R.L.,Lomas del Mirador,Plástico,Plástico
+99-00001328-8,Talleres Ferralia S.A.S.,Córdoba,Metalmecánica,Metalmecánica
+99-00000981-1,Productos Llanura S.A.,Salta,Otro,Otro
+99-00000512-2,Alimentos Vientosur S.A.S.,Maipú,Alimentos,Alimentos
+99-00000392-2,Metalúrgica Marvento S.A.,Córdoba,Metalmecánica,Metalmecánica
+99-00000478-8,Molinos Totoral S.R.L.,San Rafael,Agroindustria,Agroindustria
+99-00001083-3,Metalmecánica Lucero S.A.S.,Córdoba,Metalúrgica,Metalúrgica
+99-00000709-9,Lácteos Peñaclara S.A.S.,Salta,Alimentos,Alimentos
+99-00000291-1,Tecnologías Marvento S.R.L.,Escobar,Otro,Otro
+99-00000914-4,Química Vientosur S.A.S.,Pilar,Plástico,Plástico
+99-00000379-9,Grupo Calandra e Hijos S.R.L.,Vicente López,Automotriz,Automotriz
+99-00001097-7,Consultora Viñaluz e Hijos S.R.L.,Pilar,Servicios,Servicios
+99-00000761-1,Aserradero Cumbrera e Hijos S.R.L.,Mar del Plata,Madera y muebles,Madera y muebles
+99-00001368-8,Confecciones Pehuén S.A.,Mar del Plata,Textil,Textil
+99-00000564-4,Matricería Dunamar S.A.,Paraná,Metalúrgica,Metalúrgica
+99-00001286-6,Conservas Jacarandá S.R.L.,Estancia Racedo,Alimentos,Alimentos
+99-00000714-4,Talleres Alamedas e Hijos S.R.L.,Paraná,Metalmecánica,Metalmecánica
+99-00000846-6,Premoldeados Llanura S.R.L.,Coronda,Construcción,Construcción
+99-00001486-6,Semillas Alamedas Coop. Ltda.,Armstrong,Agroindustria,Agroindustria
+99-00001279-9,Metalmecánica Calandra S.A.S.,Armstrong,Metalmecánica,Metalmecánica
+99-00000496-6,Fundición Tramonte S.R.L.,Fuentes,Maquinaria,Maquinaria
+99-00001507-7,Metalmecánica Calden Coop. Ltda.,Marcos Juárez,Metalúrgica,Metalúrgica
+99-00000413-3,Talleres Tunal S.A.,Alvear,Metalmecánica,Metalmecánica
+99-00001383-3,Metalúrgica Altoverde S.A.S.,Alvear,Metalmecánica,Metalmecánica
+99-00000494-4,Alimentos Sierra Clara S.A.S.,Mozambique,Alimentos,Alimentos
+99-00000548-8,Grupo Riomar S.A.,Mozambique,Otro,Otro
+99-00000888-8,Tecnologías Orvalia e Hijos S.R.L.,Mozambique,Otro,Otro
+99-00000601-1,Conservas Llanura Coop. Ltda.,Mozambique,Alimentos,Alimentos
+99-00000577-7,Productos Calden e Hijos S.R.L.,Santiago del Estero,Otro,Otro
+99-00000437-7,Construcciones Pampiris S.A.S.,Pto. Madryn,Construcción,Construcción
+99-00000505-5,Talleres Estrella Austral S.R.L.,Trelew,Metalmecánica,Metalmecánica
+99-00000456-6,Metalmecánica Ferralia Coop. Ltda.,Villa Elisa,Metalmecánica,Metalmecánica
+99-00000983-3,Estructuras Monteluz S.A.,Gral. San Martín,Construcción,Construcción
+99-00000217-7,Lácteos Ribera Alta S.A.,Reconquista,Alimentos,Alimentos
+99-00001428-8,Productos Viñaluz S.R.L.,San Juan,Otro,Otro
+99-00000324-4,Servicios Corvalis Coop. Ltda.,S.F.V de Catamarca,Servicios,Servicios
+99-00001386-6,Química Sierra Clara S.R.L.,San Antonio de Areco,Plástico,Plástico
+99-00000913-3,Tecnologías Jacarandá e Hijos S.R.L.,San Antonio de Areco,Otro,Otro
+99-00001013-3,Manufacturas Estrella Austral S.A.,San Rafael,Otro,Otro
+99-00000331-1,Consultora Atalaya e Hijos S.R.L.,Tandil,Servicios,Servicios
+99-00000322-2,Polímeros Tunal S.A.,Hurlingham,Plástico,Plástico
+99-00000672-2,Polímeros Tramonte S.R.L.,Luis Guillón,Plástico,Plástico
+99-00000384-4,Plásticos Peñaclara S.A.S.,Capital Federal,Plástico,Plástico
+99-00000425-5,Agroindustrias Corvalis S.A.,Santiago del Estero,Agroindustria,Agroindustria
+99-00001426-6,Confecciones Orvalia Coop. Ltda.,LA RIOJA,Textil,Textil
+99-00001275-5,Tecnologías Aromo Dorado e Hijos S.R.L.,LA RIOJA,Otro,Otro
+99-00000821-1,Manufacturas Nordelia S.A.,Luján De Cuyo,Otro,Otro
+99-00000511-1,Industrias Fortaleza Coop. Ltda.,Santiago del Estero,Otro,Otro
+99-00001113-3,Productos Selvana e Hijos S.R.L.,Santiago del Estero,Otro,Otro
+99-00001082-2,Agropecuaria Corvalis Coop. Ltda.,La Banda,Agroindustria,Agroindustria
+99-00000317-7,Consultora Duranza S.A.,Santiago del Estero,Logística,Logística
+99-00000025-5,Consultora Nogalia S.R.L.,Luján De Cuyo,Servicios,Servicios
+99-00001101-1,Tecnologías Fortaleza S.A.S.,Córdoba,Salud,Salud
+99-00001202-2,Industrias Totoral Coop. Ltda.,Córdoba,Salud,Salud
+99-00000588-8,Manufacturas Nordelia S.R.L.,Córdoba,Salud,Salud
+99-00000226-6,Grupo Mirador e Hijos S.R.L.,Córdoba,Salud,Salud
+99-00000462-2,Industrias Mirador S.A.,salta,Otro,Otro
+99-00000990-0,Frigorífico Aromo Dorado S.A.S.,Santa Rosa,Alimentos,Alimentos
+99-00000004-4,Panificados Quintela e Hijos S.R.L.,Vicente López,Alimentos,Alimentos
+99-00001215-5,Manufacturas Calandra Coop. Ltda.,San Juan,TIC,TIC
+99-00000884-4,Tecnologías Cielomar e Hijos S.R.L.,Cañuelas,Otro,Otro
+99-00001430-0,Manufacturas Monteluz S.R.L.,Wilde,Salud,Salud
+99-00000423-3,Plásticos Aurelia S.A.,Quilmes,Plástico,Plástico
+99-00000354-4,Talleres Ceibal S.A.,Ituzaingó,Metalmecánica,Metalmecánica
+99-00001309-9,Productos Brioza S.R.L.,San Martín II,Otro,Otro
+99-00000578-8,Industrias Quintela S.A.S.,Reconquista,Otro,Otro
+99-00000094-4,Consultora Llanura S.R.L.,Tandil,Servicios,Servicios
+99-00000625-5,Confecciones Vantera e Hijos S.R.L.,Capital Federal,Textil,Textil
+99-00000443-3,Tecnologías Jacarandá S.A.S.,Capital Federal,Otro,Otro
+99-00001424-4,Soluciones Totoral S.A.S.,Capital Federal,Servicios,Servicios
+99-00000408-8,Soluciones Calden S.A.S.,LA RIOJA,Servicios,Servicios
+99-00000824-4,Industrias Talaverde Coop. Ltda.,LA RIOJA,Celulosa y Papel,Celulosa y Papel
+99-00000080-0,Industrias Cumbrera S.A.S.,Maipú,Otro,Otro
+99-00001193-3,Muebles Tunal Coop. Ltda.,Ubajay,Madera y muebles,Madera y muebles
+99-00000596-6,Productos Cruz del Valle e Hijos S.R.L.,Rosario,Otro,Otro
+99-00000850-0,Alimentos Solvara S.A.,Virasoro,Alimentos,Alimentos
+99-00000662-2,Frigorífico Horizonte Andino S.R.L.,Oberá,Alimentos,Alimentos
+99-00000387-7,Consultora Nogalia S.A.,Centenario,Servicios,Servicios
+99-00001346-6,Servicios Ferralia e Hijos S.R.L.,Cipolletti,Logística,Logística
+99-00001158-8,Premoldeados Hornero e Hijos S.R.L.,San Martín de Los Andes,Construcción,Construcción
+99-00000111-1,Química Mirador S.R.L.,Bariloche,Plástico,Plástico
+99-00000765-5,Construcciones Tunal S.R.L.,Salta,Construcción,Construcción
+99-00001497-7,Matricería Ventisca e Hijos S.R.L.,Trelew,Metalmecánica,Metalmecánica
+99-00001469-9,Polímeros Orvalia S.A.S.,Cinco Saltos,Química,Química
+99-00001490-0,Estructuras Orvalia S.A.S.,Pto. San Julián,Cerámicos,Cerámicos
+99-00001244-4,Industrias Piedramora S.A.S.,Salta,Otro,Otro
+99-00000627-7,Estructuras Hornero S.A.S.,Santa Rosa,Construcción,Construcción
+99-00000727-7,Estructuras Horizonte Andino S.R.L.,Santiago del Estero,Construcción,Construcción
+99-00001301-1,Construcciones Hornero Coop. Ltda.,Santa Rosa,Construcción,Construcción
+99-00000982-2,Premoldeados Lumbrera e Hijos S.R.L.,Santa Rosa,Construcción,Construcción
+99-00000210-0,Industrias Nuevo Sol S.A.S.,Salta,Otro,Otro
+99-00000179-9,Frigorífico Brioza S.R.L.,Salta,Alimentos,Alimentos
+99-00000240-0,Plásticos Quintela S.R.L.,Trelew,Plástico,Plástico
+99-00000166-6,Grupo Tramonte S.A.S.,Neuquén,TIC,TIC
+99-00000559-9,Lácteos Cardenal e Hijos S.R.L.,Totoras,Alimentos,Alimentos
+99-00000984-4,Estructuras Tormenta S.A.,Granadero Baigorria,Construcción,Construcción
+99-00001498-8,Talleres Solvara Coop. Ltda.,Carcarañá,Maquinaria,Maquinaria
+99-00000130-0,Tecnologías Hornero e Hijos S.R.L.,Cañada de Gómez,Otro,Otro
+99-00000869-9,Aserradero Casterra S.R.L.,Makallé,Madera y muebles,Madera y muebles
+99-00000260-0,Aserradero Nuevo Sol S.A.S.,Resistencia,Madera y muebles,Madera y muebles
+99-00000985-5,Productos Nogalia S.A.S.,Formosa,Otro,Otro
+99-00000099-9,Aberturas Aurelia Coop. Ltda.,Formosa,Madera y muebles,Madera y muebles
+99-00000397-7,Alimentos Riomar S.A.S.,Formosa,Alimentos,Alimentos
+99-00000378-8,Conservas Cardenal S.A.S.,Formosa,Alimentos,Alimentos
+99-00001397-7,Alimentos Albora e Hijos S.R.L.,Bella Vista,Alimentos,Alimentos
+99-00000925-5,Conservas Marvento Coop. Ltda.,Formosa,Alimentos,Alimentos
+99-00000090-0,Panificados Selvana S.A.,Formosa,Alimentos,Alimentos
+99-00000376-6,Hilandería Cumbrera Coop. Ltda.,Formosa,Textil,Textil
+99-00000040-0,Alimentos Lucero e Hijos S.R.L.,Formosa,Alimentos,Alimentos
+99-00000969-9,Industrias Tunal S.A.S.,Charata,otro,otro
+99-00000006-6,Manufacturas Cielomar Coop. Ltda.,Posadas,Electrónica,Electrónica
+99-00000838-8,Tecnologías Monteluz Coop. Ltda.,Misiones,Otro,Otro
+99-00001166-6,Plásticos Selvana S.A.S.,Posadas,Química,Química
+99-00000020-0,Conservas Viñaluz Coop. Ltda.,Campo Grande,Alimentos,Alimentos
+99-00000663-3,Productos Monteluz S.A.,Posadas,Otro,Otro
+99-00001114-4,Productos Calden S.R.L.,Apóstoles,Otro,Otro
+99-00001187-7,Semillas Cumbrera S.A.S.,Rauch,Agroindustria,Agroindustria
+99-00001395-5,Metalúrgica Jacarandá S.A.S.,Tandil,Metalmecánica,Metalmecánica
+99-00000188-8,Tecnologías Tramonte S.A.,Olavarría,Salud,Salud
+99-00000707-7,Plásticos Calandra S.A.S.,Tandil,Química,Química
+99-00000722-2,Metalúrgica Gaviota e Hijos S.R.L.,Córdoba,Metalmecánica,Metalmecánica
+99-00000964-4,Polímeros Gaviota S.A.,Formosa,Química,Química
+99-00001472-2,Lácteos Albora S.A.,Ing. Juárez,Alimentos,Alimentos
+99-00000455-5,Alimentos Marvento Coop. Ltda.,La Leonesa,Alimentos,Alimentos
+99-00000335-5,Fundición Pampiris S.R.L.,Resistencia,Metalmecánica,Metalmecánica
+99-00000521-1,Metalúrgica Viñaluz e Hijos S.R.L.,Tandil,Metalúrgica,Metalúrgica
+99-00001226-6,Polímeros Hornero e Hijos S.R.L.,Córdoba,Química,Química
+99-00000994-4,Tecnologías Viñaluz S.R.L.,Río Grande,Electrónica,Electrónica
+99-00001136-6,Metalúrgica Ventisca S.A.,Trelew,Metalúrgica,Metalúrgica
+99-00000181-1,Consultora Nuevo Sol Coop. Ltda.,Río Grande,Servicios,Servicios
+99-00001423-3,Soluciones Cruz del Valle e Hijos S.R.L.,Neuquén,Servicios,Servicios
+99-00000469-9,Servicios Aromo Dorado e Hijos S.R.L.,Río Gallegos,Servicios,Servicios
+99-00000277-7,Conservas Calden S.A.S.,El Bolsón,Alimentos,Alimentos
+99-00001241-1,Productos Estrella Austral S.A.,Bariloche,Electrónica,Electrónica
+99-00001334-4,Soluciones Monteluz S.R.L.,Malagueño,Servicios Industriales,Servicios Industriales
+99-00001345-5,Matricería Pehuén S.A.S.,Córdoba,Metalúrgica,Metalúrgica
+99-00000108-8,Metalmecánica Mirador Coop. Ltda.,Plottier,Metalúrgica,Metalúrgica
+99-00000243-3,Conservas Aromo Dorado S.A.S.,Mar del Plata,Pesca,Pesca
+99-00001489-9,Talleres Quintela Coop. Ltda.,Mar del Plata,Metalúrgica,Metalúrgica
+99-00000102-2,Matricería Ceibal e Hijos S.R.L.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000532-2,Lácteos Altoverde S.R.L.,Nueve de Julio,Alimentos,Alimentos
+99-00000638-8,Alimentos Piedramora Coop. Ltda.,Martínez,Alimentos,Alimentos
+99-00001374-4,Polímeros Brisamar Coop. Ltda.,Barracas,Química,Química
+99-00000436-6,Industrias Estrella Austral S.A.S.,Avellaneda,Otro,Otro
+99-00000115-5,Fundición Ribera Alta Coop. Ltda.,Virrey del Pino,Metalmecánica,Metalmecánica
+99-00000122-2,Metalmecánica Ceibal S.A.,Ramos Mejía,Metalúrgica,Metalúrgica
+99-00001112-2,Productos Brisamar S.R.L.,Nueva Pompeya,Salud,Salud
+99-00000227-7,Polímeros Cielomar S.A.S.,Villa Martelli,Plástico,Plástico
+99-00001192-2,Industrias Nuevo Sol S.R.L.,Santiago del Estero,Otro,Otro
+99-00000538-8,Talleres Nuevo Sol S.A.S.,Santiago del Estero,Metalúrgica,Metalúrgica
+99-00000267-7,Grupo Fortaleza Coop. Ltda.,Santiago del Estero,Salud,Salud
+99-00001459-9,Panificados Ferralia e Hijos S.R.L.,Santiago del Estero,Alimentos,Alimentos
+99-00000557-7,Soluciones Rocalta e Hijos S.R.L.,Neuquén,Servicios,Servicios
+99-00001361-1,Fundición Ferralia Coop. Ltda.,Cipolletti,Metalmecánica,Metalmecánica
+99-00000449-9,Industrias Tramonte S.A.S.,Santiago del Estero,Otro,Otro
+99-00000041-1,Consultora Ceibal S.A.S.,Loma Hermosa,Servicios,Servicios
+99-00000935-5,Metalmecánica Monteluz e Hijos S.R.L.,Villa Adelina,Metalmecánica,Metalmecánica
+99-00001529-9,Textil Cardenal S.A.,Remedios de Escalada,Textil,Textil
+99-00001295-5,Hilandería Casterra S.A.,Villa Crespo,Textil,Textil
+99-00001174-4,Confecciones Selvana S.A.S.,Capital Federal,Textil,Textil
+99-00000500-0,Metalúrgica Vantera S.A.,La Plata,Metalmecánica,Metalmecánica
+99-00001407-7,Confecciones Piedramora S.A.,San Martín,Textil,Textil
+99-00000296-6,Hilandería Monteluz S.A.S.,Capital Federal,Textil,Textil
+99-00000502-2,Consultora Totoral S.A.S.,Villa Ballester,Servicios,Servicios
+99-00001466-6,Panificados Altoverde Coop. Ltda.,San Pedro,Alimentos,Alimentos
+99-00000903-3,Metalmecánica Jacarandá S.A.,Avellaneda,Maquinaria,Maquinaria
+99-00000017-7,Grupo Nordelia Coop. Ltda.,Mar del Plata,Otro,Otro
+99-00000586-6,Panificados Nogalia Coop. Ltda.,Tandil,Alimentos,Alimentos
+99-00000208-8,Muebles Ventisca S.R.L.,Mar del Plata,Madera y muebles,Madera y muebles
+99-00001277-7,Muebles Duranza Coop. Ltda.,Mar del Plata,Madera y muebles,Madera y muebles
+99-00000498-8,Panificados Calden S.R.L.,Mar del Plata,Alimentos,Alimentos
+99-00000219-9,Conservas Arenal Sur S.A.,Viedma,Alimentos,Alimentos
+99-00001161-1,Estructuras Tramonte S.A.,Neuquén,Construcción,Construcción
+99-00000922-2,Grupo Altoverde S.A.S.,Neuquén,Otro,Otro
+99-00000908-8,Industrias Nuevo Sol Coop. Ltda.,Hurlingham,Otro,Otro
+99-00000391-1,Talleres Aurelia e Hijos S.R.L.,Lomas de Zamora,Maquinaria,Maquinaria
+99-00000987-7,Productos Cielomar Coop. Ltda.,Chivilcoy,Ingeniería,Ingeniería
+99-00001152-2,Metalmecánica Tramonte Coop. Ltda.,San Justo,Metalmecánica,Metalmecánica
+99-00000229-9,Química Cielomar S.A.S.,Salta,Química,Química
+99-00000798-8,Productos Albora S.A.,Salta,Otro,Otro
+99-00000186-6,Grupo Cumbrera e Hijos S.R.L.,Salta,Otro,Otro
+99-00001369-9,Grupo Quintela S.A.S.,San Salvador,Salud,Salud
+99-00000418-8,Hilandería Llanura Coop. Ltda.,Guillermo Enrique Hudson,Textil,Textil
+99-00000104-4,Textil Tormenta e Hijos S.R.L.,Parque Chacabuco,Textil,Textil
+99-00000978-8,Frigorífico Nordelia S.R.L.,Santa Fe,Alimentos,Alimentos
+99-00001062-2,Manufacturas Brisamar e Hijos S.R.L.,Salta,Ingeniería,Ingeniería
+99-00001327-7,Industrias Vantera S.R.L.,Salta,Otro,Otro
+99-00000622-2,Polímeros Brisamar S.A.,Catamarca,Química,Química
+99-00001156-6,Polímeros Tunal e Hijos S.R.L.,Salta,Química,Química
+99-00000600-0,Aserradero Jacarandá S.A.S.,Salta,Madera y muebles,Madera y muebles
+99-00000133-3,Manufacturas Ventisca S.R.L.,Salta,Otro,Otro
+99-00001274-4,Lácteos Marvento S.A.,El Quebracho,Alimentos,Alimentos
+99-00001504-4,Metalmecánica Dunamar S.R.L.,Oberá,Metalmecánica,Metalmecánica
+99-00001029-9,Agroindustrias Aurelia Coop. Ltda.,Posadas,Agroindustria,Agroindustria
+99-00000380-0,Manufacturas Vantera S.R.L.,Unquillo,Energia renovable,Energia renovable
+99-00001070-0,Matricería Quintela e Hijos S.R.L.,Marcos Juárez,FUNDICIÓN DE HIERRO Y ACERO,FUNDICIÓN DE HIERRO Y ACERO
+99-00000207-7,Productos Totoral S.A.,Rosario,Salud,Salud
+99-00001493-3,Tecnologías Albora Coop. Ltda.,Alvear,Automotriz,Automotriz
+99-00001471-1,Soluciones Cielomar e Hijos S.R.L.,San Lorenzo,Servicios,Servicios
+99-00000859-9,Metalúrgica Alamedas S.A.S.,Esperanza,Metalúrgica,Metalúrgica
+99-00000860-0,Manufacturas Solvara e Hijos S.R.L.,Córdoba,Energía,Energía
+99-00000644-4,Alimentos Nogalia S.R.L.,Rafaela,Alimentos,Alimentos
+99-00001159-9,Molinos Hornero S.R.L.,Arequito,Agroindustria,Agroindustria
+99-00000139-9,Muebles Lumbrera Coop. Ltda.,Malagueño,Madera y Muebles,Madera y Muebles
+99-00000558-8,Agroindustrias Alamedas S.R.L.,Arequito,Agroindustria,Agroindustria
+99-00000286-6,Molinos Totoral Coop. Ltda.,Casilda,Agroindustria,Agroindustria
+99-00001020-0,Aberturas Fortaleza S.A.S.,La Banda,Madera y muebles,Madera y muebles
+99-00001085-5,Soluciones Aromo Dorado S.A.,Avellaneda,Servicios,Servicios
+99-00001465-5,Construcciones Talaverde S.A.S.,Romang,Construcción,Construcción
+99-00001325-5,Industrias Llanura Coop. Ltda.,Malabrigo,Otro,Otro
+99-00000137-7,Productos Atalaya S.R.L.,San Juan,TIC,TIC
+99-00000849-9,Alimentos Brisamar S.R.L.,Villa Mercedes,Alimentos,Alimentos
+99-00001366-6,Alimentos Totoral S.A.S.,Resistencia,Alimentos,Alimentos
+99-00001206-6,Hilandería Corvalis Coop. Ltda.,Villa Mercedes,Textil,Textil
+99-00000718-8,Consultora Aromo Dorado S.A.S.,San Juan,Servicios,Servicios
+99-00000522-2,Matricería Mirador e Hijos S.R.L.,Córdoba,Metalmecánica,Metalmecánica
+99-00001009-9,Lácteos Solvara e Hijos S.R.L.,Frías,Alimentos,Alimentos
+99-00000569-9,Consultora Fortaleza S.A.,Villa María,Servicios,Servicios
+99-00000889-9,Hilandería Arenal Sur S.R.L.,Valle Viejo,Textil,Textil
+99-00000113-3,Manufacturas Viñaluz e Hijos S.R.L.,S.F.V de Catamarca,Otro,Otro
+99-00001031-1,Tecnologías Duranza Coop. Ltda.,San Salvador,Otro,Otro
+99-00001250-0,Fundición Hornero S.A.S.,Rosario,Metalmecánica,Metalmecánica
+99-00000428-8,Talleres Estrella Austral S.A.S.,Las Parejas,Metalúrgica,Metalúrgica
+99-00000989-9,Hilandería Gaviota S.R.L.,Capital Federal,Textil,Textil
+99-00000386-6,Tecnologías Talaverde e Hijos S.R.L.,San Luis,Otro,Otro
+99-00001167-7,Manufacturas Monteluz Coop. Ltda.,Villa Mercedes,Otro,Otro
+99-00001039-9,Alimentos Estrella Austral S.A.S.,San Miguel de Tucumán,Alimentos,Alimentos
+99-00000527-7,Servicios Altoverde e Hijos S.R.L.,San Miguel de Tucumán,Servicios,Servicios
+99-00000671-1,Talleres Cardenal Coop. Ltda.,San Miguel de Tucumán,Metalmecánica,Metalmecánica
+99-00000320-0,Aberturas Lumbrera e Hijos S.R.L.,San Miguel de Tucumán,Madera y muebles,Madera y muebles
+99-00000039-9,Frigorífico Ceibal S.R.L.,Salta,Alimentos,Alimentos
+99-00000955-5,Grupo Talaverde S.R.L.,Santa Fe,Salud,Salud
+99-00000315-5,Manufacturas Corvalis S.A.S.,Rafaela,Otro,Otro
+99-00000159-9,Matricería Quintela S.R.L.,Córdoba,AUTOPARTISTA,AUTOPARTISTA
+99-00000642-2,Metalúrgica Altoverde e Hijos S.R.L.,Córdoba,AUTOPARTISTA,AUTOPARTISTA
+99-00000499-9,Consultora Cielomar S.A.S.,San Miguel de Tucumán,Servicios,Servicios
+99-00001188-8,Agroindustrias Albora S.A.,Pilar,Agroindustria,Agroindustria
+99-00000346-6,Molinos Alamedas e Hijos S.R.L.,Olivos,Agroindustria,Agroindustria
+99-00001429-9,Confecciones Ribera Alta e Hijos S.R.L.,Palermo,Textil,Textil
+99-00000252-2,Panificados Horizonte Andino S.A.S.,Tres de Febrero,Alimentos,Alimentos
+99-00001144-4,Polímeros Algarrobal e Hijos S.R.L.,Córdoba,PINTURA ,PINTURA 
+99-00000918-8,Servicios Quintela S.A.S.,Trelew,Servicios,Servicios
+99-00000729-9,Grupo Vantera e Hijos S.R.L.,Marcos Juárez,Elaboración de productos de lona para contención de fluidos.,Elaboración de productos de lona para contención de fluidos.
+99-00001290-0,Industrias Cardenal S.A.S.,Mar del Plata,TIC,TIC
+99-00000667-7,Molinos Hornero S.A.,Vicuña Mackenna,Agroindustria,Agroindustria
+99-00001344-4,Manufacturas Sierra Clara S.A.,Guadalupe N.,Automotriz,Automotriz
+99-00001116-6,Manufacturas Fortaleza S.A.,Reconquista,Otro,Otro
+99-00000763-3,Aserradero Brioza e Hijos S.R.L.,Luján,Madera y muebles,Madera y muebles
+99-00000242-2,Fundición Cruz del Valle S.A.S.,Córdoba,Autopartista,Autopartista
+99-00000608-8,Estructuras Rocalta Coop. Ltda.,Córdoba,Energias Renovables Construcción,Energias Renovables Construcción
+99-00000013-3,Semillas Arenal Sur S.A.S.,Tandil,Agroindustria,Agroindustria
+99-00001184-4,Agroindustrias Algarrobal S.A.S.,Chabás,Agroindustria,Agroindustria
+99-00000374-4,Talleres Duranza e Hijos S.R.L.,Las Rosas,Metalúrgica,Metalúrgica
+99-00000083-3,Talleres Albora S.R.L.,Las Rosas,Metalúrgica,Metalúrgica
+99-00000868-8,Metalúrgica Piedramora Coop. Ltda.,Las Parejas,Metalúrgica,Metalúrgica
+99-00001422-2,Talleres Brioza S.A.S.,Las Parejas,Metalmecánica,Metalmecánica
+99-00001000-0,Talleres Algarrobal S.A.S.,Las Parejas,Metalmecánica,Metalmecánica
+99-00001189-9,Metalúrgica Jacarandá S.A.,Las Parejas,Metalmecánica,Metalmecánica
+99-00000609-9,Talleres Estrella Austral Coop. Ltda.,Las Parejas,Metalúrgica,Metalúrgica
+99-00000360-0,Talleres Ceibal e Hijos S.R.L.,Montes de Oca,Metalúrgica,Metalúrgica
+99-00000972-2,Fundición Nogalia e Hijos S.R.L.,El Trébol,Maquinaria,Maquinaria
+99-00000706-6,Metalmecánica Nogalia S.A.S.,El Trébol,Metalúrgica,Metalúrgica
+99-00000212-2,Conservas Vantera Coop. Ltda.,El Trébol,Alimentos,Alimentos
+99-00000603-3,Talleres Atalaya e Hijos S.R.L.,El Trébol,Metalúrgica,Metalúrgica
+99-00000826-6,Alimentos Fortaleza Coop. Ltda.,El Trébol,Alimentos,Alimentos
+99-00000283-3,Metalúrgica Hornero S.R.L.,El Trébol,Metalúrgica,Metalúrgica
+99-00000653-3,Fundición Estrella Austral Coop. Ltda.,El Trébol,Metalúrgica,Metalúrgica
+99-00001059-9,Talleres Cardenal S.A.,San Vicente,Metalmecánica,Metalmecánica
+99-00000329-9,Aserradero Algarrobal Coop. Ltda.,Rafaela,Madera y muebles,Madera y muebles
+99-00001310-0,Metalúrgica Calden Coop. Ltda.,Rafaela,Metalmecánica,Metalmecánica
+99-00001179-9,Talleres Aurelia Coop. Ltda.,Rafaela,Metalmecánica,Metalmecánica
+99-00000853-3,Metalmecánica Pehuén S.A.S.,San Martín,Metalúrgica,Metalúrgica
+99-00000479-9,Fundición Brioza S.A.,Córdoba,Fabricación de otros productos minerales no metálicos,Fabricación de otros productos minerales no metálicos
+99-00000173-3,Alimentos Riomar S.A.,Río Cuarto,Alimentos,Alimentos
+99-00000928-8,Grupo Calden S.A.,Monserrat,TIC,TIC
+99-00001063-3,Metalúrgica Tramonte e Hijos S.R.L.,Gral. Pico,Metalúrgica,Metalúrgica
+99-00000147-7,Polímeros Ceibal S.A.,Gral. Pico,Plástico,Plástico
+99-00000202-2,Fundición Tormenta S.A.,Gral. Pico,Metalmecánica,Metalmecánica
+99-00000205-5,Semillas Alamedas S.A.S.,Gral. Pico,Agroindustria,Agroindustria
+99-00001118-8,Textil Estrella Austral Coop. Ltda.,Ciudadela,Textil,Textil
+99-00001224-4,Matricería Marvento Coop. Ltda.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000639-9,Lácteos Totoral Coop. Ltda.,Palpalá,Alimentos,Alimentos
+99-00001165-5,Lácteos Ventisca Coop. Ltda.,San Salvador,Alimentos,Alimentos
+99-00001108-8,Lácteos Solvara Coop. Ltda.,Santiago del Estero,Alimentos,Alimentos
+99-00000079-9,Lácteos Piedramora S.A.S.,San Salvador,Alimentos,Alimentos
+99-00000356-6,Muebles Fortaleza S.R.L.,Concordia,Madera y muebles,Madera y muebles
+99-00000016-6,Panificados Arenal Sur S.A.,Concordia,Alimentos,Alimentos
+99-00000865-5,Metalúrgica Quebrachal Coop. Ltda.,Concordia,Metalmecánica,Metalmecánica
+99-00000347-7,Aserradero Calden Coop. Ltda.,Nueva Escocia,Madera y muebles,Madera y muebles
+99-00000416-6,Consultora Cielomar S.R.L.,Neuquén,Servicios,Servicios
+99-00000658-8,Plásticos Rocalta Coop. Ltda.,Neuquén,Química,Química
+99-00000801-1,Fundición Pehuén Coop. Ltda.,San Martín,Metalúrgica,Metalúrgica
+99-00000904-4,Panificados Alamedas Coop. Ltda.,Santo Pipo,Alimentos,Alimentos
+99-00001427-7,Matricería Duranza S.A.,Concordia,Metalúrgica,Metalúrgica
+99-00001090-0,Construcciones Marvento e Hijos S.R.L.,Concordia,Construcción,Construcción
+99-00001291-1,Metalmecánica Gaviota S.A.,Rosario,Metalmecánica,Metalmecánica
+99-00001363-3,Panificados Quebrachal Coop. Ltda.,Rosario,Alimentos,Alimentos
+99-00000218-8,Metalmecánica Solvara e Hijos S.R.L.,Rosario,Metalmecánica,Metalmecánica
+99-00001411-1,Matricería Estrella Austral Coop. Ltda.,Rosario,Metalmecánica,Metalmecánica
+99-00000214-4,Confecciones Nuevo Sol S.R.L.,Nogoyá,Textil,Textil
+99-00000584-4,Metalmecánica Nuevo Sol S.R.L.,Paraná,Metalmecánica,Metalmecánica
+99-00000542-2,Molinos Riomar S.A.S.,Pdcia. Roque Sáenz Peña,Agroindustria,Agroindustria
+99-00000585-5,Industrias Pampiris S.R.L.,Gualeguaychú,Otro,Otro
+99-00000035-5,Metalúrgica Estrella Austral Coop. Ltda.,Pdcia. Roque Sáenz Peña,Metalmecánica,Metalmecánica
+99-00000012-2,Productos Corvalis e Hijos S.R.L.,Olavarría,Otro,Otro
+99-00000253-3,Premoldeados Llanura e Hijos S.R.L.,Olavarría,Construcción,Construcción
+99-00001268-8,Consultora Ventisca e Hijos S.R.L.,Olavarría,Servicios,Servicios
+99-00001074-4,Semillas Tramonte S.A.,Olavarría,Agroindustria,Agroindustria
+99-00000338-8,Grupo Corvalis S.A.S.,Bolívar,Otro,Otro
+99-00001288-8,Grupo Aromo Dorado Coop. Ltda.,Olavarría,Ingeniería,Ingeniería
+99-00000061-1,Talleres Fortaleza e Hijos S.R.L.,Olavarría,Metalmecánica,Metalmecánica
+99-00000974-4,Panificados Cruz del Valle S.R.L.,Concordia,Alimentos,Alimentos
+99-00000445-5,Panificados Totoral e Hijos S.R.L.,Concordia,Alimentos,Alimentos
+99-00000724-4,Fundición Alamedas e Hijos S.R.L.,Rosario,Metalúrgica,Metalúrgica
+99-00001057-7,Aserradero Alamedas S.A.S.,Pdcia. Roque Sáenz Peña,Madera y muebles,Madera y muebles
+99-00000481-1,Metalmecánica Nogalia S.A.,Córdoba,Maquinaria,Maquinaria
+99-00001209-9,Hilandería Calandra e Hijos S.R.L.,Reconquista,Textil,Textil
+99-00001015-5,Tecnologías Cruz del Valle S.A.,Gral. San Martín,Electrónica,Electrónica
+99-00001267-7,Industrias Ceibal e Hijos S.R.L.,Lanús,Electrónica,Electrónica
+99-00000420-0,Matricería Gaviota Coop. Ltda.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000230-0,Industrias Monteluz Coop. Ltda.,Mar del Plata,TIC,TIC
+99-00000254-4,Conservas Piedramora e Hijos S.R.L.,Mar del Plata,Alimentos,Alimentos
+99-00000940-0,Polímeros Nuevo Sol S.A.,Mar del Plata,Química,Química
+99-00000723-3,Aberturas Ferralia Coop. Ltda.,Rafaela,Madera y muebles,Madera y muebles
+99-00000565-5,Industrias Horizonte Andino Coop. Ltda.,Corrientes Capital,Otro,Otro
+99-00000458-8,Fundición Selvana S.R.L.,Caseros,Metalmecánica,Metalmecánica
+99-00000957-7,Polímeros Vantera S.R.L.,Balcarce,Plástico,Plástico
+99-00000015-5,Industrias Sierra Clara S.A.S.,Córdoba,Electrónica,Electrónica
+99-00001092-2,Confecciones Gaviota Coop. Ltda.,Villa Regina,Textil,Textil
+99-00001011-1,Lácteos Selvana S.R.L.,Campo Grande,Alimentos,Alimentos
+99-00001036-6,Industrias Brioza e Hijos S.R.L.,Córdoba,Otro,Otro
+99-00000631-1,Metalúrgica Corvalis S.A.,Córdoba,Metalmecánica,Metalmecánica
+99-00000457-7,Manufacturas Calandra S.R.L.,Wilde,Otro,Otro
+99-00000501-1,Maderera Hornero S.A.S.,Resistencia,Madera y muebles,Madera y muebles
+99-00001183-3,Aberturas Nuevo Sol S.R.L.,Posadas,Madera y muebles,Madera y muebles
+99-00001292-2,Muebles Rocalta Coop. Ltda.,Virasoro,Madera y muebles,Madera y muebles
+99-00001517-7,Construcciones Cielomar S.R.L.,La Tablada,Construcción,Construcción
+99-00001201-1,Productos Alamedas S.A.,Salta,TIC,TIC
+99-00000155-5,Premoldeados Ventisca S.R.L.,Córdoba,Construcción,Construcción
+99-00001412-2,Textil Vientosur e Hijos S.R.L.,Córdoba,Calzado,Calzado
+99-00000352-2,Conservas Nuevo Sol S.A.,San Martín de Los Andes,Alimentos,Alimentos
+99-00001142-2,Maderera Pampiris S.R.L.,San Martín de Los Andes,Madera y muebles,Madera y muebles
+99-00000618-8,Construcciones Monteluz S.A.,Santiago del Estero,Construcción,Construcción
+99-00000711-1,Conservas Peñaclara e Hijos S.R.L.,San Ignacio,Alimentos,Alimentos
+99-00000970-0,Panificados Atalaya e Hijos S.R.L.,San Pedro,Alimentos,Alimentos
+99-00000241-1,Soluciones Ceibal S.R.L.,Neuquén,Servicios,Servicios
+99-00000287-7,Conservas Vientosur e Hijos S.R.L.,Santiago del Estero,Alimentos,Alimentos
+99-00001061-1,Soluciones Quebrachal Coop. Ltda.,Caleta Olivia,Servicios,Servicios
+99-00000319-9,Aberturas Algarrobal Coop. Ltda.,Santiago del Estero,Madera y muebles,Madera y muebles
+99-00000129-9,Alimentos Alamedas S.A.S.,Posadas,Alimentos,Alimentos
+99-00000535-5,Aberturas Calden Coop. Ltda.,Leandro N. Alem,Madera y muebles,Madera y muebles
+99-00001416-6,Maderera Corvalis Coop. Ltda.,Oberá,Madera y muebles,Madera y muebles
+99-00000700-0,Muebles Duranza S.A.S.,Leandro N. Alem,Madera y muebles,Madera y muebles
+99-00000220-0,Aserradero Gaviota S.A.,Garupá,Madera y muebles,Madera y muebles
+99-00000225-5,Plásticos Tormenta S.A.S.,Leandro N. Alem,Plástico,Plástico
+99-00000073-3,Conservas Cielomar e Hijos S.R.L.,Garupá,Alimentos,Alimentos
+99-00000759-9,Panificados Viñaluz S.A.S.,Apóstoles,Alimentos,Alimentos
+99-00001037-7,Alimentos Nuevo Sol Coop. Ltda.,Garupá,Alimentos,Alimentos
+99-00000730-0,Aserradero Lucero S.A.,Garupá,Madera y muebles,Madera y muebles
+99-00001441-1,Talleres Calandra S.R.L.,Santa Rosa,Metalúrgica,Metalúrgica
+99-00001181-1,Talleres Gaviota Coop. Ltda.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000087-7,Frigorífico Vantera e Hijos S.R.L.,Mar del Plata,Alimentos,Alimentos
+99-00000164-4,Talleres Alamedas S.A.S.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000399-9,Conservas Valdemora e Hijos S.R.L.,Colombia,Alimentos,Alimentos
+99-00000792-2,Confecciones Horizonte Andino S.A.,Colombia,Textil,Textil
+99-00000434-4,Tecnologías Riomar Coop. Ltda.,Colombia,TIC,TIC
+99-00000666-6,Manufacturas Cruz del Valle S.A.,Capital Federal,TIC,TIC
+99-00001454-4,Premoldeados Tormenta S.R.L.,Vicente López,Construcción,Construcción
+99-00000476-6,Lácteos Hornero S.A.,Salta,Alimentos,Alimentos
+99-00000851-1,Fundición Cardenal Coop. Ltda.,Tandil,Metalmecánica,Metalmecánica
+99-00001378-8,Aserradero Albora S.R.L.,Pdcia. Roque Sáenz Peña,Madera y muebles,Madera y muebles
+99-00001002-2,Tecnologías Selvana Coop. Ltda.,Cipolletti,Otro,Otro
+99-00001044-4,Tecnologías Dunamar S.A.S.,San Martín,Automotriz,Automotriz
+99-00000019-9,Grupo Altoverde S.A.,Ituzaingó,Salud,Salud
+99-00000169-9,Servicios Monteluz S.A.,Pico Truncado,Servicios,Servicios
+99-00001283-3,Consultora Hornero S.R.L.,Comodoro Rivadavia,Servicios,Servicios
+99-00000244-4,Conservas Algarrobal e Hijos S.R.L.,José Marmol,Alimentos,Alimentos
+99-00001260-0,Construcciones Calandra e Hijos S.R.L.,Santa Rosa,Construcción,Construcción
+99-00000192-2,Polímeros Vantera S.A.,Trelew,Plástico,Plástico
+99-00000507-7,Grupo Quintela S.R.L.,Trelew,Otro,Otro
+99-00000464-4,Construcciones Aurelia e Hijos S.R.L.,San Antonio de Areco,Construcción,Construcción
+99-00000128-8,Fundición Rocalta e Hijos S.R.L.,Salta,Metalmecánica,Metalmecánica
+99-00000630-0,Productos Brisamar S.A.S.,Florida,Automotriz,Automotriz
+99-00000145-5,Metalúrgica Monteluz Coop. Ltda.,San Justo,Metalúrgica,Metalúrgica
+99-00000415-5,Metalmecánica Valdemora Coop. Ltda.,Campana,Metalmecánica,Metalmecánica
+99-00001354-4,Agroindustrias Lumbrera S.A.S.,Bahía Blanca,Agroindustria,Agroindustria
+99-00000056-6,Panificados Cumbrera S.R.L.,Mar del Plata,Pesca,Pesca
+99-00000576-6,Conservas Casterra e Hijos S.R.L.,Mar del Plata,Alimentos,Alimentos
+99-00001214-4,Productos Calandra S.R.L.,Salta,TIC,TIC
+99-00001457-7,Polímeros Tormenta Coop. Ltda.,San Martín,Plástico,Plástico
+99-00001326-6,Industrias Nogalia Coop. Ltda.,Martínez,Otro,Otro
+99-00000556-6,Agroindustrias Rocalta S.A.S.,Balcarce,Agroindustria,Agroindustria
+99-00001343-3,Agropecuaria Alamedas S.A.,Tornquist,Agroindustria,Agroindustria
+99-00000657-7,Aserradero Arenal Sur S.R.L.,Mar del Plata,Madera y muebles,Madera y muebles
+99-00000491-1,Química Nordelia S.A.S.,Sta. Cruz,Plástico,Plástico
+99-00001028-8,Tecnologías Totoral e Hijos S.R.L.,Comodoro Rivadavia,Otro,Otro
+99-00000071-1,Fundición Cruz del Valle S.R.L.,Berazategui,Metalúrgica,Metalúrgica
+99-00001127-7,Plásticos Duranza S.R.L.,Plátanos,Plástico,Plástico
+99-00000897-7,Industrias Riomar S.A.,La Plata,Electrónica,Electrónica
+99-00000541-1,Manufacturas Marvento e Hijos S.R.L.,Ensenada,Otro,Otro
+99-00000595-5,Confecciones Hornero S.A.S.,Valentín Alsina,Textil,Textil
+99-00000388-8,Confecciones Solvara S.A.,Valentín Alsina,Textil,Textil
+99-00000063-3,Productos Calandra e Hijos S.R.L.,Burzaco,Electrónica,Electrónica
+99-00001060-0,Metalmecánica Casterra S.R.L.,Longchamps,Metalmecánica,Metalmecánica
+99-00000901-1,Confecciones Dunamar Coop. Ltda.,Lobos,Textil,Textil
+99-00000367-7,Confecciones Algarrobal Coop. Ltda.,Olivos,Textil,Textil
+99-00000823-3,Tecnologías Calandra S.R.L.,Capital Federal,Ingeniería,Ingeniería
+99-00000665-5,Metalmecánica Tunal S.A.S.,San Martín,Metalúrgica,Metalúrgica
+99-00000235-5,Hilandería Nuevo Sol S.R.L.,Wilde,Textil,Textil
+99-00000673-3,Productos Orvalia Coop. Ltda.,Lomas del Mirador,Otro,Otro
+99-00001281-1,Talleres Corvalis S.R.L.,Tres de Febrero,Metalúrgica,Metalúrgica
+99-00000867-7,Hilandería Brioza S.A.S.,Caseros,Textil,Textil
+99-00001254-4,Polímeros Viñaluz S.A.S.,José Ingenieros,Química,Química
+99-00001198-8,Hilandería Llanura S.A.S.,Guillermo Enrique Hudson,Textil,Textil
+99-00000567-7,Tecnologías Cumbrera Coop. Ltda.,Neuquén,Electrónica,Electrónica
+99-00001356-6,Manufacturas Tramonte S.R.L.,Vicente López,Otro,Otro
+99-00000281-1,Metalúrgica Alamedas e Hijos S.R.L.,Córdoba,Maquinaria,Maquinaria
+99-00001234-4,Química Riomar Coop. Ltda.,Lanús,Química,Química
+99-00000810-0,Fundición Ceibal S.A.,Gral. Deheza,Metalúrgica,Metalúrgica
+99-00001120-0,Conservas Rocalta S.R.L.,Catriel,Alimentos,Alimentos
+99-00000211-1,Grupo Rocalta Coop. Ltda.,Capital Federal,TIC,TIC
+99-00000656-6,Metalmecánica Dunamar S.A.S.,Cinco Saltos,Metalúrgica,Metalúrgica
+99-00001251-1,Talleres Vantera S.A.,Avellaneda,Metalúrgica,Metalúrgica
+99-00000825-5,Tecnologías Viñaluz Coop. Ltda.,Chacarita,Otro,Otro
+99-00001508-8,Conservas Tunal S.A.,Posadas,Alimentos,Alimentos
+99-00000351-1,Maderera Arenal Sur S.A.,Pdcia. Roque Sáenz Peña,Madera y muebles,Madera y muebles
+99-00000198-8,Agropecuaria Vientosur S.R.L.,Tres Arroyos,Agroindustria,Agroindustria
+99-00000160-0,Panificados Viñaluz e Hijos S.R.L.,Pdcia. Roque Sáenz Peña,Alimentos,Alimentos
+99-00001479-9,Industrias Solvara S.R.L.,Formosa,Otro,Otro
+99-00000490-0,Construcciones Quintela e Hijos S.R.L.,Concordia,Construcción,Construcción
+99-00001255-5,Tecnologías Calandra e Hijos S.R.L.,Concordia,Celulosa y Papel,Celulosa y Papel
+99-00000259-9,Agropecuaria Aromo Dorado Coop. Ltda.,Concordia,Agroindustria,Agroindustria
+99-00000191-1,Maderera Selvana Coop. Ltda.,Juan Pujol,Madera y muebles,Madera y muebles
+99-00000222-2,Agroindustrias Orvalia S.R.L.,Darregueira,Agroindustria,Agroindustria
+99-00001501-1,Construcciones Pehuén S.A.,Santa Rosa,Construcción,Construcción
+99-00001470-0,Aberturas Piedramora S.R.L.,El Dorado,Madera y muebles,Madera y muebles
+99-00000332-2,Maderera Cardenal S.R.L.,Posadas,Madera y muebles,Madera y muebles
+99-00000741-1,Química Estrella Austral S.R.L.,El Colorado,Química,Química
+99-00000829-9,Lácteos Rocalta S.A.S.,El Colorado,Alimentos,Alimentos
+99-00000271-1,Polímeros Talaverde S.A.,Berazategui,Plástico,Plástico
+99-00000209-9,Productos Gaviota Coop. Ltda.,Balvanera,TIC,TIC
+99-00000702-2,Talleres Cumbrera S.A.,Caseros,Metalúrgica,Metalúrgica
+99-00000204-4,Textil Quintela S.A.,Mar del Plata,Textil,Textil
+99-00001453-3,Frigorífico Ventisca S.A.S.,Benito Juárez,Alimentos,Alimentos
+99-00001237-7,Aserradero Alamedas Coop. Ltda.,Posadas,Madera y muebles,Madera y muebles
+99-00000175-5,Muebles Tunal S.A.,Leandro N. Alem,Madera y muebles,Madera y muebles
+99-00000124-4,Polímeros Viñaluz Coop. Ltda.,Tres de Febrero,Plástico,Plástico
+99-00000738-8,Metalmecánica Lucero Coop. Ltda.,Tres de Febrero,Metalmecánica,Metalmecánica
+99-00001263-3,Tecnologías Rocalta e Hijos S.R.L.,San Martín,Otro,Otro
+99-00000132-2,Manufacturas Vientosur e Hijos S.R.L.,Córdoba,Salud,Salud
+99-00000024-4,Matricería Brioza e Hijos S.R.L.,San Martín,Metalmecánica,Metalmecánica
+99-00000539-9,Metalúrgica Piedramora S.A.S.,Ciudadela,Metalmecánica,Metalmecánica
+99-00001106-6,Hilandería Marvento e Hijos S.R.L.,Capital Federal,Textil,Textil
+99-00000924-4,Manufacturas Hornero e Hijos S.R.L.,Lanús,Otro,Otro
+99-00001487-7,Aberturas Monteluz e Hijos S.R.L.,Posadas,Madera y muebles,Madera y muebles
+99-00000719-9,Alimentos Valdemora S.R.L.,Río Gallegos,Alimentos,Alimentos
+99-00001401-1,Industrias Duranza S.R.L.,Río Gallegos,Otro,Otro
+99-00000062-2,Grupo Cumbrera S.A.S.,Río Grande,Electrónica,Electrónica
+99-00000078-8,Textil Ferralia S.A.,Río Grande,Textil,Textil
+99-00000333-3,Química Ribera Alta e Hijos S.R.L.,Río Grande,Química,Química
+99-00000482-2,Hilandería Orvalia e Hijos S.R.L.,Río Grande,Textil,Textil
+99-00000731-1,Química Rocalta S.A.,Río Grande,Plástico,Plástico
+99-00000646-6,Productos Totoral Coop. Ltda.,Río Grande,Otro,Otro
+99-00001130-0,Hilandería Algarrobal S.R.L.,Río Grande,Textil,Textil
+99-00000201-1,Soluciones Riomar e Hijos S.R.L.,Pto. Madryn,Servicios,Servicios
+99-00000045-5,Confecciones Pampiris S.R.L.,Río Gallegos,Textil,Textil
+99-00000026-6,Grupo Cielomar S.R.L.,Ushuaia,Electrónica,Electrónica
+99-00001005-5,Química Hornero S.A.,Trelew,Química,Química
+99-00001147-7,Lácteos Marvento S.A.S.,Pto. Madryn,Pesca,Pesca
+99-00001220-0,Servicios Atalaya S.R.L.,Neuquén,Servicios,Servicios
+99-00000109-9,Productos Altoverde S.A.,Ushuaia,Otro,Otro
+99-00000856-6,Lácteos Fortaleza e Hijos S.R.L.,Río Grande,Alimentos,Alimentos
+99-00000156-6,Conservas Fortaleza S.A.S.,Río Grande,Alimentos,Alimentos
+99-00000915-5,Estructuras Ferralia S.A.S.,Río Grande,Construcción,Construcción
+99-00000343-3,Matricería Casterra Coop. Ltda.,Río Grande,Metalmecánica,Metalmecánica
+99-00000293-3,Química Cielomar S.R.L.,Río Grande,Plástico,Plástico
+99-00000886-6,Matricería Monteluz S.R.L.,Neuquén,Metalmecánica,Metalmecánica
+99-00001348-8,Productos Orvalia S.A.,Allén,Otro,Otro
+99-00001438-8,Industrias Dunamar e Hijos S.R.L.,Luján,Otro,Otro
+99-00000149-9,Semillas Aurelia Coop. Ltda.,Santiago del Estero,Agroindustria,Agroindustria
+99-00000098-8,Metalúrgica Solvara Coop. Ltda.,Palpalá,Metalúrgica,Metalúrgica
+99-00001338-8,Muebles Llanura Coop. Ltda.,san salvador,Madera y muebles,Madera y muebles
+99-00000101-1,Grupo Gaviota Coop. Ltda.,Neuquén,Salud,Salud
+99-00000065-5,Tecnologías Talaverde Coop. Ltda.,Capital Federal,TIC,TIC
+99-00000977-7,Aserradero Brisamar S.A.S.,Santiago del Estero,Madera y muebles,Madera y muebles
+99-00000398-8,Semillas Solvara S.A.,Nueve de Julio,Agroindustria,Agroindustria
+99-00000463-3,Metalúrgica Piedramora S.R.L.,Rosario,Metalmecánica,Metalmecánica
+99-00001124-4,Productos Aromo Dorado S.A.,Rosario,Otro,Otro
+99-00000353-3,Premoldeados Selvana S.A.S.,Rafaela,Construcción,Construcción
+99-00000953-3,Matricería Algarrobal S.A.S.,Rafaela,Metalmecánica,Metalmecánica
+99-00000176-6,Tecnologías Nogalia e Hijos S.R.L.,Esperanza,Salud,Salud
+99-00001264-4,Fundición Nogalia S.A.,Esperanza,Metalmecánica,Metalmecánica
+99-00000606-6,Alimentos Albora Coop. Ltda.,Rafaela,Alimentos,Alimentos
+99-00001172-2,Industrias Tramonte e Hijos S.R.L.,Lanús,Automotriz,Automotriz
+99-00001455-5,Conservas Gaviota e Hijos S.R.L.,Bahía Blanca,Alimentos,Alimentos
+99-00001406-6,Consultora Cardenal Coop. Ltda.,Mataderos,Servicios,Servicios
+99-00000668-8,Matricería Quebrachal e Hijos S.R.L.,Correa,Metalmecánica,Metalmecánica
+99-00000069-9,Talleres Aurelia S.R.L.,Armstrong,Metalmecánica,Metalmecánica
+99-00001008-8,Tecnologías Corvalis S.A.S.,Salto Grande,Otro,Otro
+99-00000280-0,Metalúrgica Mirador S.A.S.,San Lorenzo,Metalmecánica,Metalmecánica
+99-00000772-2,Manufacturas Ceibal S.A.S.,S.F.V de Catamarca,Otro,Otro
+99-00001352-2,Grupo Selvana S.R.L.,Catamarca,Otro,Otro
+99-00001447-7,Grupo Nordelia e Hijos S.R.L.,Catamarca,Otro,Otro
+99-00001012-2,Industrias Calden e Hijos S.R.L.,Catamarca,Otro,Otro
+99-00000857-7,Tecnologías Rocalta S.A.S.,Catamarca,Otro,Otro
+99-00000262-2,Productos Brioza S.A.S.,Catamarca,Otro,Otro
+99-00000142-2,Productos Sierra Clara S.R.L.,S.F.V de Catamarca,Otro,Otro
+99-00001357-7,Panificados Estrella Austral e Hijos S.R.L.,S.F.V de Catamarca,Alimentos,Alimentos
+99-00001232-2,Hilandería Riomar S.A.,S.F.V de Catamarca,Textil,Textil
+99-00000616-6,Metalúrgica Vantera e Hijos S.R.L.,S.F.V de Catamarca,Metalúrgica,Metalúrgica
+99-00000427-7,Aberturas Ceibal e Hijos S.R.L.,S.F.V de Catamarca,Madera y muebles,Madera y muebles
+99-00001046-6,Panificados Dunamar S.R.L.,S.F.V de Catamarca,Alimentos,Alimentos
+99-00001350-0,Conservas Selvana S.A.,S.F.V de Catamarca,Alimentos,Alimentos
+99-00000506-6,Matricería Lucero S.A.S.,S.F.V de Catamarca,Metalúrgica,Metalúrgica
+99-00000725-5,Maderera Dunamar e Hijos S.R.L.,S.F.V de Catamarca,Madera y muebles,Madera y muebles
+99-00000334-4,Textil Quebrachal S.R.L.,S.F.V de Catamarca,Textil,Textil
+99-00000543-3,Matricería Marvento e Hijos S.R.L.,S.F.V de Catamarca,Metalúrgica,Metalúrgica
+99-00000091-1,Grupo Nuevo Sol S.A.,S.F.V de Catamarca,Otro,Otro
+99-00000537-7,Lácteos Viñaluz S.R.L.,S.F.V de Catamarca,Alimentos,Alimentos
+99-00000031-1,Soluciones Aurelia e Hijos S.R.L.,S.F.V de Catamarca,Servicios,Servicios
+99-00000732-2,Manufacturas Fortaleza e Hijos S.R.L.,Villa María,Otro,Otro
+99-00000043-3,Lácteos Lucero S.A.,Pilar,Alimentos,Alimentos
+99-00001162-2,Metalmecánica Viñaluz S.A.S.,Concepción del Uruguay,Metalúrgica,Metalúrgica
+99-00000151-1,Alimentos Pehuén S.A.,Concepción del Uruguay,Alimentos,Alimentos
+99-00000783-3,Talleres Calandra Coop. Ltda.,Tancacha,Metalmecánica,Metalmecánica
+99-00000973-3,Manufacturas Cruz del Valle e Hijos S.R.L.,Córdoba,Salud,Salud
+99-00001519-9,Construcciones Arenal Sur S.R.L.,Santa Rosa,Construcción,Construcción
+99-00000647-7,Maderera Piedramora e Hijos S.R.L.,Santa Rosa,Madera y muebles,Madera y muebles
+99-00000933-3,Productos Aurelia S.A.,Marcos Juárez,Automotriz,Automotriz
+99-00000510-0,Industrias Monteluz e Hijos S.R.L.,Rosario,Automotriz,Automotriz
+99-00000278-8,Talleres Hornero e Hijos S.R.L.,Santa Rosa,Metalmecánica,Metalmecánica
+99-00001153-3,Premoldeados Jacarandá e Hijos S.R.L.,Santa Rosa,Construcción,Construcción
+99-00001257-7,Molinos Quintela Coop. Ltda.,Guatraché,Agroindustria,Agroindustria
+99-00000401-1,Hilandería Nordelia S.A.S.,Mar del Plata,Textil,Textil
+99-00001515-5,Talleres Casterra S.A.S.,Realicó,Metalmecánica,Metalmecánica
+99-00001404-4,Metalúrgica Orvalia S.A.S.,Mar del Plata,Metalmecánica,Metalmecánica
+99-00000140-0,Premoldeados Dunamar S.A.S.,Rosario,Construcción,Construcción
+99-00000299-9,Manufacturas Ferralia S.R.L.,Oberá,Otro,Otro
+99-00001320-0,Consultora Rocalta S.R.L.,Oberá,Servicios,Servicios
+99-00000583-3,Polímeros Talaverde Coop. Ltda.,San Miguel de Tucumán,Química,Química
+99-00000680-0,Confecciones Mirador S.A.S.,Valle Viejo,Textil,Textil
+99-00000660-0,Muebles Aurelia S.A.,Bahía Blanca,Madera y muebles,Madera y muebles
+99-00001154-4,Consultora Horizonte Andino S.A.,Bahía Blanca,Logística,Logística
+99-00000591-1,Panificados Selvana S.A.S.,Bahía Blanca,Alimentos,Alimentos
+99-00001171-1,Aberturas Llanura Coop. Ltda.,Bahía Blanca,Madera y muebles,Madera y muebles
+99-00001362-2,Lácteos Nordelia Coop. Ltda.,Mar del Plata,Alimentos,Alimentos
+99-00001111-1,Productos Estrella Austral Coop. Ltda.,Mar del Plata,Salud,Salud
+99-00001155-5,Metalmecánica Dunamar Coop. Ltda.,Olavarría,Metalmecánica,Metalmecánica
+99-00001339-9,Manufacturas Piedramora e Hijos S.R.L.,Tandil,Electrónica,Electrónica
+99-00000307-7,Talleres Pehuén Coop. Ltda.,Tandil,Metalmecánica,Metalmecánica
+99-00000158-8,Confecciones Ribera Alta S.R.L.,Tandil,Textil,Textil
+99-00001221-1,Metalmecánica Selvana S.A.S.,Tandil,Metalúrgica,Metalúrgica
+99-00001173-3,Confecciones Calandra S.A.S.,Bahía Blanca,Textil,Textil
