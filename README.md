@@ -34,16 +34,16 @@ Archivos CSV en UTF-8, separados por coma, fechas en formato `AAAA-MM-DD` y hora
 | `asistencias.csv` | Asistencia técnica | 1.840 | `ID_Asistencia` |
 | `asistencias_region.csv` | Asistencia técnica, con nodo y región | 1.840 | `ID_Asistencia` |
 | `visitas.csv` | Visita a una empresa | 9.029 | `ID_Visita` |
-| `visitas_asesores.csv` | Asesor en una visita | 13.796 | `ID_Visita` + `ID_Asesor (Legajo)` |
+| `visitas_asesores.csv` | Asesor en una visita | 13.608 | `ID_Visita` + `ID_Asesor (Legajo)` |
 | `clientes.csv` | Empresa cliente | 1.523 | `ID_Cliente (CUIT)` |
 | `proyectos.csv` | Proyecto | 139 | `ID_Proyecto` |
 | `capacitaciones.csv` | Capacitación | 523 | `ID_Capacitación` |
 | `modulos.csv` | Módulo (clase) de una capacitación | 943 | `ID_Módulo` |
-| `modulos_asesores.csv` | Asesor en un módulo | 1.276 | `ID_Módulo` + `ID_Asesor (Legajo)` |
+| `modulos_asesores.csv` | Asesor en un módulo | 1.270 | `ID_Módulo` + `ID_Asesor (Legajo)` |
 | `id_actividades.csv` | Actividad de I+D | 93 | `ID_I+D` |
-| `id_asesores.csv` | Asesor en una actividad de I+D | 155 | `ID_I+D` + `ID_Asesor (Legajo)` |
+| `id_asesores.csv` | Asesor en una actividad de I+D | 151 | `ID_I+D` + `ID_Asesor (Legajo)` |
 | `asesores.csv` | Asesor | 118 | `ID_Asesor (Legajo)` |
-| `dedicacion.csv` | Asesor × mes | 898 | `ID_Asesor (Legajo)` + `Año` + `Mes` |
+| `dedicacion.csv` | Asesor × mes | 885 | `ID_Asesor (Legajo)` + `Año` + `Mes` |
 | `nodos.csv` | Nodo (centro regional) | 27 | `ID_Nodo` |
 
 El detalle de cada columna está en [`docs/diccionario_de_datos.md`](docs/diccionario_de_datos.md)

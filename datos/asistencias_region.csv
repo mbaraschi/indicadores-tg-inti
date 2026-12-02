@@ -332,7 +332,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 1972,Relevamiento,490,99-00001474-4,2021-02-17,2021-03-12,72,Patagonia Norte,Patagonia,Nacional,Estructuras Llanura S.R.L.,Dina Huapi,Construcción
 2072,Relevamiento,490,99-00001474-4,2021-02-25,2021-03-12,72,Patagonia Norte,Patagonia,Nacional,Estructuras Llanura S.R.L.,Dina Huapi,Construcción
 2272,Relevamiento,490,99-00001100-0,2021-01-29,2021-03-12,72,Patagonia Norte,Patagonia,Nacional,Lácteos Alamedas Coop. Ltda.,Dina Huapi,Alimentos
-2372,Relevamiento,190,99-00001030-0,1902-07-06,2021-09-28,72,Patagonia Norte,Patagonia,Nacional,Frigorífico Marvento Coop. Ltda.,Bariloche,Alimentos
+2372,Relevamiento,190,99-00001030-0,2020-07-06,2021-09-28,72,Patagonia Norte,Patagonia,Nacional,Frigorífico Marvento Coop. Ltda.,Bariloche,Alimentos
 2472,Implementación,190,99-00001030-0,2021-03-16,2021-09-28,72,Patagonia Norte,Patagonia,Nacional,Frigorífico Marvento Coop. Ltda.,Bariloche,Alimentos
 824,Implementación,324,99-00000676-6,2021-01-27,2023-03-02,24,Rosario,Centro,Local,Metalúrgica Pampiris S.R.L.,Marcos Juárez,Metalmecánica
 924,Implementación,324,99-00000266-6,2021-03-11,2022-03-03,24,Rosario,Centro,Local,Lácteos Arenal Sur e Hijos S.R.L.,Carcarañá,Alimentos

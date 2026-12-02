@@ -383,7 +383,7 @@ ID_Módulo,ID_Capacitación,Tema,Título Módulo,Localidad,Fecha,Hora inicio,Hor
 35553,13053,Programa 5S,Programa 5S – Módulo 35553,Mar del Plata,2021-03-12,14:00,16:00
 36354,12654,Mejora de la productividad,Mejora de la productividad – Módulo 36354,Rauch,2021-03-26,11:00,11:30
 36454,12654,Logística,Logística – Módulo 36454,Rauch,2021-03-26,11:30,12:30
-1842,1142,Gestión,Gestión – Módulo 1842,Corrientes Capital,2111-03-26,09:00,12:45
+1842,1142,Gestión,Gestión – Módulo 1842,Corrientes Capital,2021-03-26,09:00,12:45
 1942,1142,Marketing y ventas,Marketing y ventas – Módulo 1942,Corrientes Capital,2021-03-25,13:00,16:45
 2042,1142,Costos,Costos – Módulo 2042,Corrientes Capital,2021-03-26,09:00,13:00
 2142,1142,Calidad,Calidad – Módulo 2142,Corrientes Capital,2021-03-26,13:00,17:15
@@ -822,21 +822,21 @@ ID_Módulo,ID_Capacitación,Tema,Título Módulo,Localidad,Fecha,Hora inicio,Hor
 1644,1644,Gestión,Gestión – Módulo 1644,Posadas,2023-07-30,08:00,16:00
 1744,1644,Gestión,Gestión – Módulo 1744,Posadas,2023-08-13,06:30,12:00
 1844,1644,Gestión,Gestión – Módulo 1844,Posadas,2023-08-30,08:00,12:00
-1944,1744,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 1944,Posadas,2023-10-04,2021-10-06,14:30
-2044,1844,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 2044,Concordia,2023-06-29,2021-07-01,18:45
+1944,1744,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 1944,Posadas,2023-10-04,,14:30
+2044,1844,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 2044,Concordia,2023-06-29,,18:45
 45254,15054,Mantenimiento,Mantenimiento – Módulo 45254,Tandil,2023-11-14,18:00,20:15
-2144,1844,TOC,TOC – Módulo 2144,Concordia,2023-06-30,2021-07-02,18:45
+2144,1844,TOC,TOC – Módulo 2144,Concordia,2023-06-30,,18:45
 45354,15054,Mantenimiento,Mantenimiento – Módulo 45354,Tandil,2023-11-16,18:00,20:30
-2244,1844,Programación y control de la Producción,Programación y control de la Producción – Módulo 2244,Concordia,2023-08-13,2021-08-15,19:00
+2244,1844,Programación y control de la Producción,Programación y control de la Producción – Módulo 2244,Concordia,2023-08-13,,19:00
 45454,15054,Mantenimiento,Mantenimiento – Módulo 45454,Tandil,2023-11-21,18:00,20:30
 45554,15054,Mantenimiento,Mantenimiento – Módulo 45554,Tandil,2023-11-23,18:00,20:30
-2344,1944,Kaizen,Kaizen – Módulo 2344,Posadas,2023-11-20,2021-11-22,10:45
-2444,1944,Kaizen,Kaizen – Módulo 2444,Posadas,2023-11-23,2021-11-25,11:15
+2344,1944,Kaizen,Kaizen – Módulo 2344,Posadas,2023-11-20,,10:45
+2444,1944,Kaizen,Kaizen – Módulo 2444,Posadas,2023-11-23,,11:15
 45654,15054,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 45654,Tandil,2023-11-28,18:00,20:15
 45754,15054,Recursos Humanos,Recursos Humanos – Módulo 45754,Tandil,2023-12-05,18:00,20:45
 45854,15154,Recursos Humanos,Recursos Humanos – Módulo 45854,Tandil,2023-12-07,18:00,20:30
 45954,15054,Recursos Humanos,Recursos Humanos – Módulo 45954,Tandil,2023-12-12,18:00,20:45
-2544,1944,Marketing y ventas,Marketing y ventas – Módulo 2544,Posadas,2023-12-07,2021-12-09,11:00
+2544,1944,Marketing y ventas,Marketing y ventas – Módulo 2544,Posadas,2023-12-07,,11:00
 46054,15254,Tecnologías de Gestión,Tecnologías de Gestión – Módulo 46054,Tandil,2023-10-17,12:00,14:15
 46154,15254,Mejora de la productividad,Mejora de la productividad – Módulo 46154,Tandil,2023-10-19,12:00,14:15
 46254,15254,Estudio del trabajo,Estudio del trabajo – Módulo 46254,Tandil,2023-10-24,12:00,14:15
