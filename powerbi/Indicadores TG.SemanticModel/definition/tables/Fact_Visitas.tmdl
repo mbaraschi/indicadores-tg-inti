@@ -1,0 +1,114 @@
+table Fact_Visitas
+	lineageTag: 69d2e321-1d0f-5e1b-b0ef-ec35325c1003
+
+	column ID_Visita
+		dataType: int64
+		formatString: 0
+		lineageTag: 2bf1e086-d39c-524b-b63f-68ce83038075
+		summarizeBy: none
+		sourceColumn: ID_Visita
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Asistencia
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 33afe0ec-c3d6-5904-8acc-86b69dfe40a3
+		summarizeBy: none
+		sourceColumn: ID_Asistencia
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Proyecto
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 965209de-ee39-53bc-ae4e-485f213ebdfd
+		summarizeBy: none
+		sourceColumn: ID_Proyecto
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Cliente
+		dataType: string
+		isHidden
+		lineageTag: 7fe8cfd4-fe63-516a-9df6-09fc751679a5
+		summarizeBy: none
+		sourceColumn: ID_Cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 1b13d562-ff02-50cf-a710-95131705be6e
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Hora inicio'
+		dataType: dateTime
+		formatString: HH:mm
+		lineageTag: f8881d8c-b2e4-5cec-bc33-063be464b11d
+		summarizeBy: none
+		sourceColumn: Hora inicio
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Hora fin'
+		dataType: dateTime
+		formatString: HH:mm
+		lineageTag: 4e95e92f-ecc9-517c-8db2-e8d6d2eb41b5
+		summarizeBy: none
+		sourceColumn: Hora fin
+
+		annotation SummarizationSetBy = Automatic
+
+	column Horas
+		dataType: double
+		formatString: #,0.00
+		isHidden
+		lineageTag: 26d19d60-32b5-59c9-885c-c8cfb62e5691
+		summarizeBy: sum
+		sourceColumn: Horas
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tipo de visita'
+		dataType: string
+		lineageTag: 72f79b45-5e9c-53a4-ac37-b14b51cb555b
+		summarizeBy: none
+		sourceColumn: Tipo de visita
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Vínculo'
+		dataType: string
+		lineageTag: 962f6604-d12a-5534-abf3-b7887ee1d5c2
+		summarizeBy: none
+		sourceColumn: Vínculo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fact_Visitas = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCSV("visitas.csv"),
+				    Renombrado = Table.RenameColumns(Origen, {{"Cliente", "ID_Cliente"}}),
+				    Tipos = Table.TransformColumnTypes(Renombrado, {{"ID_Visita", Int64.Type}, {"ID_Asistencia", Int64.Type}, {"ID_Proyecto", Int64.Type}, {"ID_Cliente", type text}, {"Fecha", type date}, {"Hora inicio", type time}, {"Hora fin", type time}}, "en-US"),
+				    Horas = Table.AddColumn(Tipos, "Horas", each if [Hora inicio] = null or [Hora fin] = null then null else Duration.TotalHours([Hora fin] - [Hora inicio]), type number),
+				    // Tipo según los vínculos: A = tiene AT, P = tiene proyecto (1 sí, 0 no)
+				    TipoVisita = Table.AddColumn(Horas, "Tipo de visita", each
+				        "A" & (if [ID_Asistencia] = null then "0" else "1") & "P" & (if [ID_Proyecto] = null then "0" else "1"), type text),
+				    Detalle = Table.AddColumn(TipoVisita, "Vínculo", each
+				        if [ID_Asistencia] <> null and [ID_Proyecto] <> null then "AT y proyecto"
+				        else if [ID_Asistencia] <> null then "Solo AT"
+				        else if [ID_Proyecto] <> null then "Solo proyecto"
+				        else "Sin AT ni proyecto", type text)
+				in
+				    Detalle
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,54 @@
+table Dim_Cliente
+	lineageTag: a09055de-9fe4-5d4b-8f29-db24d9dafd59
+
+	column ID_Cliente
+		dataType: string
+		lineageTag: 0abcd9ec-b452-53fc-84ae-0b9fec5964ea
+		summarizeBy: none
+		sourceColumn: ID_Cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nombre
+		dataType: string
+		lineageTag: 6962c010-297f-5794-a1b9-684d08680700
+		summarizeBy: none
+		sourceColumn: Nombre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Localidad
+		dataType: string
+		lineageTag: e04db769-cbc4-5f51-9015-209e850f4fd1
+		summarizeBy: none
+		sourceColumn: Localidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Rubro
+		dataType: string
+		lineageTag: 2059e69b-2aec-559d-8c1a-64e40bd74307
+		summarizeBy: none
+		sourceColumn: Rubro
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Actividad principal'
+		dataType: string
+		lineageTag: b30a7efb-e698-5f86-a2eb-12d069ccdceb
+		summarizeBy: none
+		sourceColumn: Actividad principal
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Cliente = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCSV("clientes.csv"),
+				    Renombrado = Table.RenameColumns(Origen, {{"ID_Cliente (CUIT)", "ID_Cliente"}}),
+				    Tipos = Table.TransformColumnTypes(Renombrado, {{"ID_Cliente", type text}, {"Nombre", type text}, {"Localidad", type text}, {"Rubro", type text}, {"Actividad principal", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

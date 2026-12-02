@@ -1,0 +1,76 @@
+table Dim_Fecha
+	dataCategory: Time
+	lineageTag: 3eb21403-3a90-5c4b-b5b4-5e90444f3d3a
+
+	column Fecha
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: ab1258c4-e8db-59bb-bfa9-fea3acc878fe
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Fecha]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Año'
+		dataType: int64
+		formatString: 0
+		lineageTag: 352cc55f-49d0-5702-a5ff-908c1d6632d3
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Año]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 6588525d-891e-5738-aa94-7066ff3e7dab
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mes]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mes nombre'
+		dataType: string
+		lineageTag: ecbd7f7b-b603-5dec-9536-b6cf09b9bb68
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mes nombre]
+		sortByColumn: Mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Año-Mes'
+		dataType: string
+		lineageTag: 329c9d52-6832-50ae-a274-fe731aa4c80f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Año-Mes]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Trimestre
+		dataType: string
+		lineageTag: cc0959e9-1239-53ea-ac41-93b31bc593ea
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Trimestre]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Fecha = calculated
+		mode: import
+		source =
+				VAR Calendario = SELECTCOLUMNS ( CALENDAR ( DATE ( 2012, 1, 1 ), DATE ( 2025, 9, 30 ) ), "Fecha", [Date] )
+				RETURN
+				    ADDCOLUMNS (
+				        Calendario,
+				        "Año", YEAR ( [Fecha] ),
+				        "Mes", MONTH ( [Fecha] ),
+				        "Mes nombre", SWITCH ( MONTH ( [Fecha] ), 1, "Ene", 2, "Feb", 3, "Mar", 4, "Abr", 5, "May", 6, "Jun", 7, "Jul", 8, "Ago", 9, "Sep", 10, "Oct", 11, "Nov", 12, "Dic" ),
+				        "Año-Mes", FORMAT ( [Fecha], "yyyy-mm" ),
+				        "Trimestre", "T" & QUARTER ( [Fecha] )
+				    )

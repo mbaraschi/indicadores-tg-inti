@@ -1,0 +1,38 @@
+table Bridge_VisitaAsesor
+	isHidden
+	lineageTag: 3175e9d9-d8e4-5336-9303-f420695bc9ac
+
+	column ID_Visita
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 6a1e02a0-dd94-586d-ac7c-11c7fb1bb7cd
+		summarizeBy: none
+		sourceColumn: ID_Visita
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Asesor
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: bf493865-5e11-5c84-b5db-b152b696afef
+		summarizeBy: none
+		sourceColumn: ID_Asesor
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Bridge_VisitaAsesor = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCSV("visitas_asesores.csv"),
+				    Renombrado = Table.RenameColumns(Origen, {{"ID_Visita", "ID_Visita"}, {"ID_Asesor (Legajo)", "ID_Asesor"}}),
+				    Tipos = Table.TransformColumnTypes(Renombrado, {{"ID_Visita", Int64.Type}, {"ID_Asesor", Int64.Type}}, "en-US"),
+				    // Filas sin asesor o sin registro asociado no aportan nada a la tabla puente
+				    Completas = Table.SelectRows(Tipos, each [ID_Visita] <> null and [ID_Asesor] <> null),
+				    SinRepetidos = Table.Distinct(Completas)
+				in
+				    SinRepetidos
+
+	annotation PBI_ResultType = Table

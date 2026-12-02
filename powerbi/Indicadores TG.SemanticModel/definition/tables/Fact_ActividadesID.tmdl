@@ -1,0 +1,56 @@
+table Fact_ActividadesID
+	lineageTag: 6dbafb58-6e44-5d5d-88ba-a08db07b24ae
+
+	column ID_Actividad
+		dataType: int64
+		formatString: 0
+		lineageTag: d4e7c4bb-94f0-5d86-9c0e-8e75b68bcf71
+		summarizeBy: none
+		sourceColumn: ID_Actividad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo
+		dataType: string
+		lineageTag: 9db7080e-68f1-5c68-b7c8-7c0dc6f90e7a
+		summarizeBy: none
+		sourceColumn: Tipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: e6437bea-669b-5585-afe6-d5631e8347a3
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Título'
+		dataType: string
+		lineageTag: eb16170f-4f44-5265-926a-c2bd058160b5
+		summarizeBy: none
+		sourceColumn: Título
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tema
+		dataType: string
+		lineageTag: 1fa6c825-f135-5b50-b623-36dc160e5412
+		summarizeBy: none
+		sourceColumn: Tema
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fact_ActividadesID = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCSV("id_actividades.csv"),
+				    Renombrado = Table.RenameColumns(Origen, {{"ID_I+D", "ID_Actividad"}}),
+				    Tipos = Table.TransformColumnTypes(Renombrado, {{"ID_Actividad", Int64.Type}, {"Tipo", type text}, {"Fecha", type date}, {"Título", type text}, {"Tema", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

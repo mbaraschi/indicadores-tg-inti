@@ -1,0 +1,92 @@
+table Dim_Asistencia
+	lineageTag: 882992b6-65c1-5779-946a-d1811ffaca9d
+
+	column ID_Asistencia
+		dataType: int64
+		formatString: 0
+		lineageTag: 28f69d1d-ccb7-5582-bddf-d67eb2f46a7a
+		summarizeBy: none
+		sourceColumn: ID_Asistencia
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo
+		dataType: string
+		lineageTag: 0fb72a5c-e46c-5790-8b74-7282658c5e80
+		summarizeBy: none
+		sourceColumn: Tipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Proyecto
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 781b1e68-a7cc-5d72-aedb-ca4f1c5aeaa1
+		summarizeBy: none
+		sourceColumn: ID_Proyecto
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Cliente
+		dataType: string
+		isHidden
+		lineageTag: 188dbf65-deb1-5bac-8a6f-ff42b147b1d2
+		summarizeBy: none
+		sourceColumn: ID_Cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fecha inicio'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 21bba54e-0a66-592c-a340-05964809d3c6
+		summarizeBy: none
+		sourceColumn: Fecha inicio
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fecha fin'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: c849221f-037d-505a-9847-8cebfcaf58ef
+		summarizeBy: none
+		sourceColumn: Fecha fin
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Nodo
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 34e2c416-f403-5509-bbad-bddc26055867
+		summarizeBy: none
+		sourceColumn: ID_Nodo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Abierta
+		dataType: string
+		lineageTag: 31bfa07c-df98-513e-b0de-55f0b9dabef6
+		summarizeBy: none
+		sourceColumn: Abierta
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Asistencia = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCSV("asistencias.csv"),
+				    Renombrado = Table.RenameColumns(Origen, {{"Cliente", "ID_Cliente"}}),
+				    Tipos = Table.TransformColumnTypes(Renombrado, {{"ID_Asistencia", Int64.Type}, {"Tipo", type text}, {"ID_Proyecto", Int64.Type}, {"ID_Cliente", type text}, {"Fecha inicio", type date}, {"Fecha fin", type date}}, "en-US"),
+				    Region = Table.TransformColumnTypes(
+				        Table.SelectColumns(LeerCSV("asistencias_region.csv"), {"ID_Asistencia", "ID_Nodo"}),
+				        {{"ID_Asistencia", Int64.Type}, {"ID_Nodo", Int64.Type}}, "en-US"),
+				    Unido = Table.NestedJoin(Tipos, {"ID_Asistencia"}, Region, {"ID_Asistencia"}, "R", JoinKind.LeftOuter),
+				    ConNodo = Table.ExpandTableColumn(Unido, "R", {"ID_Nodo"}),
+				    Estado = Table.AddColumn(ConNodo, "Abierta", each if [Fecha fin] = null then "Sí" else "No", type text)
+				in
+				    Estado
+
+	annotation PBI_ResultType = Table

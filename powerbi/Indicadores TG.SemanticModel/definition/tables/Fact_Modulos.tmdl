@@ -1,0 +1,95 @@
+table Fact_Modulos
+	lineageTag: 60bb44fc-c835-5509-bbce-1bfc7afbac69
+
+	column ID_Modulo
+		dataType: int64
+		formatString: 0
+		lineageTag: d7d600b4-6b2b-5b2a-9840-0ae3a910cf6c
+		summarizeBy: none
+		sourceColumn: ID_Modulo
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Capacitacion
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 8141ab09-3bf2-5ddb-867d-6e25a00ac4a4
+		summarizeBy: none
+		sourceColumn: ID_Capacitacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tema
+		dataType: string
+		lineageTag: 28449045-13c1-58ad-ac84-6f70bb53d215
+		summarizeBy: none
+		sourceColumn: Tema
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Título'
+		dataType: string
+		lineageTag: c63bb672-710c-5706-8d38-12c1fe250e06
+		summarizeBy: none
+		sourceColumn: Título
+
+		annotation SummarizationSetBy = Automatic
+
+	column Localidad
+		dataType: string
+		lineageTag: 0d0a1cb5-7ea6-5ac9-a001-913dbad4ffdc
+		summarizeBy: none
+		sourceColumn: Localidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: bbeee736-27ba-5a64-82e8-462342169698
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Hora inicio'
+		dataType: dateTime
+		formatString: HH:mm
+		lineageTag: 4c8f713d-c7b6-5cc3-b6da-30d80cf90e75
+		summarizeBy: none
+		sourceColumn: Hora inicio
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Hora fin'
+		dataType: dateTime
+		formatString: HH:mm
+		lineageTag: a443b9cb-881a-5d27-ad0e-54fd81fd91b0
+		summarizeBy: none
+		sourceColumn: Hora fin
+
+		annotation SummarizationSetBy = Automatic
+
+	column Horas
+		dataType: double
+		formatString: #,0.00
+		isHidden
+		lineageTag: 63952971-1d7b-5cef-ad62-ae8069bc4379
+		summarizeBy: sum
+		sourceColumn: Horas
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fact_Modulos = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCSV("modulos.csv"),
+				    Renombrado = Table.RenameColumns(Origen, {{"ID_Módulo", "ID_Modulo"}, {"ID_Capacitación", "ID_Capacitacion"}, {"Título Módulo", "Título"}}),
+				    Tipos = Table.TransformColumnTypes(Renombrado, {{"ID_Modulo", Int64.Type}, {"ID_Capacitacion", Int64.Type}, {"Tema", type text}, {"Título", type text}, {"Localidad", type text}, {"Fecha", type date}, {"Hora inicio", type time}, {"Hora fin", type time}}, "en-US"),
+				    Horas = Table.AddColumn(Tipos, "Horas", each if [Hora inicio] = null or [Hora fin] = null then null else Duration.TotalHours([Hora fin] - [Hora inicio]), type number)
+				in
+				    Horas
+
+	annotation PBI_ResultType = Table

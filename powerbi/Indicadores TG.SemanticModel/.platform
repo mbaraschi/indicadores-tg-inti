@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Indicadores TG"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a3d2b76d-765b-5c1d-a2f8-3fd70d712591"
+  }
+}

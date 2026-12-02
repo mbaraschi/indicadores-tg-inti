@@ -1,0 +1,29 @@
+model Model
+	culture: es-AR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-AR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Dim_Nodo", "Dim_Asesor", "Dim_Cliente", "Dim_Proyecto", "Dim_Asistencia", "Fact_Visitas", "Bridge_VisitaAsesor", "Dim_Capacitacion", "Fact_Modulos", "Bridge_ModuloAsesor", "Fact_ActividadesID", "Bridge_IDAsesor", "Fact_Dedicacion", "Carpeta datos", "LeerCSV"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Dim_Nodo
+ref table Dim_Asesor
+ref table Dim_Cliente
+ref table Dim_Proyecto
+ref table Dim_Asistencia
+ref table Fact_Visitas
+ref table Bridge_VisitaAsesor
+ref table Dim_Capacitacion
+ref table Fact_Modulos
+ref table Bridge_ModuloAsesor
+ref table Fact_ActividadesID
+ref table Bridge_IDAsesor
+ref table Fact_Dedicacion
+ref table Dim_Fecha
+ref table _Medidas

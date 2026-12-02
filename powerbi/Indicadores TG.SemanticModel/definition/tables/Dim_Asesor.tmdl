@@ -1,0 +1,81 @@
+table Dim_Asesor
+	lineageTag: 723f5ab0-fe1b-5b95-879c-709709d596d1
+
+	column ID_Asesor
+		dataType: int64
+		formatString: 0
+		lineageTag: 7389e029-0508-57f7-beb4-758648c7258a
+		summarizeBy: none
+		sourceColumn: ID_Asesor
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nombre
+		dataType: string
+		lineageTag: 13085ada-2521-5bae-aadb-d00d1f2c9451
+		summarizeBy: none
+		sourceColumn: Nombre
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Nodo
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 2ad28849-3b81-5614-85e5-9c3c0d5880ca
+		summarizeBy: none
+		sourceColumn: ID_Nodo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Registrado
+		dataType: string
+		lineageTag: f2e966de-946e-52ae-8502-f04cd76a0555
+		summarizeBy: none
+		sourceColumn: Registrado
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nodo
+		dataType: string
+		lineageTag: 5f0c52e3-4230-51f3-955c-e4c195612239
+		summarizeBy: none
+		sourceColumn: Nodo
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Región'
+		dataType: string
+		lineageTag: 8a32ba18-88e4-5b1e-ba7c-12d465ad1b9d
+		summarizeBy: none
+		sourceColumn: Región
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Asesor = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCSV("asesores.csv"),
+				    Renombrado = Table.RenameColumns(Origen, {{"ID_Asesor (Legajo)", "ID_Asesor"}, {"Nodo", "ID_Nodo"}}),
+				    Tipos = Table.TransformColumnTypes(Renombrado, {{"ID_Asesor", Int64.Type}, {"Nombre", type text}, {"ID_Nodo", Int64.Type}}, "en-US"),
+				    Registrados = Table.AddColumn(Tipos, "Registrado", each "Sí", type text),
+				    // Legajos usados en visitas, módulos, I+D o dedicación que no están en asesores.csv
+				    Usados = List.RemoveNulls(List.Distinct(List.Transform(List.Combine({
+				        LeerCSV("visitas_asesores.csv")[#"ID_Asesor (Legajo)"],
+				        LeerCSV("modulos_asesores.csv")[#"ID_Asesor (Legajo)"],
+				        LeerCSV("id_asesores.csv")[#"ID_Asesor (Legajo)"],
+				        LeerCSV("dedicacion.csv")[#"ID_Asesor (Legajo)"]}), Int64.From))),
+				    Faltantes = List.Difference(Usados, Tipos[ID_Asesor]),
+				    SinRegistrar = Table.FromRecords(
+				        List.Transform(Faltantes, each [ID_Asesor = _, Nombre = "Asesor " & Text.From(_) & " (sin registrar)", ID_Nodo = null, Registrado = "No"]),
+				        type table [ID_Asesor = Int64.Type, Nombre = text, ID_Nodo = Int64.Type, Registrado = text]),
+				    Todos = Table.Combine({Registrados, SinRegistrar}),
+				    // Nodo y región del asesor como atributos (para mostrar; el filtro de región se aplica en las medidas)
+				    Nodos = Table.TransformColumnTypes(LeerCSV("nodos.csv"), {{"ID_Nodo", Int64.Type}, {"Nodo", type text}, {"Region", type text}}, "en-US"),
+				    Unido = Table.NestedJoin(Todos, {"ID_Nodo"}, Nodos, {"ID_Nodo"}, "N", JoinKind.LeftOuter),
+				    ConNodo = Table.ExpandTableColumn(Unido, "N", {"Nodo", "Region"}, {"Nodo", "Región"})
+				in
+				    ConNodo
+
+	annotation PBI_ResultType = Table

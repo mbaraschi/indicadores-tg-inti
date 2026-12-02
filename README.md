@@ -95,12 +95,25 @@ publicarse. **Ninguna cifra de este repositorio representa valores reales de INT
   se corrigieron con [`scripts/clean_csv.py`](scripts/clean_csv.py) y están listados en
   [calidad de datos](docs/diccionario_de_datos.md#calidad-de-datos).
 
+## Power BI (`powerbi/`)
+
+Abrir `powerbi/Indicadores TG.pbip` con Power BI Desktop y actualizar. El modelo lee los CSV directamente
+desde este repositorio (parámetro `Carpeta datos`, que también acepta una carpeta local terminada en `\`).
+
+- **Modelo estrella:** dimensiones de fecha, nodo/región, cliente, proyecto, AT, capacitación y asesor;
+  hechos de visitas, módulos, I+D y dedicación; tablas puente para los asesores de cada visita, módulo y
+  actividad. Relaciones en una sola dirección, un único calendario y sin tablas de fecha automáticas.
+- **Región:** un solo filtro (`Dim_Nodo[Región]`). Las AT y sus visitas siguen la región de la AT por las
+  relaciones; visitas sin AT, capacitaciones, I+D, asesores y dedicación siguen la región del asesor,
+  aplicada en cada medida con `TREATAS` y `CROSSFILTER`.
+- **Verificación:** las medidas coinciden con [`docs/valores_referencia.md`](docs/valores_referencia.md).
+
 ## Estructura del repositorio
 
 ```
 datos/        datos anonimizados (CSV)
 docs/         diccionario de datos, definición de métricas y valores de referencia
-scripts/      limpieza de datos y cálculo de referencia de las métricas (Python)
-powerbi/      proyecto Power BI (PBIP) – próximamente
+scripts/      limpieza de datos, cálculo de referencia de las métricas y generadores del proyecto Power BI (Python)
+powerbi/      proyecto Power BI (PBIP): modelo estrella, 33 medidas DAX y 4 páginas
 evidence/     tablero en Evidence – próximamente
 ```

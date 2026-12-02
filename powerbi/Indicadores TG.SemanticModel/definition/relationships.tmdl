@@ -1,0 +1,73 @@
+relationship 924e0dc7-4110-55b7-9544-2e52624a2630
+	fromColumn: Fact_Visitas.Fecha
+	toColumn: Dim_Fecha.Fecha
+
+relationship 8f8dc6eb-e8c4-50a0-8ada-191cf9308b27
+	fromColumn: Fact_Visitas.ID_Asistencia
+	toColumn: Dim_Asistencia.ID_Asistencia
+
+relationship 101f253f-7286-523e-9daa-518168b444a6
+	isActive: false
+	fromColumn: Fact_Visitas.ID_Cliente
+	toColumn: Dim_Cliente.ID_Cliente
+
+relationship 8ca64d2e-8dbc-5e36-8b17-608399a6546a
+	isActive: false
+	fromColumn: Fact_Visitas.ID_Proyecto
+	toColumn: Dim_Proyecto.ID_Proyecto
+
+relationship 79e91178-d629-5069-943a-cc098ff89456
+	fromColumn: Dim_Asistencia.ID_Cliente
+	toColumn: Dim_Cliente.ID_Cliente
+
+relationship 3b182c11-3965-5860-9f1e-1451229262f7
+	fromColumn: Dim_Asistencia.ID_Proyecto
+	toColumn: Dim_Proyecto.ID_Proyecto
+
+relationship 12b3bce3-f4cd-50a0-94ac-ce7a912f1b51
+	fromColumn: Dim_Asistencia.ID_Nodo
+	toColumn: Dim_Nodo.ID_Nodo
+
+relationship dcaa49a2-6c83-5b9a-85bc-835aca634c30
+	fromColumn: Bridge_VisitaAsesor.ID_Visita
+	toColumn: Fact_Visitas.ID_Visita
+
+relationship d4582f73-555a-5b9a-b77b-b9278d02ec12
+	fromColumn: Bridge_VisitaAsesor.ID_Asesor
+	toColumn: Dim_Asesor.ID_Asesor
+
+relationship c4b49ea8-8c9f-50ab-bbd1-b44387a417ab
+	fromColumn: Fact_Modulos.Fecha
+	toColumn: Dim_Fecha.Fecha
+
+relationship 42ef2b5d-0dec-54dd-b9b8-14869110684f
+	fromColumn: Fact_Modulos.ID_Capacitacion
+	toColumn: Dim_Capacitacion.ID_Capacitacion
+
+relationship a54a9309-6745-5bec-bc5b-5df296a319db
+	fromColumn: Bridge_ModuloAsesor.ID_Modulo
+	toColumn: Fact_Modulos.ID_Modulo
+
+relationship 1a8ef00d-fd77-5be0-a2e8-e03ff74141de
+	fromColumn: Bridge_ModuloAsesor.ID_Asesor
+	toColumn: Dim_Asesor.ID_Asesor
+
+relationship f8cbf33c-194a-5e61-ae0a-bbb982d91b56
+	fromColumn: Fact_ActividadesID.Fecha
+	toColumn: Dim_Fecha.Fecha
+
+relationship 027628b2-080b-5ba9-b1ac-71bc241ac8b2
+	fromColumn: Bridge_IDAsesor.ID_Actividad
+	toColumn: Fact_ActividadesID.ID_Actividad
+
+relationship 9cb898e6-3aeb-59f4-b596-12d415184e95
+	fromColumn: Bridge_IDAsesor.ID_Asesor
+	toColumn: Dim_Asesor.ID_Asesor
+
+relationship 8e202d23-ba16-5851-965e-b8345456fdc6
+	fromColumn: Fact_Dedicacion.Fecha
+	toColumn: Dim_Fecha.Fecha
+
+relationship 8d2a4226-74ce-5e52-8b82-122a6718c970
+	fromColumn: Fact_Dedicacion.ID_Asesor
+	toColumn: Dim_Asesor.ID_Asesor

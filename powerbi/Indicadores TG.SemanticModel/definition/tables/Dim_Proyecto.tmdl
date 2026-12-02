@@ -1,0 +1,56 @@
+table Dim_Proyecto
+	lineageTag: eda8404b-cfa0-5fe7-b620-4c3e8d00cb11
+
+	column ID_Proyecto
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a1e5862-3206-5781-a6e8-f3216ffd1e7a
+		summarizeBy: none
+		sourceColumn: ID_Proyecto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo
+		dataType: string
+		lineageTag: 588fde58-3651-5654-ad1c-99d3112e820b
+		summarizeBy: none
+		sourceColumn: Tipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Título'
+		dataType: string
+		lineageTag: c2205f00-7e74-57c9-b84c-2fbba48629fa
+		summarizeBy: none
+		sourceColumn: Título
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fecha inicio'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 11682002-ce1c-5584-8633-70513067b275
+		summarizeBy: none
+		sourceColumn: Fecha inicio
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fecha fin'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 0d939474-01e2-56b7-a73d-1be1785774db
+		summarizeBy: none
+		sourceColumn: Fecha fin
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Proyecto = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCSV("proyectos.csv"),
+				    Tipos = Table.TransformColumnTypes(Origen, {{"ID_Proyecto", Int64.Type}, {"Tipo", type text}, {"Título", type text}, {"Fecha inicio", type date}, {"Fecha fin", type date}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

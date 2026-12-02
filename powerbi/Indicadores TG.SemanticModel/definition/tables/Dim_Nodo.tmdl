@@ -1,0 +1,40 @@
+table Dim_Nodo
+	lineageTag: 5537e029-b244-57a9-b3da-4b5790918b10
+
+	column ID_Nodo
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 1c27e717-a108-5364-ae3a-07e5a42c8719
+		summarizeBy: none
+		sourceColumn: ID_Nodo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nodo
+		dataType: string
+		lineageTag: 77de3523-074a-595c-ab5e-c1f052bb5a7a
+		summarizeBy: none
+		sourceColumn: Nodo
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Región'
+		dataType: string
+		lineageTag: 87b58660-6e14-5ae4-9c2a-48c34a552953
+		summarizeBy: none
+		sourceColumn: Región
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Nodo = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCSV("nodos.csv"),
+				    Tipos = Table.TransformColumnTypes(Origen, {{"ID_Nodo", Int64.Type}, {"Nodo", type text}, {"Region", type text}}, "en-US"),
+				    Renombrado = Table.RenameColumns(Tipos, {{"Region", "Región"}})
+				in
+				    Renombrado
+
+	annotation PBI_ResultType = Table

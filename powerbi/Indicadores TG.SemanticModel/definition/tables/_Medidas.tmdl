@@ -1,0 +1,464 @@
+table _Medidas
+	lineageTag: 6422dbe3-82f6-524c-9924-abe664eb76b6
+
+	measure '_Horas visita con AT' =
+			-- Visitas con AT: la región sale de la AT (Dim_Nodo -> Dim_Asistencia -> Fact_Visitas).
+			CALCULATE ( SUM ( Fact_Visitas[Horas] ), KEEPFILTERS ( NOT ISBLANK ( Fact_Visitas[ID_Asistencia] ) ) )
+		formatString: #,0.0
+		isHidden
+		displayFolder: Visitas
+		lineageTag: fad85ae3-1ad1-5e82-9853-6f1886ff08fd
+
+	measure '_Horas visita sin AT' =
+			-- Visitas sin AT: no tienen región propia, se filtran por la región del nodo del asesor.
+			-- El cliente se toma de la visita (relación inactiva) porque no hay AT de por medio.
+			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			VAR nodos = VALUES ( Dim_Nodo[ID_Nodo] )
+			VAR todas =
+			    CALCULATE (
+			        SUM ( Fact_Visitas[Horas] ),
+			        KEEPFILTERS ( ISBLANK ( Fact_Visitas[ID_Asistencia] ) ),
+			        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE ),
+			        USERELATIONSHIP ( Fact_Visitas[ID_Cliente], Dim_Cliente[ID_Cliente] )
+			    )
+			VAR porAsesor =
+			    CALCULATE (
+			        SUM ( Fact_Visitas[Horas] ),
+			        KEEPFILTERS ( ISBLANK ( Fact_Visitas[ID_Asistencia] ) ),
+			        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE ),
+			        USERELATIONSHIP ( Fact_Visitas[ID_Cliente], Dim_Cliente[ID_Cliente] ),
+			        CROSSFILTER ( Bridge_VisitaAsesor[ID_Visita], Fact_Visitas[ID_Visita], BOTH ),
+			        TREATAS ( nodos, Dim_Asesor[ID_Nodo] )
+			    )
+			RETURN
+			    IF ( porRegion, porAsesor, todas )
+		formatString: #,0.0
+		isHidden
+		displayFolder: Visitas
+		lineageTag: e43a6991-8408-5b24-9674-6dddb3c3282b
+
+	/// Métrica 1. Horas de las visitas del período.
+	measure 'Horas de visita' =
+			[_Horas visita con AT] + [_Horas visita sin AT]
+		formatString: #,0.0
+		displayFolder: Visitas
+		lineageTag: 5f5092ed-ec7d-543a-a0e5-65be8fe287bd
+
+	/// Métrica 1. Horas de visitas con solo AT.
+	measure 'Horas A1P0' =
+			CALCULATE ( [Horas de visita], KEEPFILTERS ( Fact_Visitas[Tipo de visita] = "A1P0" ) )
+		formatString: #,0.0
+		displayFolder: Visitas
+		lineageTag: c90ce8e3-7d46-580e-8404-8c6561830638
+
+	/// Métrica 1. Horas de visitas con AT y proyecto.
+	measure 'Horas A1P1' =
+			CALCULATE ( [Horas de visita], KEEPFILTERS ( Fact_Visitas[Tipo de visita] = "A1P1" ) )
+		formatString: #,0.0
+		displayFolder: Visitas
+		lineageTag: 48f1badb-1903-53da-8287-1581d1fb7217
+
+	/// Métrica 1. Horas de visitas con solo proyecto.
+	measure 'Horas A0P1' =
+			CALCULATE ( [Horas de visita], KEEPFILTERS ( Fact_Visitas[Tipo de visita] = "A0P1" ) )
+		formatString: #,0.0
+		displayFolder: Visitas
+		lineageTag: bc9c4529-7688-5ad0-a0cd-c2856b5fda99
+
+	/// Métrica 1. Horas de visitas con sin AT ni proyecto.
+	measure 'Horas A0P0' =
+			CALCULATE ( [Horas de visita], KEEPFILTERS ( Fact_Visitas[Tipo de visita] = "A0P0" ) )
+		formatString: #,0.0
+		displayFolder: Visitas
+		lineageTag: b441ccff-5613-5bdd-bb65-b72f8d5fd02e
+
+	measure '_Visitas con AT' =
+			CALCULATE ( DISTINCTCOUNT ( Fact_Visitas[ID_Visita] ), KEEPFILTERS ( NOT ISBLANK ( Fact_Visitas[ID_Asistencia] ) ) )
+		formatString: #,0
+		isHidden
+		displayFolder: Visitas
+		lineageTag: cfa8115d-8efa-549e-aab7-74df92581179
+
+	measure '_Visitas sin AT' =
+			-- Visitas sin AT: no tienen región propia, se filtran por la región del nodo del asesor.
+			-- El cliente se toma de la visita (relación inactiva) porque no hay AT de por medio.
+			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			VAR nodos = VALUES ( Dim_Nodo[ID_Nodo] )
+			VAR todas =
+			    CALCULATE (
+			        DISTINCTCOUNT ( Fact_Visitas[ID_Visita] ),
+			        KEEPFILTERS ( ISBLANK ( Fact_Visitas[ID_Asistencia] ) ),
+			        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE ),
+			        USERELATIONSHIP ( Fact_Visitas[ID_Cliente], Dim_Cliente[ID_Cliente] )
+			    )
+			VAR porAsesor =
+			    CALCULATE (
+			        DISTINCTCOUNT ( Fact_Visitas[ID_Visita] ),
+			        KEEPFILTERS ( ISBLANK ( Fact_Visitas[ID_Asistencia] ) ),
+			        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE ),
+			        USERELATIONSHIP ( Fact_Visitas[ID_Cliente], Dim_Cliente[ID_Cliente] ),
+			        CROSSFILTER ( Bridge_VisitaAsesor[ID_Visita], Fact_Visitas[ID_Visita], BOTH ),
+			        TREATAS ( nodos, Dim_Asesor[ID_Nodo] )
+			    )
+			RETURN
+			    IF ( porRegion, porAsesor, todas )
+		formatString: #,0
+		isHidden
+		displayFolder: Visitas
+		lineageTag: 993c4216-cd19-52e4-85b1-4bee157a9ce9
+
+	/// Métrica 2. Visitas distintas del período.
+	measure Visitas =
+			[_Visitas con AT] + [_Visitas sin AT]
+		formatString: #,0
+		displayFolder: Visitas
+		lineageTag: ee25aa75-37fa-57dd-a86a-b69ed9bc8bbd
+
+	/// Métrica 3. Visitas en los 30 días que terminan en el fin del período.
+	measure 'Visitas últimos 30 días' =
+			VAR fin = MAX ( Dim_Fecha[Fecha] )
+			RETURN
+			    CALCULATE ( [Visitas], DATESBETWEEN ( Dim_Fecha[Fecha], fin - 29, fin ) )
+		formatString: #,0
+		displayFolder: Visitas
+		lineageTag: fb2dc091-c812-5b4d-8b06-360cb093e499
+
+	/// Métrica 4. Horas de los módulos dictados en el período.
+	measure 'Horas de capacitación' =
+			-- Región del asesor que dictó el módulo.
+			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			VAR nodos = VALUES ( Dim_Nodo[ID_Nodo] )
+			RETURN
+			    IF (
+			        porRegion,
+			        CALCULATE (
+			            SUM ( Fact_Modulos[Horas] ),
+			            CROSSFILTER ( Bridge_ModuloAsesor[ID_Modulo], Fact_Modulos[ID_Modulo], BOTH ),
+			            TREATAS ( nodos, Dim_Asesor[ID_Nodo] )
+			        ),
+			        SUM ( Fact_Modulos[Horas] )
+			    )
+		formatString: #,0.0
+		displayFolder: Capacitaciones
+		lineageTag: a78921df-398f-586d-9af8-3c71e3fcf0ef
+
+	/// Métrica 4. Módulos dictados en el período.
+	measure 'Módulos dictados' =
+			-- Región del asesor que dictó el módulo.
+			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			VAR nodos = VALUES ( Dim_Nodo[ID_Nodo] )
+			RETURN
+			    IF (
+			        porRegion,
+			        CALCULATE (
+			            DISTINCTCOUNT ( Fact_Modulos[ID_Modulo] ),
+			            CROSSFILTER ( Bridge_ModuloAsesor[ID_Modulo], Fact_Modulos[ID_Modulo], BOTH ),
+			            TREATAS ( nodos, Dim_Asesor[ID_Nodo] )
+			        ),
+			        DISTINCTCOUNT ( Fact_Modulos[ID_Modulo] )
+			    )
+		formatString: #,0
+		displayFolder: Capacitaciones
+		lineageTag: 423f77e2-abcd-5739-a34b-01dc178bfed4
+
+	/// Métrica 5. Horas de visita + horas de capacitación.
+	measure 'Horas totales' =
+			[Horas de visita] + [Horas de capacitación]
+		formatString: #,0.0
+		displayFolder: Horas
+		lineageTag: 68d4f3a4-83c1-5351-a98a-55d83b17530b
+
+	/// Métrica 6. AT activas en el período.
+	measure 'AT activas' =
+			-- Activa en el período: empezó antes del fin del período y terminó después del inicio (o sigue abierta).
+			-- Con un día en el eje (gráfico de evolución) inicio = fin, y la regla queda "activa ese día".
+			VAR inicio = MIN ( Dim_Fecha[Fecha] )
+			VAR fin = MAX ( Dim_Fecha[Fecha] )
+			RETURN
+			    COUNTROWS ( FILTER ( Dim_Asistencia, NOT ISBLANK ( Dim_Asistencia[Fecha inicio] ) && Dim_Asistencia[Fecha inicio] <= fin && ( ISBLANK ( Dim_Asistencia[Fecha fin] ) || Dim_Asistencia[Fecha fin] >= inicio ) ) )
+		formatString: #,0
+		displayFolder: Asistencias
+		lineageTag: 6c4c0902-691a-52ec-ba59-862508f37f17
+
+	/// Métrica 7. Empresas con al menos una AT activa.
+	measure 'Clientes en AT' =
+			VAR inicio = MIN ( Dim_Fecha[Fecha] )
+			VAR fin = MAX ( Dim_Fecha[Fecha] )
+			RETURN
+			    CALCULATE (
+			        DISTINCTCOUNTNOBLANK ( Dim_Asistencia[ID_Cliente] ),
+			        FILTER ( Dim_Asistencia, NOT ISBLANK ( Dim_Asistencia[Fecha inicio] ) && Dim_Asistencia[Fecha inicio] <= fin && ( ISBLANK ( Dim_Asistencia[Fecha fin] ) || Dim_Asistencia[Fecha fin] >= inicio ) )
+			    )
+		formatString: #,0
+		displayFolder: Asistencias
+		lineageTag: 5c727394-f4e8-53d8-ad9e-3cc86aa5ac0a
+
+	/// Métrica 8. AT con al menos una visita en los últimos 30 días.
+	measure 'AT visitadas últimos 30 días' =
+			VAR fin = MAX ( Dim_Fecha[Fecha] )
+			RETURN
+			    CALCULATE ( DISTINCTCOUNTNOBLANK ( Fact_Visitas[ID_Asistencia] ), DATESBETWEEN ( Dim_Fecha[Fecha], fin - 29, fin ) )
+		formatString: #,0
+		displayFolder: Asistencias
+		lineageTag: 61dc4254-6192-5d69-99f8-66354650de96
+
+	/// Métrica 8. Visitas a AT en los últimos 30 días.
+	measure 'Visitas a AT últimos 30 días' =
+			VAR fin = MAX ( Dim_Fecha[Fecha] )
+			RETURN
+			    CALCULATE (
+			        COUNTROWS ( Fact_Visitas ),
+			        DATESBETWEEN ( Dim_Fecha[Fecha], fin - 29, fin ),
+			        KEEPFILTERS ( NOT ISBLANK ( Fact_Visitas[ID_Asistencia] ) )
+			    )
+		formatString: #,0
+		displayFolder: Asistencias
+		lineageTag: 20d7b185-9958-5ac6-be8f-7be7eed13859
+
+	/// Métrica 9 (numerador).
+	measure 'Clientes visitados últimos 30 días' =
+			-- Clientes con AT activa en el período que recibieron una visita a alguna de sus AT en los últimos 30 días.
+			VAR inicio = MIN ( Dim_Fecha[Fecha] )
+			VAR fin = MAX ( Dim_Fecha[Fecha] )
+			VAR clientesActivos =
+			    CALCULATETABLE ( VALUES ( Dim_Asistencia[ID_Cliente] ), FILTER ( Dim_Asistencia, NOT ISBLANK ( Dim_Asistencia[Fecha inicio] ) && Dim_Asistencia[Fecha inicio] <= fin && ( ISBLANK ( Dim_Asistencia[Fecha fin] ) || Dim_Asistencia[Fecha fin] >= inicio ) ) )
+			VAR atVisitadas =
+			    CALCULATETABLE ( VALUES ( Fact_Visitas[ID_Asistencia] ), DATESBETWEEN ( Dim_Fecha[Fecha], fin - 29, fin ) )
+			VAR clientesVisitados =
+			    CALCULATETABLE ( VALUES ( Dim_Asistencia[ID_Cliente] ), TREATAS ( atVisitadas, Dim_Asistencia[ID_Asistencia] ) )
+			RETURN
+			    COUNTROWS (
+			        FILTER ( INTERSECT ( clientesActivos, clientesVisitados ), NOT ISBLANK ( Dim_Asistencia[ID_Cliente] ) )
+			    )
+		formatString: #,0
+		displayFolder: Asistencias
+		lineageTag: ce1121f2-b4fa-51e2-b334-2ba7c998212d
+
+	/// Métrica 9. Clientes en AT visitados en los últimos 30 días ÷ clientes en AT.
+	measure 'Cobertura de visitas 30 días' =
+			DIVIDE ( [Clientes visitados últimos 30 días], [Clientes en AT] )
+		formatString: 0.0%
+		displayFolder: Asistencias
+		lineageTag: 5cb0439d-5a0f-5aed-93a4-ad038706e60f
+
+	/// Métrica 10.
+	measure 'Última visita' =
+			-- Última visita a las AT de la fila hasta el fin del período; vacío si no tiene AT activas.
+			VAR fin = MAX ( Dim_Fecha[Fecha] )
+			RETURN
+			    IF (
+			        [AT activas] > 0,
+			        CALCULATE (
+			            MAX ( Fact_Visitas[Fecha] ),
+			            Dim_Fecha[Fecha] <= fin,
+			            KEEPFILTERS ( NOT ISBLANK ( Fact_Visitas[ID_Asistencia] ) )
+			        )
+			    )
+		formatString: dd/mm/yyyy
+		displayFolder: Asistencias
+		lineageTag: 72ef5c9f-59d0-5192-a4ca-29edcf6c9139
+
+	/// Métrica 11. Proyectos activos en el período.
+	measure 'Proyectos activos' =
+			-- Con región elegida: proyectos que tienen AT en esa región.
+			VAR inicio = MIN ( Dim_Fecha[Fecha] )
+			VAR fin = MAX ( Dim_Fecha[Fecha] )
+			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			RETURN
+			    IF (
+			        porRegion,
+			        CALCULATE (
+			            COUNTROWS ( FILTER ( Dim_Proyecto, NOT ISBLANK ( Dim_Proyecto[Fecha inicio] ) && Dim_Proyecto[Fecha inicio] <= fin && ( ISBLANK ( Dim_Proyecto[Fecha fin] ) || Dim_Proyecto[Fecha fin] >= inicio ) ) ),
+			            CROSSFILTER ( Dim_Asistencia[ID_Proyecto], Dim_Proyecto[ID_Proyecto], BOTH )
+			        ),
+			        COUNTROWS ( FILTER ( Dim_Proyecto, NOT ISBLANK ( Dim_Proyecto[Fecha inicio] ) && Dim_Proyecto[Fecha inicio] <= fin && ( ISBLANK ( Dim_Proyecto[Fecha fin] ) || Dim_Proyecto[Fecha fin] >= inicio ) ) )
+			    )
+		formatString: #,0
+		displayFolder: Asistencias
+		lineageTag: 90451931-5581-5884-a638-cc84c6e4bfb1
+
+	/// Métrica 12. Región: la de los asesores que dictaron sus módulos.
+	measure 'Capacitaciones activas' =
+			VAR inicio = MIN ( Dim_Fecha[Fecha] )
+			VAR fin = MAX ( Dim_Fecha[Fecha] )
+			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			VAR nodos = VALUES ( Dim_Nodo[ID_Nodo] )
+			VAR capsDeLaRegion =
+			    CALCULATETABLE (
+			        VALUES ( Fact_Modulos[ID_Capacitacion] ),
+			        REMOVEFILTERS ( Dim_Fecha ),
+			        CROSSFILTER ( Bridge_ModuloAsesor[ID_Modulo], Fact_Modulos[ID_Modulo], BOTH ),
+			        TREATAS ( nodos, Dim_Asesor[ID_Nodo] )
+			    )
+			VAR activas =
+			    FILTER (
+			        Dim_Capacitacion,
+			        NOT ISBLANK ( Dim_Capacitacion[Fecha inicio] ) && Dim_Capacitacion[Fecha inicio] <= fin && ( ISBLANK ( Dim_Capacitacion[Fecha fin] ) || Dim_Capacitacion[Fecha fin] >= inicio )
+			            && ( NOT ( porRegion ) || Dim_Capacitacion[ID_Capacitacion] IN capsDeLaRegion )
+			    )
+			RETURN
+			    COUNTROWS ( activas )
+		formatString: #,0
+		displayFolder: Capacitaciones
+		lineageTag: ecc9406a-74ce-528d-9aec-f35ef2a2ca57
+
+	/// Métrica 12.
+	measure 'Asistentes a capacitaciones' =
+			VAR inicio = MIN ( Dim_Fecha[Fecha] )
+			VAR fin = MAX ( Dim_Fecha[Fecha] )
+			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			VAR nodos = VALUES ( Dim_Nodo[ID_Nodo] )
+			VAR capsDeLaRegion =
+			    CALCULATETABLE (
+			        VALUES ( Fact_Modulos[ID_Capacitacion] ),
+			        REMOVEFILTERS ( Dim_Fecha ),
+			        CROSSFILTER ( Bridge_ModuloAsesor[ID_Modulo], Fact_Modulos[ID_Modulo], BOTH ),
+			        TREATAS ( nodos, Dim_Asesor[ID_Nodo] )
+			    )
+			VAR activas =
+			    FILTER (
+			        Dim_Capacitacion,
+			        NOT ISBLANK ( Dim_Capacitacion[Fecha inicio] ) && Dim_Capacitacion[Fecha inicio] <= fin && ( ISBLANK ( Dim_Capacitacion[Fecha fin] ) || Dim_Capacitacion[Fecha fin] >= inicio )
+			            && ( NOT ( porRegion ) || Dim_Capacitacion[ID_Capacitacion] IN capsDeLaRegion )
+			    )
+			RETURN
+			    SUMX ( activas, Dim_Capacitacion[Asistentes] )
+		formatString: #,0
+		displayFolder: Capacitaciones
+		lineageTag: f14f538b-6906-5ce9-a1f3-1b391b1c7b00
+
+	/// Métrica 12. Participaciones: una empresa cuenta una vez por capacitación.
+	measure 'Empresas en capacitaciones' =
+			VAR inicio = MIN ( Dim_Fecha[Fecha] )
+			VAR fin = MAX ( Dim_Fecha[Fecha] )
+			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			VAR nodos = VALUES ( Dim_Nodo[ID_Nodo] )
+			VAR capsDeLaRegion =
+			    CALCULATETABLE (
+			        VALUES ( Fact_Modulos[ID_Capacitacion] ),
+			        REMOVEFILTERS ( Dim_Fecha ),
+			        CROSSFILTER ( Bridge_ModuloAsesor[ID_Modulo], Fact_Modulos[ID_Modulo], BOTH ),
+			        TREATAS ( nodos, Dim_Asesor[ID_Nodo] )
+			    )
+			VAR activas =
+			    FILTER (
+			        Dim_Capacitacion,
+			        NOT ISBLANK ( Dim_Capacitacion[Fecha inicio] ) && Dim_Capacitacion[Fecha inicio] <= fin && ( ISBLANK ( Dim_Capacitacion[Fecha fin] ) || Dim_Capacitacion[Fecha fin] >= inicio )
+			            && ( NOT ( porRegion ) || Dim_Capacitacion[ID_Capacitacion] IN capsDeLaRegion )
+			    )
+			RETURN
+			    SUMX ( activas, Dim_Capacitacion[Empresas] )
+		formatString: #,0
+		displayFolder: Capacitaciones
+		lineageTag: 0d0ae547-ab55-5800-88e9-923dde80abfe
+
+	/// Métrica 13.
+	measure 'Actividades I+D' =
+			-- Región de los asesores asignados a la actividad.
+			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			VAR nodos = VALUES ( Dim_Nodo[ID_Nodo] )
+			RETURN
+			    IF (
+			        porRegion,
+			        CALCULATE (
+			            DISTINCTCOUNT ( Fact_ActividadesID[ID_Actividad] ),
+			            CROSSFILTER ( Bridge_IDAsesor[ID_Actividad], Fact_ActividadesID[ID_Actividad], BOTH ),
+			            TREATAS ( nodos, Dim_Asesor[ID_Nodo] )
+			        ),
+			        DISTINCTCOUNT ( Fact_ActividadesID[ID_Actividad] )
+			    )
+		formatString: #,0
+		displayFolder: I+D
+		lineageTag: c8323699-2cd7-5262-ad48-59578557311c
+
+	/// Métrica 14.
+	measure 'Asesores activos' =
+			-- Asesores de la región (nodo del asesor) con al menos una visita, módulo o actividad de I+D en el período.
+			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			VAR nodos = VALUES ( Dim_Nodo[ID_Nodo] )
+			VAR enVisitas =
+			    CALCULATETABLE (
+			        VALUES ( Bridge_VisitaAsesor[ID_Asesor] ),
+			        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE )
+			    )
+			VAR enModulos = VALUES ( Bridge_ModuloAsesor[ID_Asesor] )
+			VAR enID = VALUES ( Bridge_IDAsesor[ID_Asesor] )
+			VAR activos = DISTINCT ( UNION ( enVisitas, enModulos, enID ) )
+			VAR deLaRegion = CALCULATETABLE ( VALUES ( Dim_Asesor[ID_Asesor] ), TREATAS ( nodos, Dim_Asesor[ID_Nodo] ) )
+			RETURN
+			    IF ( porRegion, COUNTROWS ( INTERSECT ( activos, deLaRegion ) ), COUNTROWS ( activos ) )
+		formatString: #,0
+		displayFolder: Asesores
+		lineageTag: d4acfb18-d029-552b-9a1e-4f5ef14176ea
+
+	/// Métrica 14.
+	measure 'AT activas por asesor' =
+			DIVIDE ( [AT activas], [Asesores activos] )
+		formatString: 0.00
+		displayFolder: Asesores
+		lineageTag: 3ad6eb71-2ea7-595f-8075-f564558ff10f
+
+	/// Métrica 14.
+	measure 'Clientes por asesor' =
+			DIVIDE ( [Clientes en AT], [Asesores activos] )
+		formatString: 0.00
+		displayFolder: Asesores
+		lineageTag: e8bf722d-82af-5e41-a94e-96d115d1ae77
+
+	/// Métrica 15.
+	measure 'Horas por AT activa' =
+			-- Horas de visitas con AT y/o proyecto (excluye A0P0) por AT activa.
+			DIVIDE ( [Horas A1P0] + [Horas A1P1] + [Horas A0P1], [AT activas] )
+		formatString: 0.00
+		displayFolder: Horas
+		lineageTag: 76e01cdd-b70f-5bdb-b71a-ecf04b86e960
+
+	/// Métrica 16.
+	measure 'Dedicación (FTE)' =
+			-- Equivalentes a tiempo completo: suma de la dedicación de los asesores en cada mes,
+			-- promediada entre los meses del período (en un mes es la suma de ese mes).
+			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			VAR nodos = VALUES ( Dim_Nodo[ID_Nodo] )
+			RETURN
+			    AVERAGEX (
+			        VALUES ( Dim_Fecha[Año-Mes] ),
+			        IF (
+			            porRegion,
+			            CALCULATE ( SUM ( Fact_Dedicacion[Dedicación] ), TREATAS ( nodos, Dim_Asesor[ID_Nodo] ) ),
+			            CALCULATE ( SUM ( Fact_Dedicacion[Dedicación] ) )
+			        )
+			    )
+		formatString: 0.00
+		displayFolder: Asesores
+		lineageTag: dad7c07d-82bd-55f7-8f3f-64b8754e88ad
+
+	measure 'Región seleccionada' =
+			VAR regiones = VALUES ( Dim_Nodo[Región] )
+			RETURN
+			    IF (
+			        ISFILTERED ( Dim_Nodo[Región] ),
+			        IF ( COUNTROWS ( regiones ) = 1, "Región ", "Regiones " )
+			            & CONCATENATEX ( regiones, Dim_Nodo[Región], ", ", Dim_Nodo[Región], ASC ),
+			        "Todas las regiones"
+			    )
+		displayFolder: Textos
+		lineageTag: fe56dd97-76f3-5d7a-8caa-8886b88de42d
+
+	measure 'Período seleccionado' =
+			"Del " & FORMAT ( MIN ( Dim_Fecha[Fecha] ), "dd/mm/yyyy" ) & " al " & FORMAT ( MAX ( Dim_Fecha[Fecha] ), "dd/mm/yyyy" )
+		displayFolder: Textos
+		lineageTag: b381f63e-072b-5e82-a5ea-229a9bfe5bad
+
+	column Value
+		dataType: int64
+		isHidden
+		lineageTag: 12c5420a-525a-572f-a6f8-6f000d854e26
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Medidas = calculated
+		mode: import
+		source = {0}

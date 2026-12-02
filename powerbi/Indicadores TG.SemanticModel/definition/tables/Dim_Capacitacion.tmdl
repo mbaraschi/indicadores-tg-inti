@@ -1,0 +1,87 @@
+table Dim_Capacitacion
+	lineageTag: 762c8cd8-38b6-547e-ab67-57d85c6298e5
+
+	column ID_Capacitacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 78490026-3912-560a-a13f-151d70518e72
+		summarizeBy: none
+		sourceColumn: ID_Capacitacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo
+		dataType: string
+		lineageTag: de495bed-72b2-5c86-b096-60548e422099
+		summarizeBy: none
+		sourceColumn: Tipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Proyecto
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 853f76d6-7982-5275-b56a-ff17deaf1cdb
+		summarizeBy: none
+		sourceColumn: ID_Proyecto
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Título'
+		dataType: string
+		lineageTag: fc2c4594-c35c-5dd1-99a0-f7893b84b018
+		summarizeBy: none
+		sourceColumn: Título
+
+		annotation SummarizationSetBy = Automatic
+
+	column Asistentes
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: fcfa8af1-8514-5db7-937c-4b4be98e64fb
+		summarizeBy: sum
+		sourceColumn: Asistentes
+
+		annotation SummarizationSetBy = Automatic
+
+	column Empresas
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 5a5b9686-ecb1-5251-bf44-1f10a1203243
+		summarizeBy: sum
+		sourceColumn: Empresas
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fecha inicio'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: b9c39426-b624-5bae-955c-769bc8ca1c7a
+		summarizeBy: none
+		sourceColumn: Fecha inicio
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fecha fin'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 0ebc1536-265e-500e-a906-4e7eed1b7af9
+		summarizeBy: none
+		sourceColumn: Fecha fin
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Capacitacion = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCSV("capacitaciones.csv"),
+				    Renombrado = Table.RenameColumns(Origen, {{"ID_Capacitación", "ID_Capacitacion"}}),
+				    Tipos = Table.TransformColumnTypes(Renombrado, {{"ID_Capacitacion", Int64.Type}, {"Tipo", type text}, {"ID_Proyecto", Int64.Type}, {"Título", type text}, {"Asistentes", Int64.Type}, {"Empresas", Int64.Type}, {"Fecha inicio", type date}, {"Fecha fin", type date}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

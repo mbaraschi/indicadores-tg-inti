@@ -1,0 +1,24 @@
+/// Carpeta de los CSV: URL de GitHub (por defecto) o carpeta local terminada en \
+expression 'Carpeta datos' = "https://raw.githubusercontent.com/mbaraschi/indicadores-tg-inti/main/datos/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 67fc242a-0217-5f77-82f4-f54823678822
+
+	annotation PBI_ResultType = Text
+
+/// Lee un CSV de la carpeta de datos (UTF-8, separado por coma, con encabezados)
+expression LeerCSV =
+		(archivo as text) as table =>
+		let
+		    Ruta = #"Carpeta datos",
+		    Contenido =
+		        if Text.StartsWith(Ruta, "http")
+		        then Web.Contents(Ruta, [RelativePath = archivo])
+		        else File.Contents(Ruta & archivo),
+		    Csv = Csv.Document(Contenido, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		    Encabezados = Table.PromoteHeaders(Csv, [PromoteAllScalars = true]),
+		    // Celdas vacías -> null, para que la conversión de tipos no falle
+		    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados))
+		in
+		    Nulos
+	lineageTag: 2a1b0bf3-dab7-55c5-ae85-53c1c45f7c36
+
+	annotation PBI_ResultType = Function
