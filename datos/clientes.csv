@@ -138,17 +138,17 @@ ID_Cliente (CUIT),Nombre,Localidad,Rubro,Actividad principal
 99-00000773-3,Metalúrgica Peñaclara Coop. Ltda.,Haedo,Metalmecánica,Metalmecánica
 99-00001319-9,Metalúrgica Aurelia e Hijos S.R.L.,La Tablada,Metalúrgica,Metalúrgica
 99-00001484-4,Grupo Calandra S.A.S.,Vicente López,Otro,Otro
-99-00000344-4,Conservas Aurelia Coop. Ltda.,Localidad,Alimentos,Alimentos
+99-00000344-4,Conservas Aurelia Coop. Ltda.,,Alimentos,Alimentos
 99-00000745-5,Confecciones Mirador Coop. Ltda.,Exaltación de la Cruz,Calzado,Calzado
 99-00000612-2,Industrias Tramonte S.A.,Villa del Parque,Automotriz,Automotriz
 99-00000197-7,Matricería Valdemora S.A.S.,Caseros,Metalmecánica,Metalmecánica
 99-00000828-8,Talleres Altoverde e Hijos S.R.L.,San Fernando,Metalmecánica,Metalmecánica
 99-00000742-2,Frigorífico Fortaleza S.A.S.,Luján,Alimentos,Alimentos
-99-00000991-1,Panificados Alamedas S.A.,Localidad,Alimentos,Alimentos
+99-00000991-1,Panificados Alamedas S.A.,,Alimentos,Alimentos
 99-00000885-5,Confecciones Marvento e Hijos S.R.L.,Luján,Textil,Textil
 99-00000368-8,Talleres Riomar S.A.,Luján,Metalmecánica,Metalmecánica
 99-00000011-1,Plásticos Ribera Alta S.A.S.,Luján,Química,Química
-99-00000036-6,Lácteos Valdemora S.R.L.,Localidad,Alimentos,Alimentos
+99-00000036-6,Lácteos Valdemora S.R.L.,,Alimentos,Alimentos
 99-00000402-2,Confecciones Atalaya S.A.S.,Luján,Textil,Textil
 99-00000777-7,Alimentos Orvalia S.A.,El Palomar,Alimentos,Alimentos
 99-00000669-9,Servicios Corvalis S.A.S.,San Isidro,Servicios,Servicios

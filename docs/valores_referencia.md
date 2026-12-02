@@ -7,8 +7,8 @@ de la AT o del asesor según cada métrica. Donde dice 0 o "(vacío)", Power BI 
 | Medida | Todo el período | Año 2023 | Marzo 2024 | Año 2023, región Pampa | Año 2023, regiones Centro y NOA | Marzo 2024, región Buenos Aires |
 | --- | --- | --- | --- | --- | --- | --- |
 | Horas de visita | 22,200.25 | 4,767.83 | 489 | 402.50 | 2,407.50 | 168.25 |
-| Horas A1P0 | 6,110.75 | 1,155.75 | 76.25 | 183.25 | 666.25 | 35.50 |
-| Horas A1P1 | 13,073.50 | 3,092.33 | 382 | 207 | 1,291.50 | 131.75 |
+| Horas A1P0 | 6,116.25 | 1,155.75 | 76.25 | 183.25 | 666.25 | 35.50 |
+| Horas A1P1 | 13,068 | 3,092.33 | 382 | 207 | 1,291.50 | 131.75 |
 | Horas A0P1 | 1,919.50 | 425 | 6.25 | 9.75 | 396.75 | 1 |
 | Horas A0P0 | 1,096.50 | 94.75 | 24.50 | 2.50 | 53 | 0 |
 | Visitas | 9,029 | 2,155 | 211 | 221 | 934 | 66 |

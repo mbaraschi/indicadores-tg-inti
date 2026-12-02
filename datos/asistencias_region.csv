@@ -117,7 +117,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 211,Diagnóstico,199,99-00001319-9,2021-01-05,2021-03-22,11,Tecnologías de Gestión,Buenos Aires,Internacional,Metalúrgica Aurelia e Hijos S.R.L.,La Tablada,Metalúrgica
 311,Diagnóstico,199,99-00001484-4,2020-12-17,2021-03-03,11,Tecnologías de Gestión,Buenos Aires,Internacional,Grupo Calandra S.A.S.,Vicente López,Otro
 711,Implementación,,99-00000612-2,2021-01-22,2021-01-22,11,Tecnologías de Gestión,Buenos Aires,,Industrias Tramonte S.A.,Villa del Parque,Automotriz
-411,Relevamiento,190,99-00000344-4,2021-01-14,2021-01-14,11,Tecnologías de Gestión,Buenos Aires,Nacional,Conservas Aurelia Coop. Ltda.,Localidad,Alimentos
+411,Relevamiento,190,99-00000344-4,2021-01-14,2021-01-14,11,Tecnologías de Gestión,Buenos Aires,Nacional,Conservas Aurelia Coop. Ltda.,,Alimentos
 511,Relevamiento,190,99-00000745-5,2021-01-14,2021-01-14,11,Tecnologías de Gestión,Buenos Aires,Nacional,Confecciones Mirador Coop. Ltda.,Exaltación de la Cruz,Calzado
 811,Implementación,390,99-00000669-9,2020-12-17,2021-05-12,11,Tecnologías de Gestión,Buenos Aires,Nacional,Servicios Corvalis S.A.S.,San Isidro,Servicios
 911,Relevamiento,111,99-00001204-4,2020-09-10,2021-05-31,11,Tecnologías de Gestión,Buenos Aires,Local,Alimentos Viñaluz S.A.,Capital,Alimentos
@@ -156,12 +156,12 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 242,Implementación,142,99-00000716-6,2020-09-16,2021-06-23,42,Corrientes,NEA,Local,Matricería Sierra Clara S.A.S.,Corrientes Capital,Metalúrgica
 1911,Diagnóstico,190,99-00000402-2,2021-02-15,2021-02-15,11,Tecnologías de Gestión,Buenos Aires,Nacional,Confecciones Atalaya S.A.S.,Luján,Textil
 2011,Diagnóstico,190,99-00000368-8,2021-02-15,2021-02-15,11,Tecnologías de Gestión,Buenos Aires,Nacional,Talleres Riomar S.A.,Luján,Metalmecánica
-2111,Diagnóstico,190,99-00000991-1,2021-02-15,2021-02-15,11,Tecnologías de Gestión,Buenos Aires,Nacional,Panificados Alamedas S.A.,Localidad,Alimentos
+2111,Diagnóstico,190,99-00000991-1,2021-02-15,2021-02-15,11,Tecnologías de Gestión,Buenos Aires,Nacional,Panificados Alamedas S.A.,,Alimentos
 2211,Diagnóstico,190,99-00000745-5,2021-02-17,2021-02-17,11,Tecnologías de Gestión,Buenos Aires,Nacional,Confecciones Mirador Coop. Ltda.,Exaltación de la Cruz,Calzado
 2311,Diagnóstico,190,99-00000777-7,2021-02-17,2021-02-17,11,Tecnologías de Gestión,Buenos Aires,Nacional,Alimentos Orvalia S.A.,El Palomar,Alimentos
 2411,Diagnóstico,190,99-00000828-8,2021-02-17,2021-02-17,11,Tecnologías de Gestión,Buenos Aires,Nacional,Talleres Altoverde e Hijos S.R.L.,San Fernando,Metalmecánica
-2511,Diagnóstico,190,99-00000344-4,2021-02-18,2021-02-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Conservas Aurelia Coop. Ltda.,Localidad,Alimentos
-2611,Diagnóstico,190,99-00000036-6,2021-02-18,2021-02-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Lácteos Valdemora S.R.L.,Localidad,Alimentos
+2511,Diagnóstico,190,99-00000344-4,2021-02-18,2021-02-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Conservas Aurelia Coop. Ltda.,,Alimentos
+2611,Diagnóstico,190,99-00000036-6,2021-02-18,2021-02-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Lácteos Valdemora S.R.L.,,Alimentos
 13254,Diagnóstico,490,99-00001170-0,2021-01-27,2021-04-02,54,Tandil,Pampa,Nacional,Matricería Fortaleza Coop. Ltda.,Olavarría,Maquinaria
 13354,Diagnóstico,490,99-00000879-9,2021-01-26,2021-03-10,54,Tandil,Pampa,Nacional,Confecciones Ventisca S.A.S.,Olavarría,Textil
 244,Implementación,,99-00001375-5,2020-06-09,2021-03-29,44,Misiones,NEA,,Aserradero Vientosur e Hijos S.R.L.,El Dorado,Madera y muebles
@@ -594,12 +594,12 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 2033,Diagnóstico,,99-00001032-2,2021-05-20,2021-06-27,33,San Juan,Cuyo,,Plásticos Vantera Coop. Ltda.,SAN LUIS,Plástica
 5811,Implementación,290,99-00001495-5,2021-05-06,2021-10-01,11,Tecnologías de Gestión,Buenos Aires,Nacional,Talleres Atalaya S.A.,2021-01-31,Metalúrgica
 5911,Implementación,290,99-00000664-4,2021-05-05,2021-05-05,11,Tecnologías de Gestión,Buenos Aires,Nacional,Grupo Ferralia e Hijos S.R.L.,Capital,Automotriz
-6011,Implementación,190,99-00000344-4,2021-03-12,2021-10-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Conservas Aurelia Coop. Ltda.,Localidad,Alimentos
+6011,Implementación,190,99-00000344-4,2021-03-12,2021-10-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Conservas Aurelia Coop. Ltda.,,Alimentos
 6111,Implementación,190,99-00000745-5,2021-03-12,2021-10-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Confecciones Mirador Coop. Ltda.,Exaltación de la Cruz,Calzado
 6211,Implementación,190,99-00000777-7,2021-03-12,2021-10-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Alimentos Orvalia S.A.,El Palomar,Alimentos
 6311,Implementación,190,99-00000402-2,2021-03-12,2021-10-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Confecciones Atalaya S.A.S.,Luján,Textil
 6411,Implementación,190,99-00000368-8,2021-03-12,2021-10-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Talleres Riomar S.A.,Luján,Metalmecánica
-6511,Implementación,190,99-00000991-1,2021-03-12,2021-10-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Panificados Alamedas S.A.,Localidad,Alimentos
+6511,Implementación,190,99-00000991-1,2021-03-12,2021-10-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Panificados Alamedas S.A.,,Alimentos
 6611,Implementación,190,99-00000197-7,2021-03-12,2021-10-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Matricería Valdemora S.A.S.,Caseros,Metalmecánica
 4572,Diagnóstico,472,99-00000768-8,2021-05-13,2021-06-01,72,Patagonia Norte,Patagonia,Local,Servicios Ferralia S.R.L.,Vista Alegre,Servicios
 4672,Diagnóstico,490,99-00000693-3,2021-04-09,2021-05-27,72,Patagonia Norte,Patagonia,Nacional,Fundición Orvalia S.R.L.,Neuquén,Metalmecánica

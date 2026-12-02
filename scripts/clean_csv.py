@@ -32,6 +32,19 @@ def fix_value(name, head, rows, key, keyval, col, new, why):
             row[c] = new
 
 
+# 0. Celdas que contienen el nombre de su propia columna (encabezado pegado como dato) -> vacías
+for name in sorted(f for f in os.listdir(D) if f.endswith(".csv")):
+    h, rows = load(name)
+    n = 0
+    for row in rows:
+        for i, col in enumerate(h):
+            if row[i] == col:
+                log.append(f"{name}: {h[0]}={row[0]} {col} '{row[i]}' -> '' (encabezado cargado como dato)")
+                row[i] = ""
+                n += 1
+    if n:
+        save(name, h, rows)
+
 # 1. Visitas
 h, rows = load("visitas.csv")
 fix_value("visitas.csv", h, rows, "ID_Visita", "7923", "ID_Asistencia", "",

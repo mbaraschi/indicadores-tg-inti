@@ -142,7 +142,7 @@ Correcciones aplicadas a los CSV (script [`scripts/clean_csv.py`](../scripts/cle
 
 | Archivo | Problema | Corrección |
 | --- | --- | --- |
-| `visitas.csv` | Visita 7923: `ID_Asistencia` contenía el texto del encabezado | Vacío (sin AT) |
+| Varios | 12 celdas con el nombre de su columna en lugar de un dato (por ejemplo `ID_Asistencia` o `ID_Proyecto` en tres visitas, `Localidad` en tres clientes) | Vacías |
 | `visitas.csv` | Visita 35221: hora de inicio cargada como el número 9 | `09:00` |
 | `modulos.csv` | Módulo 1842: fecha con año 2111 | 2021 (la capacitación terminó ese día) |
 | `modulos.csv` | 7 módulos con una fecha cargada en `Hora inicio` | Hora vacía: sus horas no se cuentan |
