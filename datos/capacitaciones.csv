@@ -253,7 +253,7 @@ ID_Capacitación,Tipo,ID_Proyecto,Título,Asistentes,Empresas,Fecha inicio,Fecha
 13654,Taller,590,Kaizen – Capacitación 13654,20,9,2021-08-04,2021-11-12
 13754,Taller,590,Kaizen – Capacitación 13754,19,11,2021-08-04,2021-11-12
 823,Curso,,Capacitación – Capacitación 823,9,9,2021-08-24,2021-08-24
-922,Taller,499,Capacitación – Capacitación 922,29,13,14:00,16:00
+922,Taller,499,Capacitación – Capacitación 922,29,13,,
 1224,Curso,324,Calidad – Capacitación 1224,19,13,2021-08-25,2020-08-25
 1311,Curso,,Tecnologías de Gestión – Capacitación 1311,20,9,2021-09-01,2021-09-24
 2163,Taller,,Capacitación – Capacitación 2163,21,1,2021-09-02,2021-09-02
@@ -315,7 +315,7 @@ ID_Capacitación,Tipo,ID_Proyecto,Título,Asistentes,Empresas,Fecha inicio,Fecha
 1322,Taller,,Capacitación – Capacitación 1322,26,23,2021-10-19,2021-10-19
 1522,Curso,222,Capacitación – Capacitación 1522,48,36,2021-11-09,2021-11-09
 14053,Curso,,Calidad – Capacitación 14053,14,6,2021-11-23,2021-11-30
-14153,Seminario,199,Capacitación – Capacitación 14153,49,34,17:00,19:00
+14153,Seminario,199,Capacitación – Capacitación 14153,49,34,,
 471,Taller,,Capacitación – Capacitación 471,50,27,2021-11-05,2021-11-05
 571,Curso,,Capacitación – Capacitación 571,19,15,2021-10-28,2021-10-28
 671,Curso,,Capacitación – Capacitación 671,23,16,2021-10-29,2021-10-29
@@ -324,7 +324,7 @@ ID_Capacitación,Tipo,ID_Proyecto,Título,Asistentes,Empresas,Fecha inicio,Fecha
 14154,Seminario,590,Kaizen – Capacitación 14154,98,32,2021-11-24,2021-11-24
 1051,Taller,,Capacitación – Capacitación 1051,28,14,2021-11-19,2021-11-19
 1712,Seminario,199,Kaizen – Capacitación 1712,87,22,2021-11-09,2021-11-09
-1622,Curso,422,Capacitación – Capacitación 1622,20,3,09:00,12:00
+1622,Curso,422,Capacitación – Capacitación 1622,20,3,,
 1722,Curso,422,Capacitación – Capacitación 1722,22,3,2021-11-03,2021-11-03
 1822,Curso,422,Capacitación – Capacitación 1822,21,3,2014-11-02,2014-11-02
 1922,Curso,422,Capacitación – Capacitación 1922,20,3,2021-11-04,2021-11-04

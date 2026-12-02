@@ -91,12 +91,16 @@ publicarse. **Ninguna cifra de este repositorio representa valores reales de INT
   capacitación e I+D, temas de capacitación, localidades y rubros.
 - **Limpieza:** una fila por identificador (si un registro fue cargado dos veces con valores
   distintos se conserva la versión más reciente) y se descartaron visitas con fechas imposibles.
+  Los errores de carga que quedaban (fechas en columnas de hora, años mal tipeados, filas repetidas)
+  se corrigieron con [`scripts/clean_csv.py`](scripts/clean_csv.py) y están listados en
+  [calidad de datos](docs/diccionario_de_datos.md#calidad-de-datos).
 
 ## Estructura del repositorio
 
 ```
 datos/        datos anonimizados (CSV)
-docs/         diccionario de datos y definición de métricas
+docs/         diccionario de datos, definición de métricas y valores de referencia
+scripts/      limpieza de datos y cálculo de referencia de las métricas (Python)
 powerbi/      proyecto Power BI (PBIP) – próximamente
 evidence/     tablero en Evidence – próximamente
 ```

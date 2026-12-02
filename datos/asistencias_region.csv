@@ -191,7 +191,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 1242,Implementación,342,99-00000678-8,2021-02-09,2021-11-28,42,Corrientes,NEA,Local,Frigorífico Algarrobal S.R.L.,Corrientes,Alimentos
 3011,Diagnóstico,290,99-00000106-6,2021-02-24,2021-04-12,11,Tecnologías de Gestión,Buenos Aires,Nacional,Manufacturas Quebrachal Coop. Ltda.,Capital,Electrónica
 3111,Diagnóstico,290,99-00000396-6,2021-02-24,2021-04-13,11,Tecnologías de Gestión,Buenos Aires,Nacional,Fundición Ventisca e Hijos S.R.L.,Ezeiza,Metalmecánica
-3211,Diagnóstico,290,99-00001495-5,2021-02-24,2021-05-06,11,Tecnologías de Gestión,Buenos Aires,Nacional,Talleres Atalaya S.A.,43499,Metalúrgica
+3211,Diagnóstico,290,99-00001495-5,2021-02-24,2021-05-06,11,Tecnologías de Gestión,Buenos Aires,Nacional,Talleres Atalaya S.A.,2021-01-31,Metalúrgica
 143,Implementación,,99-00000678-8,2020-09-15,2020-12-31,43,Formosa,NEA,,Frigorífico Algarrobal S.R.L.,Corrientes,Alimentos
 243,Implementación,,99-00000157-7,2020-09-15,2021-11-30,43,Formosa,NEA,,Aserradero Mirador e Hijos S.R.L.,Corrientes ,Madera y muebles
 3311,Diagnóstico,290,99-00001461-1,2021-02-25,2021-04-23,11,Tecnologías de Gestión,Buenos Aires,Nacional,Tecnologías Quintela S.A.S.,Capital,Otro
@@ -349,7 +349,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 2872,Implementación,472,99-00001333-3,2020-07-29,2021-04-01,72,Patagonia Norte,Patagonia,Local,Metalúrgica Nordelia S.R.L.,Cipolletti,Metalúrgica
 2972,Relevamiento,490,99-00001528-8,2021-02-23,2021-03-12,72,Patagonia Norte,Patagonia,Nacional,Construcciones Tormenta S.A.,Neuquén,Construcción
 13954,Diagnóstico,,99-00000590-0,2021-03-22,2021-05-18,54,Tandil,Pampa,,Tecnologías Aurelia S.A.,Bahía Blanca,Otro
-221,Implementación,390,99-00000141-1,2019-08-12,2021-02-23,21,Cordoba,Centro,Nacional,Química Mirador Coop. Ltda.,Córdoba,Otro
+221,Implementación,390,99-00000141-1,2019-08-12,2021-02-23,21,Cordoba,Centro,Nacional,Química Mirador Coop. Ltda.,Córdoba,Plástico
 321,Diagnóstico,,99-00001314-4,2021-02-22,2021-02-22,21,Cordoba,Centro,,Productos Nogalia Coop. Ltda.,Córdoba,Otro
 1733,Diagnóstico,,99-00000515-5,2021-03-30,2021-05-15,33,San Juan,Cuyo,,Matricería Altoverde S.A.S.,San Juan,Metalúrgica
 944,Diagnóstico,,99-00000899-9,2021-03-26,2021-03-29,44,Misiones,NEA,,Panificados Tunal S.A.,Posadas,Alimentos
@@ -592,7 +592,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 3541,Diagnóstico,241,99-00000675-5,2021-05-31,2021-06-01,41,Chaco,NEA,Local,Metalmecánica Albora S.R.L.,Resistencia,Maquinaria
 3641,Implementación,241,99-00000776-6,2021-05-04,2021-07-28,41,Chaco,NEA,Local,Premoldeados Aurelia S.R.L.,Resistencia,Construcción
 2033,Diagnóstico,,99-00001032-2,2021-05-20,2021-06-27,33,San Juan,Cuyo,,Plásticos Vantera Coop. Ltda.,SAN LUIS,Plástica
-5811,Implementación,290,99-00001495-5,2021-05-06,2021-10-01,11,Tecnologías de Gestión,Buenos Aires,Nacional,Talleres Atalaya S.A.,43499,Metalúrgica
+5811,Implementación,290,99-00001495-5,2021-05-06,2021-10-01,11,Tecnologías de Gestión,Buenos Aires,Nacional,Talleres Atalaya S.A.,2021-01-31,Metalúrgica
 5911,Implementación,290,99-00000664-4,2021-05-05,2021-05-05,11,Tecnologías de Gestión,Buenos Aires,Nacional,Grupo Ferralia e Hijos S.R.L.,Capital,Automotriz
 6011,Implementación,190,99-00000344-4,2021-03-12,2021-10-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Conservas Aurelia Coop. Ltda.,Localidad,Alimentos
 6111,Implementación,190,99-00000745-5,2021-03-12,2021-10-18,11,Tecnologías de Gestión,Buenos Aires,Nacional,Confecciones Mirador Coop. Ltda.,Exaltación de la Cruz,Calzado
@@ -734,9 +734,9 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 4151,Implementación,,99-00000348-8,2021-06-09,2022-03-14,51,La Pampa,Pampa,,Soluciones Piedramora S.A.S.,Santa Rosa,Servicios
 2663,Implementación,,99-00000365-5,2021-07-29,2021-12-17,63,Salta,NOA,,Consultora Gaviota S.R.L.,Salta,Servicios
 1464,Diagnóstico,,99-00001431-1,2021-07-13,2021-07-20,64,Santiago del Estero,NOA,,Frigorífico Brioza S.A.S.,Santiago del Estero,Alimentos
-5722,Implementación,,99-00000755-5,2021-07-28,204-03-28,22,Entre Ríos,Centro,,Aberturas Valdemora S.R.L.,Federación,Madera y muebles
+5722,Implementación,,99-00000755-5,2021-07-28,2022-03-29,22,Entre Ríos,Centro,,Aberturas Valdemora S.R.L.,Federación,Madera y muebles
 5822,Diagnóstico,,99-00000755-5,2021-05-19,2021-06-11,22,Entre Ríos,Centro,,Aberturas Valdemora S.R.L.,Federación,Madera y muebles
-5922,Implementación,,99-00000797-7,2021-07-01,204-03-28,22,Entre Ríos,Centro,,Maderera Riomar S.A.S.,Federación,Madera y muebles
+5922,Implementación,,99-00000797-7,2021-07-01,2022-03-29,22,Entre Ríos,Centro,,Maderera Riomar S.A.S.,Federación,Madera y muebles
 2763,Implementación,,99-00000282-2,2021-05-05,2021-10-07,63,Salta,NOA,,Plásticos Mirador e Hijos S.R.L.,Salta,Química
 1632,Diagnóstico,132,99-00000621-1,2020-10-29,2021-08-03,32,Mendoza,Cuyo,Local,Metalmecánica Atalaya S.A.,Guaymallén,Metalmecánica
 14954,Implementación,490,99-00000228-8,2021-08-09,2022-01-30,54,Tandil,Pampa,Nacional,Grupo Tormenta Coop. Ltda.,Tandil,Electrónica
@@ -775,7 +775,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 1012,Implementación,190,99-00000221-1,2021-02-10,2021-05-12,12,La Plata,Buenos Aires,Nacional,Estructuras Valdemora S.R.L.,La Plata,Construcción
 1112,Implementación,190,99-00001304-4,2021-02-10,2021-05-12,12,La Plata,Buenos Aires,Nacional,Matricería Alamedas Coop. Ltda.,Berisso,Metalúrgica
 1212,Implementación,212,99-00000167-7,2021-06-29,2021-12-01,12,La Plata,Buenos Aires,Local,Textil Ribera Alta S.A.,Capital Federal,Calzado
-1312,Implementación,212,99-00000602-2,2021-06-29,2021-12-01,12,La Plata,Buenos Aires,Local,Productos Dunamar e Hijos S.R.L.,,
+1312,Implementación,212,99-00000602-2,2021-06-29,2021-12-01,12,La Plata,Buenos Aires,Local,,,
 1412,Implementación,212,99-00001140-0,2021-06-29,2021-12-01,12,La Plata,Buenos Aires,Local,Textil Tunal e Hijos S.R.L.,Capital Federal,Calzado
 1512,Implementación,212,99-00000809-9,2021-06-29,2021-12-01,12,La Plata,Buenos Aires,Local,Hilandería Gaviota e Hijos S.R.L.,Capital Federal,Calzado
 1612,Implementación,212,99-00001462-2,2021-06-29,2021-12-01,12,La Plata,Buenos Aires,Local,Confecciones Nuevo Sol e Hijos S.R.L.,Capital Federal,Calzado
@@ -872,7 +872,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 5123,Diagnóstico,,99-00000467-7,2021-08-18,2021-08-18,23,Rafaela-Reconquista-Santa Fe,Centro,,Alimentos Llanura S.A.,Reconquista,Alimentos
 5223,Diagnóstico,,99-00000534-4,2021-09-03,2021-11-24,23,Rafaela-Reconquista-Santa Fe,Centro,,Muebles Brisamar e Hijos S.R.L.,Avellaneda,Madera y muebles
 5641,Implementación,341,99-00000685-5,2021-08-25,2021-11-23,41,Chaco,NEA,Local,Soluciones Tormenta S.A.S.,Resistencia,Servicios
-6022,Implementación,490,99-00000878-8,2021-07-30,204-03-28,22,Entre Ríos,Centro,Nacional,Conservas Albora S.A.,Chajarí,Alimentos
+6022,Implementación,490,99-00000878-8,2021-07-30,2022-03-29,22,Entre Ríos,Centro,Nacional,Conservas Albora S.A.,Chajarí,Alimentos
 6122,Implementación,,99-00000587-7,2021-07-02,2021-09-08,22,Entre Ríos,Centro,,Maderera Lumbrera e Hijos S.R.L.,Chajarí,Madera y muebles
 3943,Diagnóstico,,99-00001145-5,2021-09-24,2021-10-11,43,Formosa,NEA,,Hilandería Albora S.R.L.,Formosa,Calzado
 1832,Diagnóstico,132,99-00000589-9,2021-08-04,,32,Mendoza,Cuyo,Local,Consultora Ceibal S.A.,Luján De Cuyo,Servicios
@@ -1022,14 +1022,14 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 2864,Diagnóstico,,99-00000511-1,2022-02-02,2022-02-15,64,Santiago del Estero,NOA,,Industrias Fortaleza Coop. Ltda.,Santiago del Estero,Otro
 2034,Implementación,,99-00000864-4,2022-01-29,,34,San Luis,Cuyo,,Polímeros Altoverde S.A.S.,San Luis ,Plástico
 2134,Implementación,,99-00000613-3,2021-12-29,,34,San Luis,Cuyo,,Talleres Arenal Sur e Hijos S.R.L.,SAN LUIS,Metalmecánica
-2964,Diagnóstico,,99-00001113-3,2021-12-31,2022-02-09,64,Santiago del Estero,NOA,,Productos Selvana e Hijos S.R.L.,La Banda,Otro
+2964,Diagnóstico,,99-00001113-3,2021-12-31,2022-02-09,64,Santiago del Estero,NOA,,Productos Selvana e Hijos S.R.L.,Santiago del Estero,Otro
 3064,Diagnóstico,,99-00000317-7,2022-02-07,2022-02-24,64,Santiago del Estero,NOA,,Consultora Duranza S.A.,Santiago del Estero,Logística
 2432,Diagnóstico,,99-00000025-5,2022-01-02,2022-02-11,32,Mendoza,Cuyo,,Consultora Nogalia S.R.L.,Luján De Cuyo,Servicios
 2234,Implementación,,99-00001265-5,2022-01-29,,34,San Luis,Cuyo,,Hilandería Sierra Clara Coop. Ltda.,SAN LUIS ,Textil
 3164,Diagnóstico,,99-00000425-5,2022-02-11,2022-02-25,64,Santiago del Estero,NOA,,Agroindustrias Corvalis S.A.,Santiago del Estero,Agroindustria
 4851,Diagnóstico,,99-00000990-0,2022-02-16,2022-03-31,51,La Pampa,Pampa,,Frigorífico Aromo Dorado S.A.S.,Santa Rosa,Alimentos
 4951,Implementación,,99-00000004-4,2022-02-10,2022-11-20,51,La Pampa,Pampa,,Panificados Quintela e Hijos S.R.L.,Vicente López,Alimentos
-3264,Implementación,,99-00001113-3,2022-02-14,2022-06-08,64,Santiago del Estero,NOA,,Productos Selvana e Hijos S.R.L.,La Banda,Otro
+3264,Implementación,,99-00001113-3,2022-02-14,2022-06-08,64,Santiago del Estero,NOA,,Productos Selvana e Hijos S.R.L.,Santiago del Estero,Otro
 2833,Diagnóstico,133,99-00001215-5,2022-02-16,2022-05-13,33,San Juan,Cuyo,Local,Manufacturas Calandra Coop. Ltda.,San Juan,TIC
 2933,Diagnóstico,133,99-00000381-1,2022-02-04,2022-02-23,33,San Juan,Cuyo,Local,Hilandería Atalaya S.R.L.,San Juan,Textil
 3033,Diagnóstico,133,99-00000144-4,2022-02-18,2022-05-15,33,San Juan,Cuyo,Local,Conservas Piedramora S.A.S.,San Juan,Alimentos
@@ -1141,7 +1141,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 3433,Implementación,133,99-00001080-0,2022-09-23,,33,San Juan,Cuyo,Local,Hilandería Estrella Austral Coop. Ltda.,San Juan,Textil
 3533,Implementación,133,99-00000144-4,2022-05-16,,33,San Juan,Cuyo,Local,Conservas Piedramora S.A.S.,San Juan,Alimentos
 6621,Diagnóstico,721,99-00001226-6,2022-11-09,2022-12-28,21,Cordoba,Centro,Local,Polímeros Hornero e Hijos S.R.L.,Córdoba,Química
-6721,Diagnóstico,721,99-00000141-1,2022-11-09,2022-12-28,21,Cordoba,Centro,Local,Química Mirador Coop. Ltda.,Córdoba,Otro
+6721,Diagnóstico,721,99-00000141-1,2022-11-09,2022-12-28,21,Cordoba,Centro,Local,Química Mirador Coop. Ltda.,Córdoba,Plástico
 5971,Relevamiento,571,99-00000994-4,2022-10-13,2022-11-08,71,Patagonia Sur,Patagonia,Local,Tecnologías Viñaluz S.R.L.,Río Grande,Electrónica
 6071,Implementación,571,99-00000994-4,2022-11-12,2022-12-13,71,Patagonia Sur,Patagonia,Local,Tecnologías Viñaluz S.R.L.,Río Grande,Electrónica
 6171,Diagnóstico,,99-00001136-6,2022-09-01,2022-11-14,71,Patagonia Sur,Patagonia,,Metalúrgica Ventisca S.A.,Trelew,Metalúrgica
@@ -1265,7 +1265,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 5044,Implementación,544,99-00001375-5,2022-10-30,2023-08-28,44,Misiones,NEA,Local,Aserradero Vientosur e Hijos S.R.L.,El Dorado,Madera y muebles
 5144,Implementación,544,99-00000006-6,2022-10-30,2023-08-28,44,Misiones,NEA,Local,Manufacturas Cielomar Coop. Ltda.,Posadas,Electrónica
 5244,Implementación,544,99-00000776-6,2022-10-30,2023-08-28,44,Misiones,NEA,Local,Premoldeados Aurelia S.R.L.,Resistencia,Construcción
-5344,Implementación,544,99-00000006-6,2022-01-29,2023-02-03,44,Misiones,NEA,Local,Manufacturas Cielomar Coop. Ltda.,Posadas,Electrónica
+5344,Implementación,544,99-00000006-6,2022-01-29,,44,Misiones,NEA,Local,Manufacturas Cielomar Coop. Ltda.,Posadas,Electrónica
 5444,Implementación,690,99-00000006-6,2022-01-29,,44,Misiones,NEA,Nacional,Manufacturas Cielomar Coop. Ltda.,Posadas,Electrónica
 4242,Diagnóstico,542,99-00000776-6,2022-10-26,2022-10-31,42,Corrientes,NEA,Local,Premoldeados Aurelia S.R.L.,Resistencia,Construcción
 4342,Implementación,542,99-00000776-6,2022-11-03,2023-07-15,42,Corrientes,NEA,Local,Premoldeados Aurelia S.R.L.,Resistencia,Construcción
@@ -1334,7 +1334,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 6841,Diagnóstico,544,99-00000776-6,2022-10-26,2022-10-31,41,Chaco,NEA,Local,Premoldeados Aurelia S.R.L.,Resistencia,Construcción
 6941,Implementación,544,99-00000776-6,2022-11-03,,41,Chaco,NEA,Local,Premoldeados Aurelia S.R.L.,Resistencia,Construcción
 7041,Diagnóstico,541,99-00000757-7,2022-11-11,,41,Chaco,NEA,Local,Servicios Corvalis e Hijos S.R.L.,Resistencia,Servicios
-265,Diagnóstico,699,99-00001039-9,2022-11-29,2022-12-08,65,Tucumán,NOA,Internacional,Alimentos Estrella Austral S.A.S.,San Miguel de Tucumán,Alimentos
+265,Implementación,699,99-00001039-9,2023-02-28,,65,Tucumán,NOA,Internacional,Alimentos Estrella Austral S.A.S.,San Miguel de Tucumán,Alimentos
 365,Diagnóstico,699,99-00000320-0,2023-01-04,2023-01-11,65,Tucumán,NOA,Internacional,Aberturas Lumbrera e Hijos S.R.L.,San Miguel de Tucumán,Madera y muebles
 465,Implementación,699,99-00000320-0,2023-03-22,,65,Tucumán,NOA,Internacional,Aberturas Lumbrera e Hijos S.R.L.,San Miguel de Tucumán,Madera y muebles
 5163,Diagnóstico,,99-00000431-1,2023-03-06,2023-03-08,63,Salta,NOA,,Industrias Peñaclara S.R.L.,Salta,Otro
@@ -1360,7 +1360,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 6671,Implementación,690,99-00001136-6,2023-04-13,2023-09-29,71,Patagonia Sur,Patagonia,Nacional,Metalúrgica Ventisca S.A.,Trelew,Metalúrgica
 9021,Diagnóstico,721,99-00000729-9,2023-05-03,2023-05-19,21,Cordoba,Centro,Local,Grupo Vantera e Hijos S.R.L.,Marcos Juárez,Elaboración de productos de lona para contención de fluidos.
 161,Diagnóstico,690,99-00000295-5,2023-04-29,,61,Catamarca,NOA,Nacional,Confecciones Llanura S.A.S.,S.F.V de Catamarca,Textil
-261,Implementación,,99-00000889-9,2022-11-13,,61,Catamarca,NOA,,Hilandería Arenal Sur S.R.L.,S.F.V de Catamarca,Textil
+261,Implementación,,99-00000889-9,2022-11-13,,61,Catamarca,NOA,,Hilandería Arenal Sur S.R.L.,Valle Viejo,Textil
 361,Implementación,699,99-00000113-3,2023-08-30,,61,Catamarca,NOA,Internacional,Manufacturas Viñaluz e Hijos S.R.L.,S.F.V de Catamarca,Otro
 461,Implementación,,99-00001009-9,2022-11-29,,61,Catamarca,NOA,,Lácteos Solvara e Hijos S.R.L.,Frías,Alimentos
 2262,Relevamiento,890,99-00000883-3,2023-02-23,,62,Jujuy,NOA,Nacional,Panificados Vientosur S.A.S.,San Salvador,Alimentos
@@ -1673,7 +1673,7 @@ ID_Asistencia,Tipo,ID_Proyecto,Cliente,Fecha inicio,Fecha fin,ID_Nodo,Nodo,Regio
 7451,Implementación,1690,99-00000222-2,2024-02-12,2024-07-22,51,La Pampa,Pampa,Nacional,Agroindustrias Orvalia S.R.L.,Darregueira,Agroindustria
 7551,Implementación,1690,99-00001501-1,2024-02-12,2024-07-22,51,La Pampa,Pampa,Nacional,Construcciones Pehuén S.A.,Santa Rosa,Construcción
 7651,Implementación,1690,99-00001523-3,2024-02-12,2024-02-12,51,La Pampa,Pampa,Nacional,Premoldeados Viñaluz e Hijos S.R.L.,Gral. Pico,Construcción
-7751,Implementación,1690,99-00001501-1,2024-02-12,2024-07-22,51,La Pampa,Pampa,Nacional,Construcciones Pehuén S.A.,Santa Rosa,Construcción
+7751,Implementación,1690,99-00001523-3,2024-02-12,2023-12-27,51,La Pampa,Pampa,Nacional,Premoldeados Viñaluz e Hijos S.R.L.,Gral. Pico,Construcción
 6364,Implementación,1690,99-00000149-9,2024-02-15,2024-07-15,64,Santiago del Estero,NOA,Nacional,Semillas Aurelia Coop. Ltda.,Santiago del Estero,Agroindustria
 6464,Implementación,1690,99-00000287-7,2024-02-16,2024-07-15,64,Santiago del Estero,NOA,Nacional,Conservas Vientosur e Hijos S.R.L.,Santiago del Estero,Alimentos
 3162,Diagnóstico,1690,99-00000098-8,2024-01-08,2024-01-17,62,Jujuy,NOA,Nacional,Metalúrgica Solvara Coop. Ltda.,Palpalá,Metalúrgica

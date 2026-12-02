@@ -64,6 +64,46 @@ for name in ("asistencias.csv", "asistencias_region.csv"):
               "año mal tipeado; sus visitas son de marzo de 2021")
     save(name, h, rows)
 
+# 3b. asistencias_region.csv repite columnas de asistencias.csv con una versión vieja:
+#     se copian los valores de asistencias.csv (la fuente corregida)
+h, rows = load("asistencias.csv")
+base = {row[0]: dict(zip(h, row)) for row in rows}
+h2, rows2 = load("asistencias_region.csv")
+n = 0
+for row in rows2:
+    src = base.get(row[0])
+    if not src:
+        continue
+    for col in ("Tipo", "ID_Proyecto", "Cliente", "Fecha inicio", "Fecha fin"):
+        c = h2.index(col)
+        if row[c] != src[col]:
+            row[c] = src[col]
+            n += 1
+h3, rows3 = load("clientes.csv")
+cli = {row[0]: dict(zip(h3, row)) for row in rows3}
+for row in rows2:
+    c = cli.get(row[h2.index("Cliente")])
+    for col, src in (("Nombre Cliente", "Nombre"), ("Localidad", "Localidad"), ("Rubro", "Rubro")):
+        i = h2.index(col)
+        new = c[src] if c else ""
+        if row[i] != new:
+            row[i] = new
+            n += 1
+if n:
+    log.append(f"asistencias_region.csv: {n} valores alineados con asistencias.csv y clientes.csv")
+save("asistencias_region.csv", h2, rows2)
+
+# 3c. Capacitaciones con horas en lugar de fechas (sin módulos para deducirlas) -> fechas vacías
+DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+h, rows = load("capacitaciones.csv")
+for row in rows:
+    for col in ("Fecha inicio", "Fecha fin"):
+        c = h.index(col)
+        if row[c] and not DATE.match(row[c]):
+            log.append(f"capacitaciones.csv: ID_Capacitación={row[0]} {col} '{row[c]}' -> '' (hora cargada en la columna de fecha)")
+            row[c] = ""
+save("capacitaciones.csv", h, rows)
+
 # 4. Dedicación: un registro por asesor y mes (gana el último cargado)
 h, rows = load("dedicacion.csv")
 seen = {}

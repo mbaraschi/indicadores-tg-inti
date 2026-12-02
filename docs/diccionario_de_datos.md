@@ -147,6 +147,8 @@ Correcciones aplicadas a los CSV (script [`scripts/clean_csv.py`](../scripts/cle
 | `modulos.csv` | Módulo 1842: fecha con año 2111 | 2021 (la capacitación terminó ese día) |
 | `modulos.csv` | 7 módulos con una fecha cargada en `Hora inicio` | Hora vacía: sus horas no se cuentan |
 | `asistencias.csv`, `asistencias_region.csv` | AT 2372: inicio con año 1902 | 2020 (sus visitas son de marzo de 2021) |
+| `capacitaciones.csv` | 3 capacitaciones con horas en las columnas de fecha (sin módulos para deducirlas) | Fechas vacías: no cuentan en ningún período |
+| `asistencias_region.csv` | Columnas repetidas de `asistencias.csv` y `clientes.csv` con valores viejos (por ejemplo, fin con año 204) | Copiadas de `asistencias.csv` y `clientes.csv` |
 | `dedicacion.csv` | 13 asesores × mes repetidos | Queda el último registro cargado |
 | `visitas_asesores.csv`, `modulos_asesores.csv`, `id_asesores.csv` | 198 filas repetidas | Eliminadas |
 
@@ -155,4 +157,5 @@ Problemas que se dejaron como están, porque son parte de los datos de origen, y
 - **Asesores sin registrar:** 28 legajos aparecen en visitas, módulos, I+D o dedicación pero no en `asesores.csv`. El modelo los agrega como "sin registrar", sin nodo ni región. Cuentan en los totales generales, pero no al filtrar por región.
 - **Asesores sin nodo:** 16 asesores de `asesores.csv` no tienen nodo. Mismo tratamiento.
 - **AT inexistentes:** 8 visitas apuntan a una AT que no está en `asistencias.csv`. Cuentan en los totales generales, pero no al filtrar por región.
+- **Fechas invertidas:** 20 AT, 1 proyecto y 3 capacitaciones terminan antes de empezar. No se puede saber cuál de las dos fechas está mal, así que se dejaron como están.
 - **Visitas sin asesor:** 2 visitas no tienen asesores cargados. Al filtrar por región solo cuentan si tienen AT.
