@@ -18,14 +18,14 @@ table _Medidas
 			    CALCULATE (
 			        SUM ( Fact_Visitas[Horas] ),
 			        KEEPFILTERS ( ISBLANK ( Fact_Visitas[ID_Asistencia] ) ),
-			        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE ),
+			        CROSSFILTER ( Fact_Visitas[AT_Clave], Dim_Asistencia[ID_Asistencia], NONE ),
 			        USERELATIONSHIP ( Fact_Visitas[ID_Cliente], Dim_Cliente[ID_Cliente] )
 			    )
 			VAR porAsesor =
 			    CALCULATE (
 			        SUM ( Fact_Visitas[Horas] ),
 			        KEEPFILTERS ( ISBLANK ( Fact_Visitas[ID_Asistencia] ) ),
-			        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE ),
+			        CROSSFILTER ( Fact_Visitas[AT_Clave], Dim_Asistencia[ID_Asistencia], NONE ),
 			        USERELATIONSHIP ( Fact_Visitas[ID_Cliente], Dim_Cliente[ID_Cliente] ),
 			        CROSSFILTER ( Bridge_VisitaAsesor[ID_Visita], Fact_Visitas[ID_Visita], BOTH ),
 			        TREATAS ( nodos, Dim_Asesor[ID_Nodo] )
@@ -88,14 +88,14 @@ table _Medidas
 			    CALCULATE (
 			        DISTINCTCOUNT ( Fact_Visitas[ID_Visita] ),
 			        KEEPFILTERS ( ISBLANK ( Fact_Visitas[ID_Asistencia] ) ),
-			        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE ),
+			        CROSSFILTER ( Fact_Visitas[AT_Clave], Dim_Asistencia[ID_Asistencia], NONE ),
 			        USERELATIONSHIP ( Fact_Visitas[ID_Cliente], Dim_Cliente[ID_Cliente] )
 			    )
 			VAR porAsesor =
 			    CALCULATE (
 			        DISTINCTCOUNT ( Fact_Visitas[ID_Visita] ),
 			        KEEPFILTERS ( ISBLANK ( Fact_Visitas[ID_Asistencia] ) ),
-			        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE ),
+			        CROSSFILTER ( Fact_Visitas[AT_Clave], Dim_Asistencia[ID_Asistencia], NONE ),
 			        USERELATIONSHIP ( Fact_Visitas[ID_Cliente], Dim_Cliente[ID_Cliente] ),
 			        CROSSFILTER ( Bridge_VisitaAsesor[ID_Visita], Fact_Visitas[ID_Visita], BOTH ),
 			        TREATAS ( nodos, Dim_Asesor[ID_Nodo] )
@@ -260,18 +260,19 @@ table _Medidas
 
 	/// Métrica 11. Proyectos activos en el período.
 	measure 'Proyectos activos' =
-			-- Con región elegida: proyectos que tienen AT en esa región.
+			-- Con región elegida o con seguridad por filas: solo proyectos que tienen AT visibles
+			-- (VALUES de Dim_Asistencia respeta tanto el filtro de región como la RLS).
 			VAR inicio = MIN ( Dim_Fecha[Fecha] )
 			VAR fin = MAX ( Dim_Fecha[Fecha] )
-			VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+			VAR restringido = ISCROSSFILTERED ( Dim_Nodo ) || [_Acceso restringido]
+			VAR proyectosConAT = VALUES ( Dim_Asistencia[ID_Proyecto] )
 			RETURN
-			    IF (
-			        porRegion,
-			        CALCULATE (
-			            COUNTROWS ( FILTER ( Dim_Proyecto, NOT ISBLANK ( Dim_Proyecto[Fecha inicio] ) && Dim_Proyecto[Fecha inicio] <= fin && ( ISBLANK ( Dim_Proyecto[Fecha fin] ) || Dim_Proyecto[Fecha fin] >= inicio ) ) ),
-			            CROSSFILTER ( Dim_Asistencia[ID_Proyecto], Dim_Proyecto[ID_Proyecto], BOTH )
-			        ),
-			        COUNTROWS ( FILTER ( Dim_Proyecto, NOT ISBLANK ( Dim_Proyecto[Fecha inicio] ) && Dim_Proyecto[Fecha inicio] <= fin && ( ISBLANK ( Dim_Proyecto[Fecha fin] ) || Dim_Proyecto[Fecha fin] >= inicio ) ) )
+			    COUNTROWS (
+			        FILTER (
+			            Dim_Proyecto,
+			            NOT ISBLANK ( Dim_Proyecto[Fecha inicio] ) && Dim_Proyecto[Fecha inicio] <= fin && ( ISBLANK ( Dim_Proyecto[Fecha fin] ) || Dim_Proyecto[Fecha fin] >= inicio )
+			                && ( NOT ( restringido ) || Dim_Proyecto[ID_Proyecto] IN proyectosConAT )
+			        )
 			    )
 		formatString: #,0
 		displayFolder: Asistencias
@@ -379,7 +380,7 @@ table _Medidas
 			VAR enVisitas =
 			    CALCULATETABLE (
 			        VALUES ( Bridge_VisitaAsesor[ID_Asesor] ),
-			        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE )
+			        CROSSFILTER ( Fact_Visitas[AT_Clave], Dim_Asistencia[ID_Asistencia], NONE )
 			    )
 			VAR enModulos = VALUES ( Bridge_ModuloAsesor[ID_Asesor] )
 			VAR enID = VALUES ( Bridge_IDAsesor[ID_Asesor] )
@@ -431,6 +432,14 @@ table _Medidas
 		formatString: 0.00
 		displayFolder: Asesores
 		lineageTag: dad7c07d-82bd-55f7-8f3f-64b8754e88ad
+
+	measure '_Acceso restringido' =
+			-- Verdadero si la seguridad por filas limita al usuario a algunas regiones.
+			-- Sin RLS (o para un usuario con "Todas") la tabla Seguridad incluye "Todas".
+			NOT ( "Todas" IN VALUES ( Seguridad[Región] ) )
+		isHidden
+		displayFolder: Seguridad
+		lineageTag: 4009a34f-68a4-5f13-a742-faa5b26d1616
 
 	measure 'Región seleccionada' =
 			VAR regiones = VALUES ( Dim_Nodo[Región] )

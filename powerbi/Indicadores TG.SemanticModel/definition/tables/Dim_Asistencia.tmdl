@@ -85,8 +85,12 @@ table Dim_Asistencia
 				        {{"ID_Asistencia", Int64.Type}, {"ID_Nodo", Int64.Type}}, "en-US"),
 				    Unido = Table.NestedJoin(Tipos, {"ID_Asistencia"}, Region, {"ID_Asistencia"}, "R", JoinKind.LeftOuter),
 				    ConNodo = Table.ExpandTableColumn(Unido, "R", {"ID_Nodo"}),
-				    Estado = Table.AddColumn(ConNodo, "Abierta", each if [Fecha fin] = null then "Sí" else "No", type text)
+				    Estado = Table.AddColumn(ConNodo, "Abierta", each if [Fecha fin] = null then "Sí" else "No", type text),
+				    // Miembro -1 "Sin AT": las visitas sin AT apuntan acá en lugar de tener la clave vacía.
+				    // Así la seguridad por filas (RLS) no las descarta al filtrar esta dimensión.
+				    SinAT = Table.InsertRows(Estado, 0, {[ID_Asistencia = -1, Tipo = "Sin AT", ID_Proyecto = null, ID_Cliente = null,
+				        #"Fecha inicio" = null, #"Fecha fin" = null, ID_Nodo = null, Abierta = null]})
 				in
-				    Estado
+				    SinAT
 
 	annotation PBI_ResultType = Table

@@ -116,9 +116,13 @@ let
         {m_types([("ID_Asistencia", "int"), ("ID_Nodo", "int")])}, "en-US"),
     Unido = Table.NestedJoin(Tipos, {{"ID_Asistencia"}}, Region, {{"ID_Asistencia"}}, "R", JoinKind.LeftOuter),
     ConNodo = Table.ExpandTableColumn(Unido, "R", {{"ID_Nodo"}}),
-    Estado = Table.AddColumn(ConNodo, "Abierta", each if [Fecha fin] = null then "Sí" else "No", type text)
+    Estado = Table.AddColumn(ConNodo, "Abierta", each if [Fecha fin] = null then "Sí" else "No", type text),
+    // Miembro -1 "Sin AT": las visitas sin AT apuntan acá en lugar de tener la clave vacía.
+    // Así la seguridad por filas (RLS) no las descarta al filtrar esta dimensión.
+    SinAT = Table.InsertRows(Estado, 0, {{[ID_Asistencia = -1, Tipo = "Sin AT", ID_Proyecto = null, ID_Cliente = null,
+        #"Fecha inicio" = null, #"Fecha fin" = null, ID_Nodo = null, Abierta = null]}})
 in
-    Estado
+    SinAT
 """, [("ID_Asistencia", "int", dict(summarize="none")), ("Tipo", "text", {}), ("ID_Proyecto", "int", dict(hidden=True)),
       ("ID_Cliente", "text", dict(hidden=True)), ("Fecha inicio", "date", {}), ("Fecha fin", "date", {}),
       ("ID_Nodo", "int", dict(hidden=True)), ("Abierta", "text", {})])
@@ -136,13 +140,16 @@ let
         if [ID_Asistencia] <> null and [ID_Proyecto] <> null then "AT y proyecto"
         else if [ID_Asistencia] <> null then "Solo AT"
         else if [ID_Proyecto] <> null then "Solo proyecto"
-        else "Sin AT ni proyecto", type text)
+        else "Sin AT ni proyecto", type text),
+    // Clave para la relación con Dim_Asistencia: -1 = visita sin AT
+    Clave = Table.AddColumn(Detalle, "AT_Clave", each if [ID_Asistencia] = null then -1 else [ID_Asistencia], Int64.Type)
 in
-    Detalle
+    Clave
 """, [("ID_Visita", "int", dict(summarize="none")), ("ID_Asistencia", "int", dict(hidden=True)),
       ("ID_Proyecto", "int", dict(hidden=True)), ("ID_Cliente", "text", dict(hidden=True)), ("Fecha", "date", {}),
       ("Hora inicio", "time", {}), ("Hora fin", "time", {}), ("Horas", "num", dict(hidden=True)),
-      ("Tipo de visita", "text", {}), ("Vínculo", "text", {})])
+      ("Tipo de visita", "text", {}), ("Vínculo", "text", {}),
+      ("AT_Clave", "int", dict(hidden=True))])
 
 
 def bridge(name, file, idcol, newid):
@@ -210,6 +217,20 @@ in
 """, [("ID_Asesor", "int", dict(hidden=True)), ("Año", "int", dict(hidden=True)), ("Mes", "int", dict(hidden=True)),
       ("Dedicación", "num", dict(hidden=True)), ("Fecha", "date", dict(hidden=True))], hidden=False)
 
+# Permisos para la seguridad por filas: un usuario puede tener varias regiones; "Todas" = sin restricción.
+# Usuarios de ejemplo (ficticios) para probar con "Ver como" en Power BI Desktop.
+table("Seguridad", """
+let
+    Usuarios = #table(type table [Email = text, Región = text], {
+        {"admin@ejemplo.org", "Todas"},
+        {"pampa@ejemplo.org", "Pampa"},
+        {"centro.noa@ejemplo.org", "Centro"},
+        {"centro.noa@ejemplo.org", "NOA"},
+        {"buenosaires@ejemplo.org", "Buenos Aires"}})
+in
+    Usuarios
+""", [("Email", "text", {}), ("Región", "text", {})], hidden=True)
+
 # Calendario compartido (tabla calculada DAX)
 DIM_FECHA_DAX = """
 VAR Calendario = SELECTCOLUMNS ( CALENDAR ( DATE ( 2012, 1, 1 ), DATE ( 2025, 9, 30 ) ), "Fecha", [Date] )
@@ -249,14 +270,14 @@ VAR todas =
     CALCULATE (
         {expr},
         KEEPFILTERS ( ISBLANK ( Fact_Visitas[ID_Asistencia] ) ),
-        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE ),
+        CROSSFILTER ( Fact_Visitas[AT_Clave], Dim_Asistencia[ID_Asistencia], NONE ),
         USERELATIONSHIP ( Fact_Visitas[ID_Cliente], Dim_Cliente[ID_Cliente] )
     )
 VAR porAsesor =
     CALCULATE (
         {expr},
         KEEPFILTERS ( ISBLANK ( Fact_Visitas[ID_Asistencia] ) ),
-        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE ),
+        CROSSFILTER ( Fact_Visitas[AT_Clave], Dim_Asistencia[ID_Asistencia], NONE ),
         USERELATIONSHIP ( Fact_Visitas[ID_Cliente], Dim_Cliente[ID_Cliente] ),
         CROSSFILTER ( Bridge_VisitaAsesor[ID_Visita], Fact_Visitas[ID_Visita], BOTH ),
         TREATAS ( nodos, Dim_Asesor[ID_Nodo] )
@@ -399,17 +420,18 @@ RETURN
     )
 """, desc="Métrica 10.")
 measure("Proyectos activos", "Asistencias", F_INT, f"""
--- Con región elegida: proyectos que tienen AT en esa región.
+-- Con región elegida o con seguridad por filas: solo proyectos que tienen AT visibles
+-- (VALUES de Dim_Asistencia respeta tanto el filtro de región como la RLS).
 {PERIODO}
-VAR porRegion = ISCROSSFILTERED ( Dim_Nodo )
+VAR restringido = ISCROSSFILTERED ( Dim_Nodo ) || [_Acceso restringido]
+VAR proyectosConAT = VALUES ( Dim_Asistencia[ID_Proyecto] )
 RETURN
-    IF (
-        porRegion,
-        CALCULATE (
-            COUNTROWS ( FILTER ( Dim_Proyecto, {activo("Dim_Proyecto")} ) ),
-            CROSSFILTER ( Dim_Asistencia[ID_Proyecto], Dim_Proyecto[ID_Proyecto], BOTH )
-        ),
-        COUNTROWS ( FILTER ( Dim_Proyecto, {activo("Dim_Proyecto")} ) )
+    COUNTROWS (
+        FILTER (
+            Dim_Proyecto,
+            {activo("Dim_Proyecto")}
+                && ( NOT ( restringido ) || Dim_Proyecto[ID_Proyecto] IN proyectosConAT )
+        )
     )
 """, desc="Métrica 11. Proyectos activos en el período.")
 
@@ -432,7 +454,7 @@ measure("Asesores activos", "Asesores", F_INT, f"""
 VAR enVisitas =
     CALCULATETABLE (
         VALUES ( Bridge_VisitaAsesor[ID_Asesor] ),
-        CROSSFILTER ( Fact_Visitas[ID_Asistencia], Dim_Asistencia[ID_Asistencia], NONE )
+        CROSSFILTER ( Fact_Visitas[AT_Clave], Dim_Asistencia[ID_Asistencia], NONE )
     )
 VAR enModulos = VALUES ( Bridge_ModuloAsesor[ID_Asesor] )
 VAR enID = VALUES ( Bridge_IDAsesor[ID_Asesor] )
@@ -463,6 +485,12 @@ RETURN
     )
 """, desc="Métrica 16.")
 
+measure("_Acceso restringido", "Seguridad", "", """
+-- Verdadero si la seguridad por filas limita al usuario a algunas regiones.
+-- Sin RLS (o para un usuario con "Todas") la tabla Seguridad incluye "Todas".
+NOT ( "Todas" IN VALUES ( Seguridad[Región] ) )
+""", hidden=True)
+
 # Textos
 measure("Región seleccionada", "Textos", "", """
 VAR regiones = VALUES ( Dim_Nodo[Región] )
@@ -481,7 +509,7 @@ measure("Período seleccionado", "Textos", "", """
 # ---------------------------------------------------------------- Relaciones
 RELS = [
     ("Fact_Visitas", "Fecha", "Dim_Fecha", "Fecha", {}),
-    ("Fact_Visitas", "ID_Asistencia", "Dim_Asistencia", "ID_Asistencia", {}),
+    ("Fact_Visitas", "AT_Clave", "Dim_Asistencia", "ID_Asistencia", {}),
     ("Fact_Visitas", "ID_Cliente", "Dim_Cliente", "ID_Cliente", {"isActive": "false"}),
     ("Fact_Visitas", "ID_Proyecto", "Dim_Proyecto", "ID_Proyecto", {"isActive": "false"}),
     ("Dim_Asistencia", "ID_Cliente", "Dim_Cliente", "ID_Cliente", {}),
@@ -596,6 +624,41 @@ for ft, fc, tt, tc, props in RELS:
     rl.append("")
 write(os.path.join(DEF, "relationships.tmdl"), "\n".join(rl))
 
+# Seguridad por filas (RLS dinámica por región)
+PERMITIDAS = ('VAR permitidas = CALCULATETABLE ( VALUES ( Seguridad[Región] ), '
+              'Seguridad[Email] = USERPRINCIPALNAME () ) ')
+TODAS = '"Todas" IN permitidas'
+ASESORES_OK = 'CALCULATETABLE ( VALUES ( Dim_Asesor[ID_Asesor] ), Dim_Asesor[Región] IN permitidas )'
+RLS = {
+    "Seguridad": 'Seguridad[Email] = USERPRINCIPALNAME ()',
+    # AT (y sus visitas, por la relación): región de la AT. El miembro -1 queda visible.
+    "Dim_Asistencia": PERMITIDAS + 'RETURN ' + TODAS + ' || Dim_Asistencia[ID_Asistencia] = -1 || '
+        'LOOKUPVALUE ( Dim_Nodo[Región], Dim_Nodo[ID_Nodo], Dim_Asistencia[ID_Nodo] ) IN permitidas',
+    # Asesores (y por relación: dedicación y tablas puente): región del asesor
+    "Dim_Asesor": PERMITIDAS + 'RETURN ' + TODAS + ' || Dim_Asesor[Región] IN permitidas',
+    # Visitas sin AT: solo si algún asesor de la visita es de una región permitida
+    "Fact_Visitas": PERMITIDAS + 'RETURN ' + TODAS + ' || NOT ISBLANK ( Fact_Visitas[ID_Asistencia] ) || '
+        'Fact_Visitas[ID_Visita] IN CALCULATETABLE ( VALUES ( Bridge_VisitaAsesor[ID_Visita] ), '
+        'TREATAS ( ' + ASESORES_OK + ', Bridge_VisitaAsesor[ID_Asesor] ) )',
+    # Módulos y capacitaciones: región de los asesores que dictaron los módulos
+    "Fact_Modulos": PERMITIDAS + 'RETURN ' + TODAS + ' || Fact_Modulos[ID_Modulo] IN CALCULATETABLE ( '
+        'VALUES ( Bridge_ModuloAsesor[ID_Modulo] ), TREATAS ( ' + ASESORES_OK + ', Bridge_ModuloAsesor[ID_Asesor] ) )',
+    "Dim_Capacitacion": PERMITIDAS + 'VAR modulos = CALCULATETABLE ( VALUES ( Bridge_ModuloAsesor[ID_Modulo] ), '
+        'TREATAS ( ' + ASESORES_OK + ', Bridge_ModuloAsesor[ID_Asesor] ) ) '
+        'RETURN ' + TODAS + ' || Dim_Capacitacion[ID_Capacitacion] IN CALCULATETABLE ( '
+        'VALUES ( Fact_Modulos[ID_Capacitacion] ), TREATAS ( modulos, Fact_Modulos[ID_Modulo] ) )',
+    # I+D: región de los asesores asignados
+    "Fact_ActividadesID": PERMITIDAS + 'RETURN ' + TODAS + ' || Fact_ActividadesID[ID_Actividad] IN CALCULATETABLE ( '
+        'VALUES ( Bridge_IDAsesor[ID_Actividad] ), TREATAS ( ' + ASESORES_OK + ', Bridge_IDAsesor[ID_Asesor] ) )',
+}
+os.makedirs(os.path.join(DEF, "roles"), exist_ok=True)
+rl_lines = ["role 'Acceso por región'", "\tmodelPermission: read", ""]
+for tname, expr in RLS.items():
+    rl_lines.append(f"\ttablePermission {q(tname)} = {expr}")
+    rl_lines.append("")
+rl_lines.append(f"\tannotation PBI_Id = {tag('role')}")
+write(os.path.join(DEF, "roles", "Acceso por región.tmdl"), "\n".join(rl_lines) + "\n")
+
 # Parámetro + función de lectura
 write(os.path.join(DEF, "expressions.tmdl"), f"""/// Carpeta de los CSV: URL de GitHub (por defecto) o carpeta local terminada en \\
 expression 'Carpeta datos' = "{URL}" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
@@ -624,7 +687,7 @@ expression LeerCSV =
 """)
 
 order = [t["name"] for t in TABLES if t["kind"] == "m"]
-refs = "\n".join(f"ref table {q(t['name'])}" for t in TABLES) + "\nref table _Medidas\n"
+refs = "\n".join(f"ref table {q(t['name'])}" for t in TABLES) + "\nref table _Medidas\n\nref role 'Acceso por región'\n"
 write(os.path.join(DEF, "model.tmdl"), f"""model Model
 	culture: es-AR
 	defaultPowerBIDataSourceVersion: powerBI_V3

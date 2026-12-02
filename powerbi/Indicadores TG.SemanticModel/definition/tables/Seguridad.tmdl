@@ -1,0 +1,34 @@
+table Seguridad
+	isHidden
+	lineageTag: 9faddb37-8f2f-5ac9-8992-47e7bb01201b
+
+	column Email
+		dataType: string
+		lineageTag: 9734800c-d14c-544b-a478-71ca69f64e0a
+		summarizeBy: none
+		sourceColumn: Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Región'
+		dataType: string
+		lineageTag: 9568e5ca-67ea-5834-af58-4de7d8609a52
+		summarizeBy: none
+		sourceColumn: Región
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Seguridad = m
+		mode: import
+		source =
+				let
+				    Usuarios = #table(type table [Email = text, Región = text], {
+				        {"admin@ejemplo.org", "Todas"},
+				        {"pampa@ejemplo.org", "Pampa"},
+				        {"centro.noa@ejemplo.org", "Centro"},
+				        {"centro.noa@ejemplo.org", "NOA"},
+				        {"buenosaires@ejemplo.org", "Buenos Aires"}})
+				in
+				    Usuarios
+
+	annotation PBI_ResultType = Table

@@ -92,6 +92,16 @@ table Fact_Visitas
 
 		annotation SummarizationSetBy = Automatic
 
+	column AT_Clave
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 8e98512f-bd8a-53ba-852b-018e14f3441e
+		summarizeBy: sum
+		sourceColumn: AT_Clave
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Fact_Visitas = m
 		mode: import
 		source =
@@ -107,8 +117,10 @@ table Fact_Visitas
 				        if [ID_Asistencia] <> null and [ID_Proyecto] <> null then "AT y proyecto"
 				        else if [ID_Asistencia] <> null then "Solo AT"
 				        else if [ID_Proyecto] <> null then "Solo proyecto"
-				        else "Sin AT ni proyecto", type text)
+				        else "Sin AT ni proyecto", type text),
+				    // Clave para la relación con Dim_Asistencia: -1 = visita sin AT
+				    Clave = Table.AddColumn(Detalle, "AT_Clave", each if [ID_Asistencia] = null then -1 else [ID_Asistencia], Int64.Type)
 				in
-				    Detalle
+				    Clave
 
 	annotation PBI_ResultType = Table

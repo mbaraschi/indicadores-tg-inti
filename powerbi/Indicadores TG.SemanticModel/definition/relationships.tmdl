@@ -2,8 +2,8 @@ relationship 924e0dc7-4110-55b7-9544-2e52624a2630
 	fromColumn: Fact_Visitas.Fecha
 	toColumn: Dim_Fecha.Fecha
 
-relationship 8f8dc6eb-e8c4-50a0-8ada-191cf9308b27
-	fromColumn: Fact_Visitas.ID_Asistencia
+relationship 69a65720-c26e-55d6-91e9-c08a98856819
+	fromColumn: Fact_Visitas.AT_Clave
 	toColumn: Dim_Asistencia.ID_Asistencia
 
 relationship 101f253f-7286-523e-9daa-518168b444a6

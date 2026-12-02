@@ -27,8 +27,8 @@ de la AT o del asesor según cada métrica. Donde dice 0 o "(vacío)", Power BI 
 | Asistentes a capacitaciones | 25,883 | 8,474 | 136 | 697 | 4,058 | 0 |
 | Empresas en capacitaciones | 7,854 | 4,034 | 71 | 206 | 804 | 0 |
 | Actividades I+D | 93 | 13 | 0 | 0 | 9 | 0 |
-| Asesores activos | 143 | 93 | 52 | 8 | 33 | 10 |
-| AT activas por asesor | 12.87 | 5.41 | 6.33 | 7.38 | 5 | 2.90 |
-| Clientes por asesor | 7.87 | 4.23 | 5.27 | 6.38 | 3.94 | 2.80 |
+| Asesores activos | 142 | 93 | 52 | 8 | 33 | 10 |
+| AT activas por asesor | 12.96 | 5.41 | 6.33 | 7.38 | 5 | 2.90 |
+| Clientes por asesor | 7.92 | 4.23 | 5.27 | 6.38 | 3.94 | 2.80 |
 | Horas por AT activa | 11.47 | 9.29 | 1.41 | 6.78 | 14.27 | 5.80 |
 | Dedicación (FTE) | 12.98 | 9.17 | 7.15 | 1.95 | 3.23 | (vacío) |

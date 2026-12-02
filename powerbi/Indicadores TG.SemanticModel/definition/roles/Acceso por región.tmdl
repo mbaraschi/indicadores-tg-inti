@@ -1,0 +1,18 @@
+role 'Acceso por región'
+	modelPermission: read
+
+	tablePermission Seguridad = Seguridad[Email] = USERPRINCIPALNAME ()
+
+	tablePermission Dim_Asistencia = VAR permitidas = CALCULATETABLE ( VALUES ( Seguridad[Región] ), Seguridad[Email] = USERPRINCIPALNAME () ) RETURN "Todas" IN permitidas || Dim_Asistencia[ID_Asistencia] = -1 || LOOKUPVALUE ( Dim_Nodo[Región], Dim_Nodo[ID_Nodo], Dim_Asistencia[ID_Nodo] ) IN permitidas
+
+	tablePermission Dim_Asesor = VAR permitidas = CALCULATETABLE ( VALUES ( Seguridad[Región] ), Seguridad[Email] = USERPRINCIPALNAME () ) RETURN "Todas" IN permitidas || Dim_Asesor[Región] IN permitidas
+
+	tablePermission Fact_Visitas = VAR permitidas = CALCULATETABLE ( VALUES ( Seguridad[Región] ), Seguridad[Email] = USERPRINCIPALNAME () ) RETURN "Todas" IN permitidas || NOT ISBLANK ( Fact_Visitas[ID_Asistencia] ) || Fact_Visitas[ID_Visita] IN CALCULATETABLE ( VALUES ( Bridge_VisitaAsesor[ID_Visita] ), TREATAS ( CALCULATETABLE ( VALUES ( Dim_Asesor[ID_Asesor] ), Dim_Asesor[Región] IN permitidas ), Bridge_VisitaAsesor[ID_Asesor] ) )
+
+	tablePermission Fact_Modulos = VAR permitidas = CALCULATETABLE ( VALUES ( Seguridad[Región] ), Seguridad[Email] = USERPRINCIPALNAME () ) RETURN "Todas" IN permitidas || Fact_Modulos[ID_Modulo] IN CALCULATETABLE ( VALUES ( Bridge_ModuloAsesor[ID_Modulo] ), TREATAS ( CALCULATETABLE ( VALUES ( Dim_Asesor[ID_Asesor] ), Dim_Asesor[Región] IN permitidas ), Bridge_ModuloAsesor[ID_Asesor] ) )
+
+	tablePermission Dim_Capacitacion = VAR permitidas = CALCULATETABLE ( VALUES ( Seguridad[Región] ), Seguridad[Email] = USERPRINCIPALNAME () ) VAR modulos = CALCULATETABLE ( VALUES ( Bridge_ModuloAsesor[ID_Modulo] ), TREATAS ( CALCULATETABLE ( VALUES ( Dim_Asesor[ID_Asesor] ), Dim_Asesor[Región] IN permitidas ), Bridge_ModuloAsesor[ID_Asesor] ) ) RETURN "Todas" IN permitidas || Dim_Capacitacion[ID_Capacitacion] IN CALCULATETABLE ( VALUES ( Fact_Modulos[ID_Capacitacion] ), TREATAS ( modulos, Fact_Modulos[ID_Modulo] ) )
+
+	tablePermission Fact_ActividadesID = VAR permitidas = CALCULATETABLE ( VALUES ( Seguridad[Región] ), Seguridad[Email] = USERPRINCIPALNAME () ) RETURN "Todas" IN permitidas || Fact_ActividadesID[ID_Actividad] IN CALCULATETABLE ( VALUES ( Bridge_IDAsesor[ID_Actividad] ), TREATAS ( CALCULATETABLE ( VALUES ( Dim_Asesor[ID_Asesor] ), Dim_Asesor[Región] IN permitidas ), Bridge_IDAsesor[ID_Asesor] ) )
+
+	annotation PBI_Id = b2806e2d-89ab-5b53-a8da-882e99041203

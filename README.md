@@ -107,6 +107,14 @@ desde este repositorio (parámetro `Carpeta datos`, que también acepta una carp
   relaciones; visitas sin AT, capacitaciones, I+D, asesores y dedicación siguen la región del asesor,
   aplicada en cada medida con `TREATAS` y `CROSSFILTER`.
 - **Verificación:** las medidas coinciden con [`docs/valores_referencia.md`](docs/valores_referencia.md).
+- **Seguridad por filas (RLS):** rol dinámico *Acceso por región*. La tabla oculta `Seguridad` asigna a cada
+  usuario (`USERPRINCIPALNAME()`) una o más regiones, o "Todas". La regla se aplica a AT, asesores, visitas,
+  módulos, capacitaciones e I+D con la misma lógica de región que las medidas (región de la AT o del asesor).
+  Las visitas sin AT apuntan a un miembro "Sin AT" (clave -1) para que la RLS no las descarte por tener la clave vacía.
+  Un usuario limitado a una región ve exactamente lo mismo que el informe filtrado por esa región
+  (verificado con [`scripts/rls_emula.py`](scripts/rls_emula.py)).
+  Para probarlo: *Modelado → Ver como → Otro usuario* (por ejemplo `pampa@ejemplo.org` o `centro.noa@ejemplo.org`)
+  y marcar el rol *Acceso por región*.
 
 ## Estructura del repositorio
 
